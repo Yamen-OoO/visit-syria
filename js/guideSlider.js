@@ -45,7 +45,7 @@ let nightClubArray = [];
 let landmarkArray = [];
 let hotelArray = [];
 
-let jsonFile = lang === "en" ? "./places-en.json" : "./places.json"
+let jsonFile = lang === "en" ? "../places-en.json" : "../places.json"
 
 fetch(jsonFile)
   .then((response) => {
