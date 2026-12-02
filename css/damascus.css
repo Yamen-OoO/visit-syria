@@ -218,6 +218,11 @@ z-index: -1;
   transform: translateY(60px);
 }
 
+.swiper-buttons .swiper-button-next::after,
+.swiper-buttons .swiper-button-prev::after {
+  display: none;
+}
+
 @media (max-width: 1200px) {
     .a-slide-content {
         max-width: 920px;

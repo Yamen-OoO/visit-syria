@@ -13,6 +13,10 @@
   color: white;
 }
 
+.modal-link:hover {
+  color: white;
+}
+
 @media (max-width: 572px) {
   h1 {
     text-align: center;
@@ -71,6 +75,11 @@
     width: 100%;
     cursor: pointer;
     border: none;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
+    border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
 }
 
 .card-image .card-img {
@@ -113,21 +122,24 @@
 }
 
 .my-next {
+  width: 65px;
+  height: 65px;
   background-color: #b4daee;
   color: white;
   border-radius: 50%;
-  padding: 35px;
+  padding: 10px;
   right: 0;
+
 }
 .my-prev {
+  width: 65px;
+  height: 65px;
   background-color: #b4daee;
   color: white !important;
   border-radius: 50%;
-  padding: 35px;
+  padding: 10px;
   left: 0;
 }
-
-
 
 /* swiper-buttons */
 
@@ -295,6 +307,8 @@
   color: white;
   background-color: #6FE5FF;
 }
+
+
 /* view-guide-button */
 
 /* modal-mediaQuery */

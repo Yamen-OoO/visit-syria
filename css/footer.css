@@ -180,6 +180,10 @@ a {
     text-decoration: none !important;
 }
 
+a:hover {
+    color: #0a58ca;
+}
+
 hr {
     height: 1px;
     background: #95BDD2;
