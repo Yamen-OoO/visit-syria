@@ -25,6 +25,11 @@ body {
   src: url("./Patung.ttf");
 }
 
+header a:hover {
+  text-decoration: underline !important;
+  opacity: 0.8;
+}
+
 .swiper-florals img {
   max-width: 100%;
   height: auto;
@@ -53,13 +58,13 @@ body {
 }
 
 .main-section {
-  
+
   display: grid;
   grid-template-columns: 1fr;
 }
 
 .guide-title {
-z-index: -1;
+  z-index: -1;
 }
 
 .city-image {
@@ -90,11 +95,11 @@ z-index: -1;
   font-family: "Patung", sans-serif;
   font-size: 60px;
   margin-left: 17px;
-} 
+}
 
 /* slide-layout */
 .a-slide-container {
-    position: relative;
+  position: relative;
   max-width: 1150px;
   width: 100%;
   padding: 40px 0;
@@ -105,13 +110,14 @@ z-index: -1;
   padding: 30px 20px 10px 20px;
   margin: 0 40px;
 }
+
 /* slide-layout */
 
 .card {
-    position: relative;
-    width: 100%;
-    border-radius: 20px;
-    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
 }
 
 .card-title {
@@ -119,21 +125,21 @@ z-index: -1;
 }
 
 .card-logo {
-    max-width: 132px;
-    width: 100%;
-    height: auto;
-    background-color: white;
-    border-radius: 50%;
-    border: 3px solid #f3f3f3;
-    padding: 12px;
-    position: absolute;
-    top: -30px;
-    right: -21px;
-    z-index: 2;
+  max-width: 132px;
+  width: 100%;
+  height: auto;
+  background-color: white;
+  border-radius: 50%;
+  border: 3px solid #f3f3f3;
+  padding: 12px;
+  position: absolute;
+  top: -30px;
+  right: -21px;
+  z-index: 2;
 }
 
 .my-card-img {
-    display: block;
+  display: block;
   border-top-left-radius: 20px;
   border-top-right-radius: 20px;
   width: 93%;
@@ -204,14 +210,15 @@ z-index: -1;
 }
 
 
-.next, .prev {
+.next,
+.prev {
   transform: translateY(-50%);
-    background-color: #B4DAEE;
-    color: white;
-    width: 73px;
-    height: 73px;
-    border-radius: 50%;
-    padding: 20px;
+  background-color: #B4DAEE;
+  color: white;
+  width: 73px;
+  height: 73px;
+  border-radius: 50%;
+  padding: 20px;
 }
 
 .next {
@@ -228,51 +235,56 @@ z-index: -1;
 }
 
 @media (max-width: 1200px) {
-    .a-slide-content {
-        max-width: 920px;
-        margin: 0 auto;
-    }
-    .next {
-      left: calc(64% + min(280px, 50%) - 5px);
-      right: auto;
-}
-
-.prev {
-  right: calc(64% + min(280px, 50%) - 5px);
-      left: auto;
-}
-    
-     .card-icons {
-     grid-template-columns: repeat(6, 1fr);
-     column-gap: 0;
-     row-gap: 20px;
+  .a-slide-content {
+    max-width: 920px;
+    margin: 0 auto;
   }
+
+  .next {
+    left: calc(64% + min(280px, 50%) - 5px);
+    right: auto;
+  }
+
+  .prev {
+    right: calc(64% + min(280px, 50%) - 5px);
+    left: auto;
+  }
+
+  .card-icons {
+    grid-template-columns: repeat(6, 1fr);
+    column-gap: 0;
+    row-gap: 20px;
+  }
+
   .card-icons .icon {
     grid-column: span 2;
   }
+
   .card-icons .icon:nth-child(4) {
     grid-column: 2 / span 2;
   }
+
   .card-icons .icon:nth-child(5) {
     grid-column: 4 / span 2;
   }
 }
 
 @media (max-width: 992px) {
-    .a-slide-content {
-        max-width: 520px;
-        width: 100%;
-        margin: 0 auto;
-    }
-    .next {
-      left: calc(44% + min(280px, 50%) - 5px);
-      right: auto;
-}
+  .a-slide-content {
+    max-width: 520px;
+    width: 100%;
+    margin: 0 auto;
+  }
 
-.prev {
-  right: calc(44% + min(280px, 50%) - 5px);
-      left: auto;
-}
+  .next {
+    left: calc(44% + min(280px, 50%) - 5px);
+    right: auto;
+  }
+
+  .prev {
+    right: calc(44% + min(280px, 50%) - 5px);
+    left: auto;
+  }
 
 }
 
@@ -283,6 +295,7 @@ z-index: -1;
     height: 50px;
     transform: translateX(-15px);
   }
+
   .swiper-buttons .prev {
     padding: 15px;
     width: 50px;
@@ -495,8 +508,8 @@ z-index: -1;
   align-items: stretch;
 }
 
-.image-grid > img,
-.image-grid > div {
+.image-grid>img,
+.image-grid>div {
   width: 100%;
   height: 120px;
   min-height: 120px;
@@ -511,7 +524,7 @@ z-index: -1;
   object-fit: cover;
 }
 
-.image-grid > div {
+.image-grid>div {
   position: relative;
 }
 
@@ -529,7 +542,8 @@ z-index: -1;
   position: relative;
 }
 
-.modal-next, .modal-prev {
+.modal-next,
+.modal-prev {
   width: 50px;
   height: 50px;
   padding: 15px;
@@ -581,7 +595,8 @@ z-index: -1;
   white-space: nowrap;
 }
 
-.modal-second-section p, h5 {
+.modal-second-section p,
+h5 {
   white-space: nowrap;
   overflow-y: hidden;
   overflow-X: auto;
@@ -605,26 +620,26 @@ z-index: -1;
 }
 
 .social-logos {
-    display: flex;
-    gap: 11px;
-    margin-bottom: 10px;
+  display: flex;
+  gap: 11px;
+  margin-bottom: 10px;
 }
 
 .social-icon {
-    width: 42px;
-    height: 42px;
-    border: 2px solid black;
-    border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  width: 42px;
+  height: 42px;
+  border: 2px solid black;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .social-icon img {
-    width: 24px;
-    height: 24px;
-    object-fit: contain;
-    z-index: 1000;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  z-index: 1000;
 }
 
 .modal .card {
@@ -660,22 +675,24 @@ z-index: -1;
     flex-direction: column;
     text-align: justify;
   }
+
   .guide-epilogue img {
     max-width: 100%;
   }
+
   .text {
     margin-top: 30px;
     padding: 0 40px;
-}
+  }
 
-.guide-epilogue .floral {
-  top: 35%;
-  left: 24%;
-}
+  .guide-epilogue .floral {
+    top: 35%;
+    left: 24%;
+  }
 
-.modal-florals {
-  top: 77%;
-}
+  .modal-florals {
+    top: 77%;
+  }
 
 
 }
@@ -684,21 +701,26 @@ z-index: -1;
   .guide-epilogue {
     transform: translateY(-9%);
   }
+
   .guide-epilogue .floral {
     transform: translateX(-30px);
     transform: translatey(-10px);
   }
+
   .food-florals img {
     transform: translateY(-120%);
   }
+
   .four-seasons-section {
     transform: translateY(-50%);
   }
+
   .modal-florals {
     top: 54%;
     flex-direction: column;
     justify-content: center;
   }
+
   .modal-florals img {
     width: 225px;
     flex: 0;
@@ -709,52 +731,69 @@ z-index: -1;
   .city-image {
     height: 100vh;
   }
+
   .guide-title {
     transform: translateY(5px) !important;
   }
-  .season-card-line-1, .season-card-line-2, .season-card-line-3, .season-card-line-4 {
+
+  .season-card-line-1,
+  .season-card-line-2,
+  .season-card-line-3,
+  .season-card-line-4 {
     display: none;
   }
+
   .food-florals {
     flex-direction: column;
     justify-content: center;
     align-items: center;
   }
-   .food-florals img {
+
+  .food-florals img {
     width: 470px;
     transform: translateY(-260%);
   }
+
   .counter-section {
     transform: translateY(-185%);
   }
+
   .four-seasons-section {
     transform: translateY(-190%);
   }
+
   .guide-epilogue {
     transform: translateY(-100%);
   }
+
   .guide-epilogue .floral {
     width: 500px;
     left: 15%;
     transform: translateY(13%);
   }
+
   .modal-card-icons {
-     grid-template-columns: repeat(6, 1fr);
-     column-gap: 0;
-     row-gap: 20px;
+    grid-template-columns: repeat(6, 1fr);
+    column-gap: 0;
+    row-gap: 20px;
   }
+
   .modal-card-icons .icon {
     grid-column: span 2;
   }
+
   .modal-card-icons .icon:nth-child(4) {
     grid-column: 2 / span 2;
   }
+
   .modal-card-icons .icon:nth-child(5) {
     grid-column: 4 / span 2;
   }
+
   .modal-florals {
     top: 53%;
   }
+
   .modal-florals img {
     width: 250px;
   }
@@ -764,44 +803,55 @@ z-index: -1;
   .city-image {
     object-fit: cover;
   }
+
   .a-slide-container {
     max-width: 470px;
     width: 94%;
   }
+
   .card-icons {
-     grid-template-columns: repeat(6, 1fr);
-     column-gap: 0;
-     row-gap: 20px;
+    grid-template-columns: repeat(6, 1fr);
+    column-gap: 0;
+    row-gap: 20px;
   }
+
   .card-icons .icon {
     grid-column: span 2;
   }
+
   .card-icons .icon:nth-child(4) {
     grid-column: 2 / span 2;
   }
+
   .card-icons .icon:nth-child(5) {
     grid-column: 4 / span 2;
   }
+
   .swiper-title {
     transform: translateY(20px);
-    }
-    .swiper-florals img {
-      display: none;
-    }
-    .guide-epilogue .floral {
-      width: 350px;
-      top: 56%;
-      left: 13%;
-    }
-    .custom-modal {
-      margin: 20px auto 20px;
-    }
-    .modal-card-icons {
-      gap: 30px;
-    }
+  }
+
+  .swiper-florals img {
+    display: none;
+  }
+
+  .guide-epilogue .floral {
+    width: 350px;
+    top: 56%;
+    left: 13%;
+  }
+
+  .custom-modal {
+    margin: 20px auto 20px;
+  }
+
+  .modal-card-icons {
+    gap: 30px;
+  }
 }
 
-html:has(body.modal-open), body.modal-open {
+html:has(body.modal-open),
+body.modal-open {
   overflow: hidden !important;
 }
 
@@ -817,7 +867,9 @@ html:has(body.modal-open), body.modal-open {
   color: #4FB4E9;
 }
 
-.modal-location, .modal-workTime, .modal-phone {
+.modal-location,
+.modal-workTime,
+.modal-phone {
   margin: 0;
 }
 

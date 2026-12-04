@@ -8,7 +8,7 @@
         <div id="loading-screen" class="loading-screen">
             <div class="content">
                 <div class="logo-box mb-4">
-                    <img src="./images/others/loading-page.png" class="rotating-logo" alt="شعار الموقع">
+                    <img src="../images/others/loading-page.png" class="rotating-logo" alt="شعار الموقع">
                 </div>
             </div>
         </div>
