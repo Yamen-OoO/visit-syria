@@ -29,6 +29,11 @@
     z-index: 0;
 }
 
+header a:hover {
+    text-decoration: underline !important;
+    opacity: 0.8;
+}
+
 .letsgo-text,
 .contactForm-text {
     font-family: 'pHallsKhodkar', sans-serif;
