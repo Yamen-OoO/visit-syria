@@ -23,7 +23,7 @@
 
         const loadingScreen = document.getElementById("loading-screen");
 
-        let timeLeft = 5;
+        let timeLeft = 1;
 
         const countdownInterval = setInterval(() => {
             timeLeft--;
