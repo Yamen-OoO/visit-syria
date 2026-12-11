@@ -94,7 +94,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div class="col-12 col-md-6 col-lg-4 fade-in-card">
                     <article class="product-card">
                         <img src="${product.image}" class="mb-4 img-fluid" alt="${product.title}" loading="lazy">
-                        <p class="m-0 ar-font ar-pargraph">${product.categoryAr}</p>
+                        <p class="m-0 ar-font ar-pargraph" data-i18n="product_${product.category}">${product.categoryAr}</p>
                         <h3 class="mt-2 ar-font ar-h3">${product.title}</h3>
                     </article>
                 </div>
