@@ -81,26 +81,26 @@
             <!-- navbar-links -->
             <ul class="navbar-nav mb-2 mb-lg-0">
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="./home.html"
+                <a class="nav-link active" aria-current="page" href="./home.html" data-i18n="nav_home"
                   >الرئيسية</a
                 >
               </li>
               <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="./guide.html"
+                <a class="nav-link" aria-current="page" href="./guide.html" data-i18n="nav_guide"
                   >الدليل السياحي</a
                 >
               </li>
               <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="./store.html">المنتجات</a>
+                <a class="nav-link" aria-current="page" href="./store.html" data-i18n="nav_store">المنتجات</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="">البرامج</a>
+                <a class="nav-link" aria-current="page" href="" data-i18n="nav_programs">البرامج</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="">الخدمات</a>
+                <a class="nav-link" aria-current="page" href="" data-i18n="nav_services">الخدمات</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="./contact.html">التواصل</a>
+                <a class="nav-link" aria-current="page" href="./contact.html" data-i18n="nav_contact">التواصل</a>
               </li>
               <!-- navbar-links -->
 
@@ -108,11 +108,11 @@
               <li class="nav-item">
                 <div class="navbar-settings">
                   <div class="navbar-language">
-                    <button type="button" class="language-btn" disabled>
+                    <button type="button" class="language-btn" data-lang="ar" disabled>
                       عربية
                     </button>
                     <div class="divider">|</div>
-                    <button type="button" class="language-btn">EN</button>
+                    <button type="button" class="language-btn" data-lang="en">EN</button>
                   </div>
                   <!-- navbar-language-change -->
 
@@ -141,19 +141,19 @@
           <img src="./images/others/birds.png" alt="" class="flip-x" />
         </div>
         <div class="container-fluid h-100">
-          <div class="row herorow">
+          <div class="row herorow ">
             <div class="col-12 col-lg-6 heroContent order-md-1">
-              <h1 id="homeTitle" class="welcomeText secondary-4">
+              <h1 id="homeTitle" class="welcomeText secondary-4" data-i18n="welcome_home">
                 مرحبا بكم في سوريا
               </h1>
-              <h2 class="herotitle">بلد الحضارات والتجارب الأصلية</h2>
-              <p class="heroDes">
+              <h2 class="herotitle" data-i18n="home_heroTitle">بلد الحضارات والتجارب الأصلية</h2>
+              <p class="heroDes" data-i18n="home_heroDes">
                 لنبدأ رحلة ممتعة ونكتشف المخفي في سوريا، أرض التاريخ العريق
                 والتنوع والجمال الذي ينتظر من يكتشفه.
               </p>
               <div class="heroActions d-flex flex-wrap gap-3">
-                <a href="#services" class="btnHero btnServices">الخدمات</a>
-                <a href="#guide" class="btnHero btnGuide">الدليل السياحي</a>
+                <a href="#services" class="btnHero btnServices" data-i18n="home_btnServices">الخدمات</a>
+                <a href="#guide" class="btnHero btnGuide" data-i18n="home_btnGuide">الدليل السياحي</a>
               </div>
             </div>
             <div class="col-12 col-lg-6">
@@ -175,7 +175,7 @@
         <div class="statsDecoration statsDecorationTop"></div>
         <div class="statsDecoration statsDecorationBottom"></div>
         <div class="statsContainer">
-          <p id="statsTitle" class="statsDescription">
+          <p id="statsTitle" class="statsDescription" data-i18n="home_stateDescription">
             نريد أن نصل إلى العالم كله ونعرفه بسوريا الحقيقية، وأن نترك أثراً
             جميلاً في قلب كل زائر. نطمح إلى تغيير الصورة النمطية، وإلهام الناس،
             ودعم المجتمعات المحلية، وجعل سوريا حاضراً على خريطة السياحة
@@ -189,7 +189,7 @@
                 <img src="./images/icons/Group.png" alt="" />
               </div>
               <h3 class="statNumber num" data-num="250">0</h3>
-              <p class="statLabel">توفير مالي</p>
+              <p class="statLabel" data-i18n="home_saveMony">توفير مالي</p>
             </article>
 
             <article class="statCard">
@@ -197,7 +197,7 @@
                 <img src="./images/icons/pizza-slice.png" alt="" />
               </div>
               <h3 class="statNumber num" data-num="250">0</h3>
-              <p class="statLabel">مطاعم مذكورة</p>
+              <p class="statLabel" data-i18n="home_featuredRestaurants">مطاعم مذكورة</p>
             </article>
 
             <article class="statCard">
@@ -205,7 +205,7 @@
                 <img src="./images/icons/Map_duotone_line.png" alt="" />
               </div>
               <h3 class="statNumber num" data-num="250">0</h3>
-              <p class="statLabel">معالم مميزة</p>
+              <p class="statLabel" data-i18n="home_landMark">معالم مميزة</p>
             </article>
 
             <article class="statCard">
@@ -213,7 +213,7 @@
                 <img src="./images/icons/happy.png" alt="" />
               </div>
               <h3 class="statNumber num" data-num="250">0</h3>
-              <p class="statLabel">عملاء سعيدون</p>
+              <p class="statLabel" data-i18n="home_customer">عملاء سعيدون</p>
             </article>
           </div>
         </div>
@@ -224,39 +224,39 @@
           <div class="row g-0 align-items-start">
             <div class="col-12 col-lg-7 whoContent">
                     <h2 id="whous" class="whoTitle">
-                    <span class="whous secondary-4">من نحن ؟؟</span>
-                    <span class="whousDes ar-font ar-h2 primary-8">التأثير والوصول</span>
+                    <span class="whous secondary-4" data-i18n="home_whoUs">من نحن ؟؟</span>
+                    <span class="whousDes ar-font ar-h2 primary-8" data-i18n="home_whoUsDes">التأثير والوصول</span>
                 </h2>
-                <h3 class="whocontentTitle">
+                <h3 class="whocontentTitle" data-i18n="home_whocontentTitle">
                     نقوم من خلال تجارب ذات معنى واكتشاف ثقافي وتواصل إنساني. ونسعى إلى:
                 </h3>
  
-                <h4 class="whoGoalsTitle">الأهداف</h4>
-                <p class="whoLead">
+                <h4 class="whoGoalsTitle" data-i18n="home_whoGoalsTitle">الأهداف</h4>
+                <p class="whoLead" data-i18n="home_wholead">
                     نقوم ببناء هوية سياحية معاصرة لسوريا تعيد ربطها بالعالم من خلال تجارب ذات معنى واكتشاف ثقافي وتواصل إنساني. ونسعى إلى:
                 </p>
  
                 <ul class="whousOptions list-unstyled">
                     <li class="opt1">
                         <img src="./images/icons/Done_duotone.png" alt="" width="20" height="20" loading="lazy">
-                        <span>تعريف العالم بسوريا كمقصد غني بالتنوع والعمق، حيث يبقى التاريخ حيًا عبر الناس والأماكن والتقاليد والثقافة.</span>
+                        <span data-i18n="home_opt1">تعريف العالم بسوريا كمقصد غني بالتنوع والعمق، حيث يبقى التاريخ حيًا عبر الناس والأماكن والتقاليد والثقافة.</span>
                     </li>
                     <li class="opt2">
                         <img src="./images/icons/Done_duotone.png" alt="" width="20" height="20" loading="lazy">
-                        <span>جعل اكتشاف سوريا أسهل وأكثر إلهامًا ومعنى.</span>
+                        <span data-i18n="home_opt2">جعل اكتشاف سوريا أسهل وأكثر إلهامًا ومعنى.</span>
                     </li>
                     <li class="opt3">
                         <img src="./images/icons/Done_duotone.png" alt="" width="20" height="20" loading="lazy">
-                        <span>ربط الزوار بتجارب أصيلة.</span>
+                        <span data-i18n="home_opt3">ربط الزوار بتجارب أصيلة.</span>
                     </li>
                     <li class="opt4">
                         <img src="./images/icons/Done_duotone.png" alt="" width="20" height="20" loading="lazy">
-                        <span>الاحتفاء بالثقافة السورية، تقديم التراث بطريقة معاصرة.</span>
+                        <span data-i18n="home_opt4">الاحتفاء بالثقافة السورية، تقديم التراث بطريقة معاصرة.</span>
                     </li>
                 </ul>
  
                 <div class="whousRectangle">
-                    <p>
+                    <p data-i18n="home_whousRectangle">
                         الرؤية هي بناء هوية سياحية معاصرة لسوريا تعيد ربطها بالعالم من خلال تجارب ذات معنى،
                         قائمة على الاكتشاف الثقافي والتواصل الإنساني، وتقديم سوريا كمقصد غني بالعمق والتنوع،
                         وإبقاء التاريخ حيًا عبر أهله وأماكنه وتقاليده وثقافته.
@@ -294,32 +294,32 @@
              
              
                   <div class="col-12 col-lg-7 whoContent">
-                <h3 class="whocontentTitle">
+                <h3 class="whocontentTitle" data-i18n="home_whocontentTitle">
                     نقوم من خلال تجارب ذات معنى واكتشاف ثقافي وتواصل إنساني. ونسعى إلى:
                 </h3>
  
-                <h4 class="whoGoalsTitle">الوعد</h4>
-                <p class="whoLead">
+                <h4 class="whoGoalsTitle" data-i18n="home_whoGoalsTitle">الوعد</h4>
+                <p class="whoLead" data-i18n="home_whoLead">
                    تعد "زوروا سوريا" بتجربة تتجاوز مجرد مشاهدة المعالم، فوعدها أن تخلق كل نقطة تواصل فضولًا واكتشافًا ذا معنى، وتترك انطباعًا دائمًا لدى كل زائر، وتجعل سوريا تبدو في متناول الجميع، أصيلة، غير متوقعة، ونابضة بالحياة.
                 </p>
-                 <h4 class="whoGoalsTitle">المهمة</h4>
+                 <h4 class="whoGoalsTitle" data-i18n="home_whoGoalsTitle">المهمة</h4>
                  <div class="whousoptions-image">
                    <ul class="whousOptions2  list-unstyled">
                     <li class="opt1">
                         <img src="./images/icons/Done_duotone.png" alt="" width="20" height="20" loading="lazy">
-                        <span>هوية واحدة تجمع المقاصد والتجارب والثقافة والقصص.</span>
+                        <span data-i18n="home_whousOptions1">هوية واحدة تجمع المقاصد والتجارب والثقافة والقصص.</span>
                     </li>
                     <li class="opt2">
                         <img src="./images/icons/Done_duotone.png" alt="" width="20" height="20" loading="lazy">
-                        <span>تنوع سوري أصيل يربط الزوار بالتجارب.</span>
+                        <span data-i18n="home_whousOptions2">تنوع سوري أصيل يربط الزوار بالتجارب.</span>
                     </li>
                     <li class="opt3">
                         <img src="./images/icons/Done_duotone.png" alt="" width="20" height="20" loading="lazy">
-                        <span>تراث سوري بروح معاصرة.</span>
+                        <span data-i18n="home_whousOptions3">تراث سوري بروح معاصرة.</span>
                     </li>
                     <li class="opt4">
                         <img src="./images/icons/Done_duotone.png" alt="" width="20" height="20" loading="lazy">
-                        <span>اكتشاف يرافق الزائر قبل الرحلة وأثناءها وبعدها.</span>
+                        <span data-i18n="home_whousOptions4">اكتشاف يرافق الزائر قبل الرحلة وأثناءها وبعدها.</span>
                     </li>
                 </ul>
                   <figure class="whoimage3">
@@ -362,8 +362,8 @@
        <section class="whyussection" id="why-us" aria-labelledby="whyus">
     <div class="container whyus-container">
  
-        <h2 id="whyus" class="whyTitle ar-font ar-h2 text-center">لماذا نحن</h2>
-        <p class="whypargraph ar-font  text-center">
+        <h2 id="whyus" class="whyTitle ar-font ar-h2 text-center" data-i18n="home_whyUs">لماذا نحن</h2>
+        <p class="whypargraph ar-font  text-center" data-i18n="home_whypargraph">
             نحن لا نكتفي بإظهار ما لا يمكنك رؤيته في سوريا، بل سنساعدك من خلال برامجنا وخططنا على
         </p>
  
@@ -381,8 +381,8 @@
                                alt="نصب سيف دمشق" width="86" height="182" loading="lazy">
                         </div>
                     </header>
-                    <h3 class="whyus-card-title">الكثير من الأماكن و المعالم</h3>
-                    <p class="whyus-card-text">
+                    <h3 class="whyus-card-title" data-i18n="home_places">الكثير من الأماكن و المعالم</h3>
+                    <p class="whyus-card-text" data-i18n="home_placesDet">
                         اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة،
                         بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك.
                     </p>
@@ -396,11 +396,11 @@
                         <span class="whyus-number" aria-hidden="true">02</span>
                         <div class="whyus-badge">
                             <img class="whyus-img whyus-img--person " src="./images/others/person06.png"
-                                 alt="مرشد سياحي مبتسم" width="108" height="137" loading="lazy">
+                                alt="مرشد سياحي مبتسم" width="108" height="137" loading="lazy">
                         </div>
                     </header>
-                    <h3 class="whyus-card-title">برامج و دليل السياحي</h3>
-                    <p class="whyus-card-text">
+                    <h3 class="whyus-card-title" data-i18n="home_programGuide">برامج و دليل السياحي</h3>
+                    <p class="whyus-card-text" data-i18n="home_programGuideDet">
                         قم بتنظيم سياحتك في سوريا من خلال اختيار برنامج مدفوع مع مرشد سياحي يساعدك على اكتشاف الرحلة.
                     </p>
                 </article>
@@ -413,11 +413,11 @@
                         <span class="whyus-number" aria-hidden="true">03</span>
                         <div class="whyus-badge">
                             <img class="whyus-img whyus-img--money" src="./images/others/mony.png"
-                                 alt="أوراق نقدية من فئة المئة دولار" width="122" height="110" loading="lazy">
+                                alt="أوراق نقدية من فئة المئة دولار" width="122" height="110" loading="lazy">
                         </div>
                     </header>
-                    <h3 class="whyus-card-title">الوقت و المال الأفضل لكل تجربة</h3>
-                    <p class="whyus-card-text">
+                    <h3 class="whyus-card-title" data-i18n="home_timeMony">الوقت و المال الأفضل لكل تجربة</h3>
+                    <p class="whyus-card-text" data-i18n="home_timeMonyDet">
                         وفّر وقتك ومالك باختيار أفضل البرامج أو الدليل السياحي المناسب لك من خلال برامجنا أو دليلنا السياحي الخاص.
                     </p>
                 </article>
@@ -431,7 +431,7 @@
      <div class="mapsection-stage">
 
   <div class="mapsection-inner">
-  <h2 id="mapTitle" class="mapTitle ar-font ar-h4 primary-8">المحافظات — اختر أو 
+  <h2 id="mapTitle" class="mapTitle ar-font ar-h4 primary-8" data-i18n="home_mapTitle">المحافظات — اختر أو 
     انقر على المحافظة لعرض الدليل السياحي.</h2>
   </div>
   <div class="country-turkey">Turkey</div>
@@ -519,7 +519,7 @@
 <!-- cities-slider -->
 <div id="slide-container" class="slide-container swiper">
       <div id="slide-content" class="slide-content another-slide-content">
-        <h1 id="swiper-title" class="ar-h1 secondary-5">المحافظات السورية</h1>
+        <h1 id="swiper-title" class="ar-h1 secondary-5 text-auto" data-i18n="home_SyrianGovernorates">المحافظات السورية</h1>
         <div id="swiper-wrapper" class="card-wrapper swiper-wrapper">
           
           <!-- swiper-slide -->
@@ -548,18 +548,18 @@
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">حلب</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Aleppo">حلب</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_AleppoDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -592,18 +592,18 @@
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">دمشق</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Damascus">دمشق</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_DamascusDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -635,18 +635,18 @@
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">حمص</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Homs">حمص</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_HomsDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -678,18 +678,18 @@
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">حماة</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Hama">حماة</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_HamaDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -721,18 +721,18 @@
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">اللاذقية</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Latakia">اللاذقية</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_LatakiaDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -764,18 +764,18 @@
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">طرطوس</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Tartus">طرطوس</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_TartusDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -807,18 +807,18 @@
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">إدلب</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Idleb">إدلب</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_IdlebDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -850,18 +850,18 @@
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">دير الزور</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_DerEzzor">دير الزور</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_DerEzzorDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -893,18 +893,18 @@
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">الرقة</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Raqa">الرقة</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_RaqaDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -936,18 +936,18 @@
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">الحسكة</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Hasaka">الحسكة</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_HasakaDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -979,18 +979,18 @@
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">درعا</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Daraa">درعا</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_DaraaDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -1022,18 +1022,18 @@
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">السويداء</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_SwidaDes">السويداء</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_SwidaDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -1065,18 +1065,18 @@
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">القنيطرة</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Qunitra">القنيطرة</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_QunitraDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -1102,24 +1102,24 @@
                   src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
                   alt=""
                 />
-                 <img
+                <img
                   class="floral-2"
                   src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
                   alt=""
                 />
               </div>
-              <h3 class="ar-h3 secondary-5 name">تدمر</h3>
-              <p dir="rtl" class="ar-pargraph description">
+              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_PalmyraDes">تدمر</h3>
+              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_PalmyraDes">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span>الكافيهات: 9</span>
-                <span>الفنادق: 12</span>
+                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
+                <span data-i18n="slide_Hotel">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span>المطاعم: 8</span>
-                <span>المعالم: 6</span>
-                <span>نايت كلوب: 10</span>
+                <span data-i18n="slide_Resturant">المطاعم: 8</span>
+                <span data-i18n="slide_Landmark">المعالم: 6</span>
+                <span data-i18n="slide_club">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -1131,7 +1131,6 @@
       <div class="swiper-button-next swiper-navBtn my-next"></div>
       <div class="swiper-button-prev swiper-navBtn my-prev"></div>
       <!-- swiper-button-next & prev -->
-       
 
     </div>
 
@@ -1159,9 +1158,9 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">دمشق</h3>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_Damascus">دمشق</h3>
           <button class="modal-btn ar-h5">
-            <a class="modal-link" href="./governorates/damascus.html">فتح الدليل</a>
+            <a class="modal-link" href="./governorates/damascus.html" data-i18n="modal_link">فتح الدليل</a>
           </button>
         </div>
       </div>
@@ -1194,8 +1193,8 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">حلب</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_Aleppo">حلب</h3>
+          <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
         </div>
       </div>
     </div>
@@ -1227,8 +1226,8 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">حمص</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_Homs">حمص</h3>
+          <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
         </div>
       </div>
     </div>
@@ -1260,8 +1259,8 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">حماة</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_Hama">حماة</h3>
+          <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
         </div>
       </div>
     </div>
@@ -1293,8 +1292,8 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">تدمر</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_Palmyra">تدمر</h3>
+          <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
         </div>
       </div>
     </div>
@@ -1326,8 +1325,8 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">اللاذقية</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_Latakia">اللاذقية</h3>
+          <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
         </div>
       </div>
     </div>
@@ -1359,8 +1358,8 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">طرطوس</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_Tartus">طرطوس</h3>
+          <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
         </div>
       </div>
     </div>
@@ -1392,8 +1391,8 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">إدلب</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_Idleb">إدلب</h3>
+          <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
         </div>
       </div>
     </div>
@@ -1425,8 +1424,8 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">دير الزور</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_DerEzzor">دير الزور</h3>
+          <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
         </div>
       </div>
     </div>
@@ -1458,8 +1457,8 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">الرقة</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_Raqaa">الرقة</h3>
+          <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
         </div>
       </div>
     </div>
@@ -1491,8 +1490,8 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">الحسكة</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_Hasaka">الحسكة</h3>
+          <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
         </div>
       </div>
     </div>
@@ -1524,8 +1523,8 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">درعا</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_Daraa">درعا</h3>
+          <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
         </div>
       </div>
     </div>
@@ -1557,8 +1556,8 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">السويداء</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_Swidaa">السويداء</h3>
+          <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
         </div>
       </div>
     </div>
@@ -1590,8 +1589,8 @@
             <img class="modal-footer-floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
             <img class="modal-footer-floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
           </div>
-          <h3 class="ar-h3 secondary-5">القنيطرة</h3>
-          <button class="ar-h5">فتح الدليل</button>
+          <h3 class="ar-h3 secondary-5" data-i18n="modal_Qunitera">القنيطرة</h3>
+          <button class="ar-h5" data-i18n="modal_link">فتح الدليل</button>
         </div>
       </div>
     </div>
@@ -1605,8 +1604,8 @@
 
     <div class="productHeading">
       <h2 id="productsTitle" class="productTitle">
-        <span class="products secondary-5">المنتجات</span>
-        <span class="productsDes ar-font">
+        <span class="products secondary-5" data-i18n="home_product">المنتجات</span>
+        <span class="productsDes ar-font" data-i18n="home_productDet">
           اصنع رحلة كاملة واشترِ أجمل المنتجات بأسعار رائعة.
         </span>
       </h2>
@@ -1618,8 +1617,8 @@
         <div class="card-product">
           <img src="./images/others/visit syria logo colored 3.png" class="products-visitsyria" alt="visit syria">
           <img src="./images/products/handbag_01.png" class="products-bag" alt="حقيبة من المنتجات السورية">
-          <p class="ar-pargraph">حقيبة</p>
-          <h3 class="ar-font">الحب من سوريا</h3>
+          <p class="ar-pargraph" data-i18n="home_bag">حقيبة</p>
+          <h3 class="ar-font" data-i18n="home_bagDet">الحب من سوريا</h3>
         </div>
       </div>
 
@@ -1627,8 +1626,8 @@
         <div class="card-product">
           <img src="./images/others/visit syria logo colored 3.png" class="products-visitsyria" alt="visit syria">
           <img src="./images/products/handbag_01.png" class="products-bag" alt="حقيبة من المنتجات السورية">
-          <p class="ar-pargraph">حقيبة</p>
-          <h3 class="ar-font">الحب من سوريا</h3>
+          <p class="ar-pargraph" data-i18n="home_bag">حقيبة</p>
+          <h3 class="ar-font" data-i18n="home_bagDet">الحب من سوريا</h3>
         </div>
       </div>
 
@@ -1636,8 +1635,8 @@
         <div class="card-product">
           <img src="./images/others/visit syria logo colored 3.png" class="products-visitsyria" alt="visit syria">
           <img src="./images/products/handbag_01.png" class="products-bag" alt="حقيبة من المنتجات السورية">
-          <p class="ar-pargraph">حقيبة</p>
-          <h3 class="ar-font">الحب من سوريا</h3>
+          <p class="ar-pargraph" data-i18n="home_bag">حقيبة</p>
+          <h3 class="ar-font" data-i18n="home_bagDet">الحب من سوريا</h3>
         </div>
       </div>
 
@@ -1648,7 +1647,7 @@
 <section class="services" id="services" aria-labelledby="servicesTitle">
 <div class="container">
     <div class="servicesHead ">
-        <h2 id="servicesTitle" class="secondary-5 servicestitle">الخدمات</h2>
+        <h2 id="servicesTitle" class="secondary-5 servicestitle" data-i18n="home_services">الخدمات</h2>
     </div>
      
     <div class="service-1">
@@ -1659,10 +1658,10 @@
                 <div class="col-12 col-md-6 service-1-text">
                     <h3 class="service-1-heading">
                         <span class="title-number-service1 secondary-5" aria-hidden="true">1</span>
-                        <span class="title-service1 ar-font">البرامج السياحية</span>
+                        <span class="title-service1 ar-font" data-i18n="home_TourPrograms">البرامج السياحية</span>
                     </h3>
 
-                    <p class="service-1-lead ar-font">
+                    <p class="service-1-lead ar-font" data-i18n="home_TourProgramsDet">
                         كل سائح يحب أن يعرف وجهته، وكم ستكلفه الرحلة، وكم تستغرق من الوقت،
                         ومدى توفّر المكان، ليتمكن من الحجز والتحضير للذهاب والاستمتاع من دون أي مشاكل.
                         ولهذا سنقدم خدمة الدليل السياحي المجاني أو البرامج المدفوعة. وما يميز هذه الخدمة:
@@ -1674,30 +1673,30 @@
                             <div class="service1-icon1-img">
                                 <img src="./images/icons/suitcase.png" alt="" width="55" height="55" loading="lazy">
                             </div>
-                            <h4 class="ar-font">رحلة مريحة</h4>
-                            <p class="ar-font">برنامج متكامل للحجوزات، مع مرشد خاص، وإمكانية اختيار برنامجك ومرشدك.</p>
+                            <h4 class="ar-font" data-i18n="home_ComfortableJourney">رحلة مريحة</h4>
+                            <p class="ar-font" data-i18n="home_ComfortableJourneyDet">برنامج متكامل للحجوزات، مع مرشد خاص، وإمكانية اختيار برنامجك ومرشدك.</p>
                         </li>
                         <li class="service1-icon1">
                             <div class="service1-icon1-img">
                                 <img src="./images/icons/Map@3x.png" alt="" width="49" height="49" loading="lazy">
                             </div>
-                            <h4 class="ar-font">اكتشاف أكبر</h4>
-                            <p class="ar-font">شاهد أبرز المطاعم والمعالم في كل محافظة، مع التقييم والآراء والأسعار والعنوان، والمزيد.</p>
+                            <h4 class="ar-font" data-i18n="home_descovery">اكتشاف أكبر</h4>
+                            <p class="ar-font" data-i18n="home_descoveryDes">شاهد أبرز المطاعم والمعالم في كل محافظة، مع التقييم والآراء والأسعار والعنوان، والمزيد.</p>
                         </li>
                         
                         <li class="service1-icon1">
                             <div class="service1-icon1-img">
                                 <img src="./images/icons/Hourglass.png" alt="" width="55" height="55" loading="lazy">
                             </div>
-                            <h4 class="ar-font">مربح أكثر</h4>
-                            <p class="ar-font">معرفة الميزانية المطلوبة للرحلة والوقت اللازم، حتى تستفيد من وقتك وتسيح بشكل مريح وكامل.</p>
+                            <h4 class="ar-font" data-i18n="home_MoreProfitable">مربح أكثر</h4>
+                            <p class="ar-font" data-i18n="home_MoreProfitableDes">معرفة الميزانية المطلوبة للرحلة والوقت اللازم، حتى تستفيد من وقتك وتسيح بشكل مريح وكامل.</p>
                         </li>
                         <li class="service1-icon1">
                             <div class="service1-icon1-img">
                                 <img src="./images/icons/lightning.png" alt="" width="49" height="49" loading="lazy">
                             </div>
-                            <h4 class="ar-font">بحث أسرع</h4>
-                            <p class="ar-font">تجربة أسرع وأفضل عبر مشاهدة جميع الأماكن المميزة في سوريا وإضافتها إلى قائمتك السياحية.</p>
+                            <h4 class="ar-font"  data-i18n="home_FasterSearch">بحث أسرع</h4>
+                            <p class="ar-font " data-i18n="home_FasterSearchDes">تجربة أسرع وأفضل عبر مشاهدة جميع الأماكن المميزة في سوريا وإضافتها إلى قائمتك السياحية.</p>
                         </li>
                     </ul>
                 </div>
@@ -1727,7 +1726,7 @@
  
        
         <div class="col-12 col-md-6 service-Row2-text">
-            <p class="service-Row2-text-title ar-font">
+            <p class="service-Row2-text-title ar-font" data-i18n="home_customProgram">
                 وفي حال اختيارك لبرنامج مخصص أو مقترح منّا،
                 يمكنك اختيار أفضل المرشدين السياحيين لدينا لعيش جولة ممتعة وتجربة لا تُنسى.
             </p>
@@ -1738,14 +1737,14 @@
                 <li><img src="./images/others/person04.png" alt="مرشد سياحي" width="170" height="170" loading="lazy"></li>
             </ul>
  
-            <p class="service-Row2-text-note ar-font">
+            <p class="service-Row2-text-note ar-font" data-i18n="home_allProgram">
                 شاهد جميع البرامج أو الدليل السياحي المجاني من هنا،
                 أو تواصل معنا لبدء الخدمة التي تريدها أو للاستفسار.
             </p>
  
             <div class="service-Row2-actions d-flex flex-wrap gap-4">
-                <a href="#contact" class="btnHero btnContacts">التواصل</a>
-                <a href="#guide" class="btnHero btnGuide">الدليل السياحي</a>
+                <a href="#contact" class="btnHero btnContacts" data-i18n="home_contact">التواصل</a>
+                <a href="#guide" class="btnHero btnGuide" data-i18n="home_guide">الدليل السياحي</a>
             </div>
         </div>
  
@@ -1780,6 +1779,9 @@
                     <li class="route-photo route-photo-5">
                         <img src="./images/studio/landmarks_19.jpg" alt="صالة جلوس بمقاعد زرقاء" width="99" height="99" loading="lazy">
                         <span class="route-num" aria-hidden="true">5</span>
+                            <h4 class="ar-font"  data-i18n="home_FasterSearch">بحث أسرع</h4>
+                            <p class="ar-font " data-i18n="home_FasterSearchDes">تجربة أسرع وأفضل عبر مشاهدة جميع الأماكن المميزة في سوريا وإضافتها إلى قائمتك السياحية.</p>
+
                     </li>
                 </ol>
  
@@ -1797,19 +1799,19 @@
 
             <h3 class="service-1-heading">
                 <span class="title-number-service1 secondary-5" aria-hidden="true">2</span>
-                <span class="title-service2 ar-font">الدليل السياحي المجاني</span>
+                <span class="title-service2 ar-font" data-i18n="home_FreeGuide">الدليل السياحي المجاني</span>
             </h3>
 
-            <p class="service-1-lead ar-font">
+            <p class="service-1-lead ar-font" data-i18n="home_FreeGuideDes">
                 احصل على نظرة عامة وشاملة لكل الأماكن في المحافظة التي تختارها،
                 وتعرّف على أبرز المعالم والمطاعم والأماكن الترفيهية، مع تفاصيل تساعدك على التخطيط لرحلتك بكل سهولة.
             </p>
 
            
             <div class="service-Row3-tabs" aria-label="أقسام الدليل السياحي">
-                <button type="button" class="service-Row3-tab active ar-font" id="tab-landmarks" data-category="landmarks">المعالم السياحية</button>
-                <button type="button" class="service-Row3-tab ar-font"  id="tab-restaurants" tabindex="-1" data-category="restaurants">المطاعم</button>
-                <button type="button" class="service-Row3-tab ar-font" id="tab-hotels" tabindex="-1" data-category="hotels">الفنادق</button>
+                <button type="button" class="service-Row3-tab active ar-font" id="tab-landmarks" data-category="landmarks" data-i18n="home_TouristAttractions">المعالم السياحية</button>
+                <button type="button" class="service-Row3-tab ar-font"  id="tab-restaurants" tabindex="-1" data-category="restaurants" data-i18n="home_Resturant">المطاعم</button>
+                <button type="button" class="service-Row3-tab ar-font" id="tab-hotels" tabindex="-1" data-category="hotels" data-i18n="home_hotel">الفنادق</button>
             </div>
 
             <div id="guide-panel" role="tabpanel" aria-labelledby="tab-landmarks">
@@ -1820,12 +1822,12 @@
                 </ul>
             </div>
 
-            <p class="service3-note ar-font">
+            <p class="service3-note ar-font" data-i18n="home_Overview">
                 احصل على نظرة عامة وشاملة لكل الأماكن في المحافظة التي تختارها،
                 وتعرّف على أبرز المعالم والمطاعم والأماكن الترفيهية، مع تفاصيل تساعدك على التخطيط لرحلتك بكل سهولة.
             </p>
 
-            <a href="#guide" class="btnHero btn-service3-guide">الدليل السياحي</a>
+            <a href="#guide" class="btnHero btn-service3-guide" data-i18n="home_guide">الدليل السياحي</a>
         </div>
 
        
@@ -1842,7 +1844,7 @@
 
                 <div class="service-Row3-stat">
                     <p class="service-Row3-stat-number">+125</p>
-                    <p class="service-Row3-stat-label ar-font">مكان و معلم سياحي</p>
+                    <p class="service-Row3-stat-label ar-font" data-i18n="home_placeGuide">مكان و معلم سياحي</p>
                 </div>
             </div>
         </div>
@@ -1859,10 +1861,10 @@
         <div class="col-12 col-md-6 Row4-text">
             <h3 class="service-1-heading">
                 <span class="title-number-service1 secondary-5" aria-hidden="true">3</span>
-                <span class="title-service1 ar-font">الاشتراك معنا</span>
+                <span class="title-service1 ar-font" data-i18n="home_JoinUs">الاشتراك معنا</span>
             </h3>
  
-            <p class="service-1-lead ar-font">
+            <p class="service-1-lead ar-font" data-i18n="home_JoinUsDes">
                 وإذا لم تكن سائحًا داخليًا أو خارجيًا، يمكنك الاستفادة من العمل معنا وأن تكون المرشد السياحي القادم الخاص بنا،
                 وذلك ضمن شروط ومعايير معينة. بالإضافة إلى ذلك، يمكنك أيضًا إضافة مكانك الخاص،
                 سواء كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة،
@@ -1875,8 +1877,8 @@
                         <img src="./images/icons/Road_finish.png" alt="" width="48" height="48" loading="lazy">
                     </div>
                     <div class="service4-feature-text">
-                        <h4 class="ar-font">أضف مكانك الخاص إلى الدليل السياحي والبرامج.</h4>
-                        <p class="ar-font">سوريا جميلة بتنوعها وإبداع أماكنها، وبإضافة مكانك ستقدم صورة جميلة عن سوريا لكل زائر.</p>
+                        <h4 class="ar-font" data-i18n="home_YourPlace">أضف مكانك الخاص إلى الدليل السياحي والبرامج.</h4>
+                        <p class="ar-font" data-i18n="home_YourPlaceDes">سوريا جميلة بتنوعها وإبداع أماكنها، وبإضافة مكانك ستقدم صورة جميلة عن سوريا لكل زائر.</p>
                     </div>
                 </li>
                 <li class="service4-feature">
@@ -1884,13 +1886,13 @@
                         <img src="./images/icons/Group1.png" alt="" width="48" height="48" loading="lazy">
                     </div>
                     <div class="service4-feature-text">
-                        <h4 class="ar-font">انضم إلينا كمرشد سياحي.</h4>
-                        <p class="ar-font">نضع المعايير الاحترافية في أولوياتنا، ونساعدك لتكون مرشدنا القادم بأفضل صورة.</p>
+                        <h4 class="ar-font" data-i18n="home_JoinTourGuide">انضم إلينا كمرشد سياحي.</h4>
+                        <p class="ar-font" data-i18n="home_JoinTourGuideDes">نضع المعايير الاحترافية في أولوياتنا، ونساعدك لتكون مرشدنا القادم بأفضل صورة.</p>
                     </div>
                 </li>
             </ul>
         </div>
- 
+
         <!-- الصور (يسار الصفحة) -->
         <div class="col-12 col-md-6">
             <div class="Row4-collage">
@@ -1924,14 +1926,14 @@
     <div class="testimonials-container">
  
         <header class="testimonials-head">
-            <h2 id="testimonialsTitle" class="testimonials-title">الشهادات</h2>
-            <p class="testimonials-sub">ما قاله الآخرون عنا — أفضل المراجعات</p>
+            <h2 id="testimonialsTitle" class="testimonials-title" data-i18n="home_Testimonials">الشهادات</h2>
+            <p class="testimonials-sub" data-i18n="home_BestReviews">ما قاله الآخرون عنا — أفضل المراجعات</p>
         </header>
  
         <div class="testimonials-grid">
             <article class="testimonial testimonial--blue">
                 <div class="testimonial-card">
-                    <p class="testimonial-text">
+                    <p class="testimonial-text" data-i18n="home_testimonialtext">
                         كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة،
                         وذلك تحت شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا.
                     </p>
@@ -1946,14 +1948,14 @@
                 <div class="testimonial-person">
                     <img class="testimonial-avatar" src="./images/others/person04.png" alt="" width="104" height="104" loading="lazy">
                      <p class="testimonial-name">Aghiad Habib</p>
-                    <p class="testimonial-role">زيارة من الداخل</p>
+                    <p class="testimonial-role" data-i18n="home_testimonialrole">زيارة من الداخل</p>
                 </div>
             </article>
  
           
             <article class="testimonial testimonial--light">
                 <div class="testimonial-card">
-                    <p class="testimonial-text">
+                    <p class="testimonial-text" data-i18n="home_testimonialtext">
                         كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة،
                         وذلك تحت شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا.
                     </p>
@@ -1968,7 +1970,7 @@
                 <div class="testimonial-person">
                     <img class="testimonial-avatar" src="./images/others/person01.png" alt="" width="104" height="104" loading="lazy">
                     <p class="testimonial-name">Yamen nasri</p>
-                    <p class="testimonial-role">زيارة من الخارج</p>
+                    <p class="testimonial-role" data-i18n="home_testimonialout">زيارة من الخارج</p>
                 </div>
             </article>
  
@@ -1988,8 +1990,8 @@
       <div class="row">
         <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xm-12">
           <div class="coming-soon">
-            <h3 class="ar-h3 primary-9 text-end">قريبا تطبيق الموبايل الأول في سوريا</h3>
-            <p class="ar-pargraph mt-3 text-end">
+            <h3 class="ar-h3 primary-9 " data-i18n="footer_mobile">قريبا تطبيق الموبايل الأول في سوريا</h3>
+            <p class="ar-pargraph mt-3 " data-i18n="footer_mobile_detailes">
               دليلك السياحي الكامل سيصبح بين يديك، مصممًا ليكون أسهل وأكثر متعة
               وأسرع، ليمنحك تجربة سياحية غنية تجمع بين المعلومات الدقيقة
               والاكتشاف الممتع في كل خطوة.
@@ -2002,7 +2004,7 @@
       </div>
       <div class="news">
         <div class="ticker">
-          <p class="ar-pargraph news-item">
+          <p class="ar-pargraph news-item"data-i18n="news_text">
             كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل
             السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك
             معرفة المزيد عبر التواصل معنا.
@@ -2032,7 +2034,7 @@
 
   <!-- Grid container -->
   <div class="container p-4">
-    <h2 class="ar-h3 text-end mb-4">كانت رحلة لا تُنسى وأريد المزيد منها...</h2>
+    <h2 class="text-auto ar-h3 mb-4" data-i18n="Trip">كانت رحلة لا تُنسى وأريد المزيد منها...</h2>
     <hr class="mb-4">
     <!--Grid row-->
     <div class="row">
@@ -2049,7 +2051,7 @@
         </div>
               
 
-        <p class="ar-pargraph text-end mt-2">
+        <p class="text-auto ar-pargraph mt-2" data-i18n="footer_visitSyria_details">
     كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا.
         </p>
 
@@ -2079,59 +2081,62 @@
       <!--Grid column-->
 
       <!--Grid column-->
-      <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-end">
-        <h5 class="ar-h5 primary-8 mb-3">روابط سريعة</h5>
+      <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-auto">
+        <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_quick_link">روابط سريعة</h5>
 
-  <a href="./home.html">الرئيسية</a>
-  <a href="./guide.html">الدليل السياحي</a>
-  <a href="./store.html">المنتجات</a>
-  <a href="#!">البرامج</a>
-  <a href="#!">الخدمات</a>
-  <a href="./contact.html">التواصل</a>
-
-      </div>
-      <!--Grid column-->
-
-      <!--Grid column-->
-      <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-end">
-        <h5 class="ar-h5 primary-8 mb-3">دليل المحافظات</h5>
-        <a href="#!">حلب</a>
-        <a href="./governorates/damascus.html">دمشق</a>
-        <a href="#!">درعا</a>
-        <a href="#!">دير الزور</a>
-        <a href="#!">حماة</a>
-        <a href="#!">الحسكة</a>
-        <a href="#!">حمص</a>
-        <a href="#!">إدلب</a>
-        <a href="#!">اللاذقية</a>
-        <a href="#!">القنيطرة</a>
-        <a href="#!">الرقة</a>
-        <a href="#!">السويداء</a>
-        <a href="#!">طرطوس</a>
+  <a href="./home.html" data-i18n="footer_home">الرئيسية</a>
+  <a href="./guide.html" data-i18n="footer_guide">الدليل السياحي</a>
+  <a href="./store.html" data-i18n="footer_store">المنتجات</a>
+  <a href="#!" data-i18n="footer_programs">البرامج</a>
+  <a href="#!" data-i18n="footer_services">الخدمات</a>
+  <a href="./contact.html" data-i18n="footer_contact">التواصل</a>
 
       </div>
       <!--Grid column-->
 
       <!--Grid column-->
-      <div class="col-lg-3 col-md-6 mb-4 mb-md-0 text-end">
-        <h5 class="ar-h5 primary-8 mb-3"">التواصل</h5>
-        <p class="ar-pargraph">الإيميل: visitsyria@gmail.com</p>
-        <p class="ar-pargraph">رقم الموبايل: +963  994 123 223</p>
-        <p class="ar-pargraph">رابط الواتس أب</p>
+      <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-auto">
+        <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_guide">دليل المحافظات</h5>
+        <a href="#!" data-i18n="footer_aleppo">حلب</a>
+        <a href="./governorates/damascus.html" data-i18n="footer_damascus">دمشق</a>
+        <a href="#!" data-i18n="footer_daraa">درعا</a>
+        <a href="#!" data-i18n="footer_deirEzzor">دير الزور</a>
+        <a href="#!" data-i18n="footer_hama">حماة</a>
+        <a href="#!" data-i18n="footer_hasaka">الحسكة</a>
+        <a href="#!" data-i18n="footer_homs">حمص</a>
+        <a href="#!" data-i18n="footer_idleb">إدلب</a>
+        <a href="#!" data-i18n="footer_latakia">اللاذقية</a>
+        <a href="#!" data-i18n="footer_quneitra">القنيطرة</a>
+        <a href="#!" data-i18n="footer_raqqa">الرقة</a>
+        <a href="#!" data-i18n="footer_sweida">السويداء</a>
+        <a href="#!" data-i18n="footer_tartus">طرطوس</a>
+
+      </div>
+      <!--Grid column-->
+
+      <!--Grid column-->
+      <div class="col-lg-3 col-md-6 mb-4 mb-md-0 text-auto">
+        <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_contact">التواصل</h5>
+        <p class="ar-pargraph" data-i18n="footer_email">الإيميل: visitsyria@gmail.com</p>
+        <p class="ar-pargraph" data-i18n="footer_phoneNumber">رقم الموبايل: +963  994 123 223</p>
+        <p class="ar-pargraph" data-i18n="footer_whatsApp">رابط الواتس أب</p>
       </div>
       <!--Grid column-->
     </div>
     <!--Grid row-->
   </div>
+
   <!-- Grid container -->
 
   <!-- Copyright -->
   <div class="copyright p-3">
-      <p class="ar-pargraph">حقوق النشر 2026 - جميع الحقوق محفوظة</p>
-      <p class="ar-pargraph">
-        مدعوم بواسطة spotcode
+    <p class="ar-pargraph" data-i18n="footer_copyRight">حقوق النشر 2026 - جميع الحقوق محفوظة</p>
+    <div class="d-flex align-items-center gap-2">
+        <p class="ar-pargraph" data-i18n="footer_spotcode">
+            مدعوم بواسطة spotcode
+        </p>
         <img class="spotcode-logo" src="./images//icons/logo-orang.png" alt="">
-      </p>
+    </div>
   </div>
   <!-- Copyright -->
 </footer>
@@ -2154,6 +2159,8 @@
 <script src="./js/counter.js"></script>
 <script src="./js/citiesSlider.js"></script>
 <script src="./js/loading.js"></script>
+<script src="./js/language.js"></script>
+
 
   </body>
 </html>
