@@ -245,6 +245,66 @@ const translations = {
         form_howWeWork: "تعرّف على آلية عملنا",
         form_govGuide: "دليل المحافظات",
 
+        // Damascus Guide 
+
+        damascus_welcome: "مرحباً بك في الشام",
+        damascus_guideTitle: "دليل محافظة دمشق",
+        nav_home: "الرئيسية",
+        nav_guide: "الدليل السياحي",
+        slide_Damascus: "دمشق",
+        category_restaurants: "المطاعم",
+        cuisine_oriental: "شرقي",
+        cuisine_western: "غربي",
+        cuisine_grills: "مشاوي",
+        working_hours: "ساعات العمل:",
+        status_openNow: "مفتوح الآن",
+        contact_number: "رقم التواصل:",
+        feat_familyFriendly: "مناسب للعائلات",
+        feat_wifi: "واي فاي",
+        feat_takeaway: "طلبات خارجية",
+        feat_nature: "طبيعة",
+        feat_parking: "موقف سيارات",
+        btn_viewMore: "عرض المزيد",
+        rest_laCapitale_desc: "اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك.",
+        rest_laCapitale_address: "دمشق - شارع الحمرا - مقابل الجامع الأموي",
+        rest_laCapitale_hours: "8 صباحاً - 12 مساءً",
+        category_cafes: "الكافيهات",
+        cafe_alQishla_name: "القشلة",
+        cafe_alQishla_desc: "اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك.",
+        cafe_alQishla_address: "دمشق - شارع الحمرا - مقابل الجامع الأموي",
+        cafe_alQishla_hours: "8 صباحاً - 12 مساءً",
+        cafe_alNawfara_name: "النوفرة",
+        category_nightclubs: "نايت كلوب",
+        category_landmarks: "المعالم",
+        landmark_hijazStation_name: "محطة الحجاز",
+        category_hotels: "الفنادق",
+        damascus_famousFoodsTitle: "الأكلات المشهورة",
+        damascus_famousFoodsDesc: "تشتهر دمشق بأطباقها الشامية الأصيلة، ومن أبرزها التماري كعك والمعروك والناعم، إضافة إلى المأكولات الشرقية المتنوعة.",
+        home_places: "الكثير من الأماكن و المعالم",
+        home_placesDet: "اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك.",
+        damascus_digitalInfoTitle: "المعلومات الرقمية",
+        stat_year: "سنة",
+        stat_area: "مساحة",
+        stat_population: "نسمة",
+        damascus_bestTimeTitle: "أفضل أوقات الزيارة",
+        damascus_bestTimeDesc: "أفضل وقت لزيارة دمشق هو فصلا الربيع والخريف، وتحديدًا شهرا مايو وأكتوبر، حيث يكون الطقس لطيفًا ومعتدلًا ومناسبًا للتنزه والاستكشاف.",
+        month_may: "مايو",
+        weather_cold: "بارد",
+        damascus_jasmineTitle: "الشام أرض الياسمين",
+        damascus_jasmineDesc1: "تعد دمشق، أو الشام كما يحب أهلها تسميتها، من أقدم المدن المأهولة في العالم، حيث يمتد تاريخها لآلاف السنين لتكون شاهدة على تعاقب حضارات عظيمة. يعود استيطانها إلى الألفية السابعة قبل الميلاد، مما يجعلها من أوائل المدن التي عرفها الإنسان، وقد ذكرت في العديد من النصوص التاريخية والدينية القديمة. كانت دمشق محطة رئيسية على طرق التجارة القديمة، ومركزًا ثقافيًا ودينيًا واقتصاديًا مهمًا في المنطقة، تربط بين الشرق والغرب، وتلتقي فيها القوافل والتجار والعلماء.",
+        damascus_jasmineDesc2: "عبر تاريخها الطويل، احتضنت دمشق آثارًا ومعالم تعكس عراقة الحضارة العربية والإسلامية، من الجامع الأموي الذي يعد من أعظم المساجد في العالم، إلى أسواقها القديمة مثل سوق الحميدية والبزورية، وأزقتها التاريخية التي تحكي قصصًا من عصور مختلفة. وقد تعاقبت عليها حضارات متعددة، من الآراميين واليونانيين والرومان، إلى الفتح الإسلامي والعصور الأموية والعباسية والأيوبية والمملوكية والعثمانية، تاركةً بصماتها في العمارة والثقافة والتراث.",
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -493,6 +553,65 @@ const translations = {
         form_learnMore: "To Learn More:",
         form_howWeWork: "Learn How We Work",
         form_govGuide: "Governorates Guide",
+
+
+        // Damascus Guide ------------------------
+
+        damascus_welcome: "Welcome to Al-Sham",
+        damascus_guideTitle: "Damascus Governorate Guide",
+        nav_home: "Home",
+        nav_guide: "Travel Guide",
+        slide_Damascus: "Damascus",
+        category_restaurants: "Restaurants",
+        cuisine_oriental: "Oriental",
+        cuisine_western: "Western",
+        cuisine_grills: "Grills",
+        working_hours: "Working Hours:",
+        status_openNow: "Open Now",
+        contact_number: "Contact Number:",
+        feat_familyFriendly: "Family-Friendly",
+        feat_wifi: "Wi-Fi",
+        feat_takeaway: "Takeaway",
+        feat_nature: "Nature",
+        feat_parking: "Parking",
+        btn_viewMore: "View More",
+        rest_laCapitale_desc: "Discover Syria’s landmarks and entertainment venues—from standout restaurants and cafés—quickly and with full details, through the travel guide we provide for you.",
+        rest_laCapitale_address: "Damascus - Al-Hamra Street - Opposite the Umayyad Mosque",
+        rest_laCapitale_hours: "8:00 AM - 12:00 AM",
+        category_cafes: "Cafés",
+        cafe_alQishla_name: "Al-Qishla",
+        cafe_alQishla_desc: "Discover Syria’s landmarks and entertainment venues—from standout restaurants and cafés—quickly and with full details, through the travel guide we provide for you.",
+        cafe_alQishla_address: "Damascus - Al-Hamra Street - Opposite the Umayyad Mosque",
+        cafe_alQishla_hours: "8:00 AM - 12:00 AM",
+        cafe_alNawfara_name: "Al-Nawfara",
+        category_nightclubs: "Nightclubs",
+        category_landmarks: "Landmarks",
+        landmark_hijazStation_name: "Hejaz Railway Station",
+        category_hotels: "Hotels",
+        damascus_famousFoodsTitle: "Famous Dishes",
+        damascus_famousFoodsDesc: "Damascus is famous for its authentic Levantine dishes, most notably Tamari Ka'ak, Maarouk, and Na'em, in addition to a rich variety of Oriental cuisine.",
+        home_places: "Many places and landmarks",
+        home_placesDet: "Discover Syria’s landmarks and entertainment venues—from standout restaurants and cafés—quickly and with full details, through the travel guide we provide for you.",
+        damascus_digitalInfoTitle: "Digital Information",
+        stat_year: "Years",
+        stat_area: "Area",
+        stat_population: "Population",
+        damascus_bestTimeTitle: "Best Time to Visit",
+        damascus_bestTimeDesc: "The best time to visit Damascus is during spring and autumn, specifically in May and October, when the weather is pleasant, mild, and ideal for strolling and exploring.",
+        month_may: "May",
+        weather_cold: "Cold",
+        damascus_jasmineTitle: "Al-Sham, Land of Jasmine",
+        damascus_jasmineDesc1: "Damascus—or Al-Sham, as its locals affectionately call it—is one of the oldest continuously inhabited cities in the world, with a history spanning thousands of years as a witness to the rise and fall of great civilizations. Its settlement dates back to the 7th millennium BC, making it one of the earliest cities known to humanity, mentioned in numerous ancient historical and religious texts. Damascus served as a major hub along ancient trade routes and stood as a vital cultural, religious, and economic center in the region, bridging East and West where caravans, merchants, and scholars converged.",
+        damascus_jasmineDesc2: "Throughout its long history, Damascus has embraced monuments and landmarks reflecting the grandeur of Arab and Islamic civilization—from the Umayyad Mosque, considered one of the greatest mosques in the world, to its ancient souks such as Al-Hamidiyah and Al-Buzuriyah, and its historic alleyways that tell stories from different eras. Numerous civilizations succeeded one another here—from the Arameans, Greeks, and Romans to the Islamic conquest and the Umayyad, Abbasid, Ayyubid, Mamluk, and Ottoman periods—leaving their enduring mark on its architecture, culture, and heritage.",
+
+
+
+
+
+
+
+
+
 
 
 

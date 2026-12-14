@@ -1,5 +1,5 @@
 /*
-  منطق العداد (شاشة التحميل 10 ثوانٍ)
+  منطق العداد (شاشة التحميل 5 ثوانٍ)
   يقوم بالعد التنازلي ثم إخفاء الشاشة وتفعيل تصفح الموقع
  */
 
@@ -23,7 +23,7 @@
 
         const loadingScreen = document.getElementById("loading-screen");
 
-        let timeLeft = 1;
+        let timeLeft = 4;
 
         const countdownInterval = setInterval(() => {
             timeLeft--;
