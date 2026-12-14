@@ -12,6 +12,7 @@ const translations = {
         hero_title: "اقتنِ ما يميزك",
         home: "الرئيسية",
         store: "المتجر",
+        guide: "الدليل السياحي",
         secondary_title: "خذ معك ذكرياتك الجميلة من عندنا",
         details: "لدينا متجر يضم كافة المستلزمات التي تكمل تجربتك عند زيارتك لسوريا. منتجاتنا مصنوعة يدويًا بصناعة محلية عالية الجودة، وتحمل رسومات عصرية مميزة ومتنوعة. تجدونها في متجرنا الواقع في منطقة باب شرقي.",
         click_location: "انقر هنا لعرض موقع المحل.",
@@ -102,26 +103,30 @@ const translations = {
         slide_AleppoDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
         slide_Damascus: "دمشق",
         slide_DamascusDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
-        slide_Damascus: "دمشق",
-        slide_DamascusDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
-        slide_Damascus: "دمشق",
-        slide_DamascusDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
-        slide_Damascus: "دمشق",
-        slide_DamascusDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
-        slide_Damascus: "دمشق",
-        slide_DamascusDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
-        slide_Damascus: "دمشق",
-        slide_DamascusDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
-        slide_Damascus: "دمشق",
-        slide_DamascusDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
-        slide_Damascus: "دمشق",
-        slide_DamascusDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
-        slide_Damascus: "دمشق",
-        slide_DamascusDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
-        slide_Damascus: "دمشق",
-        slide_DamascusDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
-        slide_Damascus: "دمشق",
-        slide_DamascusDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
+        slide_Homs: "حمص",
+        slide_HomsDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
+        slide_Hama: "حماه",
+        slide_HamaDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
+        slide_Latakia: "اللاذقية",
+        slide_LatakiaDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
+        slide_Tartus: "طرطوس",
+        slide_TartusDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
+        slide_Idleb: "إدلب",
+        slide_IdlebDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
+        slide_DerEzzor: "دير الزور",
+        slide_DerEzzorDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
+        slide_Raqa: "الرقة",
+        slide_RaqaDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
+        slide_Hasaka: "الحسكة",
+        slide_HasakaDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
+        slide_Daraa: "درعا",
+        slide_DaraaDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
+        slide_Swida: "السويداء",
+        slide_SwidaDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
+        slide_Qunitra: "القنيطرة",
+        slide_QunitraDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
+        slide_Palmyra: "تدمر",
+        slide_PalmyraDes: "أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.",
         slide_Coffe: "الكافيهات: 9",
         slide_Hotel: "الفنادق: 12",
         slide_Resturant: "المطاعم: 8",
@@ -180,6 +185,26 @@ const translations = {
         home_testimonialrole: "زيارة من الداخل",
         home_testimonialout: "زيارة من الخارج",
 
+        // ----------------- Guide Page --------------------------------
+        guide_welcome: "أهلا بكم في الدليل السياحي",
+        guide_BeautyCountry: "اكتشف جمال بلادنا",
+        guide_governoratespirit: "لكل محافظة روحها الخاصة التي تميزها.",
+        guide_guideDetails: "من المفيد أن تعرف ما يوجد في بلدنا من مطاعم وأماكن ترفيهية، ولهذا سنقدم لكم خدمة الدليل السياحي ليكون نقطة الانطلاق لكم، سواء كنت سائحًا من الخارج أو كنت من البلد وتريد اكتشاف الجديد والرائج بشكل أسرع وأجمل.",
+        guide_guideDetails1: "دليلنا السياحي سيقدم تفاصيل لكل محافظة تختارها، وستشاهد أبرز المطاعم والكافيهات والمعالم والنايت كلوب والفنادق، في حال كنت تريد الإقامة لفترة معينة.",
+        guide_guideDetails2: "تفاصيلنا ستكون كافية وغزيرة، ويمكنكم معرفة المزيد باختياركم المحافظة.",
+        guide_choosgovernorate: "اختر المحافظة",
+        guide_commingSoon: "قريباً !!",
+        guide_newApp: "نقوم بإطلاق تطبيقنا الجديد في سوريا، ليتمتع بميزات لم تكن موجودة من قبل، ونمنحكم تجربة لن تنسوها.",
+        guide_information: "لمعلومات التي تصلنا هي معلومات دقيقة وحديثة، وسنعمل على تحديث قاعدة البيانات باستمرار حتى لا تشعروا بأي اختلاف أثناء بدء التجربة.",
+        guide_InformationAccuracy: "دقة المعلومات",
+        guide_CoveredPlaces: "الأماكن التي تم تغطيتها",
+        guide_CoveredPlaces1: "تم اختيار الأماكن بناءً على التقييم المحلي، واختيارنا للمعالم سيكون بهدف رسم الصورة الثقافية السورية الرائعة في عقولنا. أما المطاعم والكافيهات والنايت كلوب، فقد تم اختيار الأشهر منها والتي تقدم أجمل التجارب، مع العلم أنه سيتم إضافة وتجديد القوائم بشكل مستمر.",
+        guide_CoveredPlaces2: "في حال كنت لا تعرف من أين تبدأ وتجد صعوبة في اكتشاف البلد، وقد يكون ذلك صعبًا قليلًا كسائح أجنبي، يمكنك التواصل معنا، ونقدم لكم أفضل البرامج السياحية التي تناسب ميزانيتك ووقتك.",
+        guide_SyrianGovernorates: "المحافظات السورية",
+
+
+
+
 
 
 
@@ -215,6 +240,7 @@ const translations = {
         hero_title: "Own What Makes You Unique",
         home: "Home",
         store: "Store",
+        guide: "Guide",
         secondary_title: "Take unforgettable memories home with you",
         details: "We have a store featuring everything you need to complete your experience when visiting Syria. Our products are locally handcrafted with high quality, showcasing unique and diverse modern designs. Find them at our shop located in the Bab Sharqi area",
         click_location: "Click here to view store location",
@@ -386,6 +412,28 @@ const translations = {
         home_testimonialtext: "Whether it’s a restaurant, hotel, or entertainment venue, join our free travel guide or special programs, subject to specific terms as well. You can find out more by contacting us.",
         home_testimonialrole: "Inside Tour",
         home_testimonialout: "International Visit",
+
+        // ----------------- Guide Page --------------------------------
+        guide_welcome: "Welcome to the Travel Guide",
+        guide_BeautyCountry: "Discover the Beauty of Our Country",
+        guide_governoratespirit: "Every governorate has its own unique spirit that sets it apart.",
+        guide_guideDetails: "It is always helpful to know the restaurants and entertainment venues our country has to offer. That is why we provide our travel guide service to be your starting point—whether you are a tourist visiting from abroad or a local looking to discover what’s new and trending faster and in a more enjoyable way.",
+        guide_guideDetails1: "Our travel guide provides full details for every governorate you select, showcasing top restaurants, cafés, landmarks, nightclubs, and hotels in case you plan to stay for a while.",
+        guide_guideDetails2: "Our details will be comprehensive and rich, and you can discover more simply by selecting a governorate.",
+        guide_choosgovernorate: "Choose a Governorate",
+        guide_commingSoon: "Coming Soon !!",
+        guide_newApp: "We are launching our new app in Syria, packed with never-before-seen features to give you an experience you will never forget.",
+        guide_information: "The information we receive is accurate and up-to-date, and we will continuously update our database so you never notice any discrepancies when starting your experience.",
+        guide_InformationAccuracy: "Information Accuracy",
+        guide_CoveredPlaces: "Covered Places",
+        guide_CoveredPlaces1: "Places are selected based on local ratings, and our choice of landmarks is aimed at painting a wonderful picture of Syrian culture in our minds. As for restaurants, cafés, and nightclubs, we have selected the most popular ones that offer the finest experiences, noting that our lists will be continuously updated and expanded.",
+        guide_CoveredPlaces2: "If you don’t know where to start and find it difficult to explore the country—which can be a bit challenging as a foreign tourist—you can reach out to us, and we will offer you the best tourism programs tailored to your budget and schedule.",
+        guide_SyrianGovernorates: "Syrian Governorates",
+
+
+
+
+
 
 
 

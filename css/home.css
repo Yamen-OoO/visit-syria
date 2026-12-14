@@ -32,19 +32,16 @@
 .herorow {
   min-height: 100vh;
   position: relative;
-  /* مهم لضمان تموضع العناصر المطلقة بداخله بدقة */
 }
 
 .heroContent {
   position: absolute;
   top: 35%;
   inset-inline-start: 8%;
-  /* يمين في العربية، ويسار في الإنجليزية تلقائياً */
   width: min(544px, 45%);
   height: auto;
   z-index: 2;
   text-align: start;
-  /* يمحاذي النص لليمين في العربية ولليسار في الإنجليزية */
 }
 
 .welcomeText {
