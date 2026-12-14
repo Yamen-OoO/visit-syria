@@ -180,6 +180,17 @@ header a:hover {
 
 }
 
+.text-auto {
+    direction: rtl;
+    text-align: right;
+}
+
+html[lang="en"] .text-auto,
+[dir="ltr"] .text-auto {
+    direction: ltr;
+    text-align: left;
+}
+
 
 
 

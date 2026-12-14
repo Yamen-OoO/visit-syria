@@ -202,27 +202,48 @@ const translations = {
         guide_CoveredPlaces2: "في حال كنت لا تعرف من أين تبدأ وتجد صعوبة في اكتشاف البلد، وقد يكون ذلك صعبًا قليلًا كسائح أجنبي، يمكنك التواصل معنا، ونقدم لكم أفضل البرامج السياحية التي تناسب ميزانيتك ووقتك.",
         guide_SyrianGovernorates: "المحافظات السورية",
 
+        //Contact page ------------------------------------
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        contact_onlineText: "لنكون على تواصل",
+        contact_ContactUs: "تواصل معنا",
+        contact_start: "لنبدأ معاً",
+        contact_ContactOptions: "يمكنك التواصل معنا عبر الخيارات المتاحة أدناه:",
+        contact_Question: "إن كان لديك استفسار عن خدماتنا، أو رغبة في استشارة حول التخطيط الضريبي، أو حاجة لتحديد موعد استشارة، ففريقنا من الخبراء جاهز لخدمتك.",
+        contact_Phone: "الهاتف",
+        contact_Office: "المكتب الرئيسي: 800 123 4567",
+        contact_Sales: "المبيعات : 800 123 4567",
+        contact_Costumers: "دعم العملاء: 800 123 4567",
+        contact_storeAddressTitle: "عنوان المحل",
+        contact_storeAddress: "123 شارع المالية، جناح 456،<br>سيتيفيل، الولاية، 12345",
+        contact_workingHoursTitle: "ساعات العمل",
+        contact_monFri: "الاثنين إلى الجمعة: 9:00 صباحًا - 6:00 مساءً",
+        contact_sat: "السبت: 10:00 صباحًا - 2:00 مساءً",
+        contact_sun: "الأحد: مغلق",
+        contact_emailTitle: "البريد الإلكتروني",
+        contact_generalInquiries: "الاستفسارات العامة:",
+        contact_customerSupportEmail: "دعم العملاء:",
+        contact_availability247: "متوفرون على مدار الساعة 24/7 — دعم مستمر طوال اليوم لتلبية جميع احتياجاتك، في أي وقت.",
+        form_badge: "نموذج التواصل",
+        form_heading: "ابقَ على تواصل مع فريقنا",
+        form_nameLabel: "الاسم",
+        form_namePlaceholder: "أدخل اسمك",
+        form_emailLabel: "الإيميل",
+        form_emailPlaceholder: "أدخل الإيميل",
+        form_phoneLabel: "رقم الموبايل",
+        form_phonePlaceholder: "أدخل رقم الموبايل",
+        form_govLabel: "المحافظة",
+        form_govPlaceholder: "أدخل المحافظة",
+        form_notesLabel: "معلومات إضافية",
+        form_notesPlaceholder: "ملاحظات",
+        form_submitBtn: "إرسال",
+        form_expMoreThan: "أكثر من",
+        form_expYears: "أعوام من الخبرة",
+        form_joinUs: "انضم إلينا",
+        form_clientsCount: "أكثر من 100 عميل حول العالم!",
+        form_responseTime: "الرد عادةً خلال 24 ساعة خلال أيام العمل.",
+        form_learnMore: "لمعرفة المزيد:",
+        form_howWeWork: "تعرّف على آلية عملنا",
+        form_govGuide: "دليل المحافظات",
 
 
 
@@ -430,6 +451,54 @@ const translations = {
         guide_CoveredPlaces2: "If you don’t know where to start and find it difficult to explore the country—which can be a bit challenging as a foreign tourist—you can reach out to us, and we will offer you the best tourism programs tailored to your budget and schedule.",
         guide_SyrianGovernorates: "Syrian Governorates",
 
+        // Contact page -------------------------------------------------
+
+        contact_onlineText: "Let's Stay in Touch",
+        contact_ContactUs: "Contact Us",
+        contact_start: "Let's Start Together",
+        contact_ContactOptions: "You can contact us through the options available below:",
+        contact_Question: "Whether you have an inquiry about our services, wish to seek advice on tax planning, or need to schedule a consultation, our team of experts is ready to serve you.",
+        contact_Phone: "Phone",
+        contact_Office: "Main Office: 800 123 4567",
+        contact_Sales: "Sales: 800 123 4567",
+        contact_Costumers: "Customer Support: 800 123 4567",
+        contact_storeAddressTitle: "Store Address",
+        contact_storeAddress: "123 Finance Street, Suite 456,<br>Cityville, State, 12345",
+        contact_workingHoursTitle: "Working Hours",
+        contact_monFri: "Monday to Friday: 9:00 AM - 6:00 PM",
+        contact_sat: "Saturday: 10:00 AM - 2:00 PM",
+        contact_sun: "Sunday: Closed",
+        contact_emailTitle: "Email",
+        contact_generalInquiries: "General Inquiries:",
+        contact_customerSupportEmail: "Customer Support:",
+        contact_availability247: "Available 24/7 — Continuous around-the-clock support to meet all your needs, anytime.",
+        form_badge: "Contact Form",
+        form_heading: "Stay in Touch with Our Team",
+        form_nameLabel: "Name",
+        form_namePlaceholder: "Enter your name",
+        form_emailLabel: "Email",
+        form_emailPlaceholder: "Enter your email",
+        form_phoneLabel: "Mobile Number",
+        form_phonePlaceholder: "Enter your mobile number",
+        form_govLabel: "Governorate",
+        form_govPlaceholder: "Enter the governorate",
+        form_notesLabel: "Additional Information",
+        form_notesPlaceholder: "Notes",
+        form_submitBtn: "Submit",
+        form_expMoreThan: "More than",
+        form_expYears: "Years of Experience",
+        form_joinUs: "Join Us",
+        form_clientsCount: "Over 100 clients worldwide!",
+        form_responseTime: "Usually responds within 24 hours on business days.",
+        form_learnMore: "To Learn More:",
+        form_howWeWork: "Learn How We Work",
+        form_govGuide: "Governorates Guide",
+
+
+
+
+
+
 
 
 
@@ -460,7 +529,6 @@ document.addEventListener("DOMContentLoaded", () => {
         document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
 
 
-        initCitiesSwiper();
 
         if (bootstrapLink) {
             bootstrapLink.href = lang === "ar"
@@ -476,9 +544,18 @@ document.addEventListener("DOMContentLoaded", () => {
         document.querySelectorAll("[data-i18n]").forEach(el => {
             const key = el.getAttribute("data-i18n");
             if (translations[lang] && translations[lang][key]) {
-                el.textContent = translations[lang][key];
+                el.innerHTML = translations[lang][key];
             }
         });
+        document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+            const key = el.getAttribute("data-i18n-placeholder");
+            if (typeof translations !== "undefined" && translations[lang] && translations[lang][key]) {
+                el.setAttribute("placeholder", translations[lang][key]);
+            }
+        });
+        if (typeof initCitiesSwiper === "function") {
+            initCitiesSwiper();
+        }
     }
 
     const savedLang = localStorage.getItem("site_lang") || "ar";

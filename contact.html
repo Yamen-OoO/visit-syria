@@ -63,26 +63,26 @@
             <!-- navbar-links -->
             <ul class="navbar-nav mb-2 mb-lg-0">
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="./home.html"
+                <a class="nav-link active" aria-current="page" href="./home.html" data-i18n="nav_home"
                   >الرئيسية</a
                 >
               </li>
               <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="./guide.html"
+                <a class="nav-link" aria-current="page" href="./guide.html" data-i18n="nav_guide"
                   >الدليل السياحي</a
                 >
               </li>
               <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="./store.html">المنتجات</a>
+                <a class="nav-link" aria-current="page" href="./store.html" data-i18n="nav_store">المنتجات</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="">البرامج</a>
+                <a class="nav-link" aria-current="page" href="" data-i18n="nav_programs">البرامج</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="">الخدمات</a>
+                <a class="nav-link" aria-current="page" href="" data-i18n="nav_services">الخدمات</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="./contact.html">التواصل</a>
+                <a class="nav-link" aria-current="page" href="./contact.html" data-i18n="nav_contact">التواصل</a>
               </li>
               <!-- navbar-links -->
 
@@ -90,11 +90,11 @@
               <li class="nav-item">
                 <div class="navbar-settings">
                   <div class="navbar-language">
-                    <button type="button" class="language-btn" disabled>
+                    <button type="button" class="language-btn" data-lang="ar" disabled>
                       عربية
                     </button>
                     <div class="divider">|</div>
-                    <button type="button" class="language-btn">EN</button>
+                    <button type="button" class="language-btn" data-lang="en">EN</button>
                   </div>
                   <!-- navbar-language-change -->
 
@@ -120,12 +120,12 @@
         <section id="main-section " class="main-section min-vh-75">
             <div class="container">
                 <div class="row align-items-center py-5">
-                    <div class="col-12 col-lg-6 text-end">
+                    <div class="col-12 col-lg-6 ">
                         <header>
-                            <h2 class="secondary-5 online-text">لنكون على تواصل</h2>
-                            <h1 class="ar-font ar-display-3 fw-bold">تواصل معنا</h1>
+                            <h2 class="secondary-5 online-text" data-i18n="contact_onlineText">لنكون على تواصل</h2>
+                            <h1 class="ar-font ar-display-3 fw-bold" data-i18n="contact_ContactUs">تواصل معنا</h1>
                             <p class="ar-font ar-pargraph">
-                                <a href="home.html" class="d-inline text-decoration-none text-reset">الرئيسية</a> &gt; التواصل
+                              <a href="home.html" class="d-inline text-decoration-none text-reset" data-i18n="home">الرئيسية</a> &gt; <span data-i18n="contact">التواصل</span> 
                             </p>
                         </header>
                     </div>
@@ -139,41 +139,45 @@
         </section>
         <section id="contact-option-section" class="contact-option-section ">
             <div class="container">
-                <p class="primary-8 letsgo-text text-end">لنبدا معا</p>
+                <p class="primary-8 letsgo-text" data-i18n="contact_start">لنبدا معا</p>
                 <div class="row pb-5">
-                    <div class="col-lg-5 text-end">
-                        <h2 class="fw-bold ar-h2 ar-font">يمكنك التواصل معنا عبر الخيارات المتاحة أدناه:</h2>
+                    <div class="col-lg-5 ">
+                        <h2 class="fw-bold ar-h2 ar-font" data-i18n="contact_ContactOptions">يمكنك التواصل معنا عبر الخيارات المتاحة أدناه:</h2>
                     </div>
-                    <div class="p-0 col-lg-6 text-end">
-                        <h5 class="ar-h5 light-text-gray-2 ar-font">
+                    <div class="p-0 col-lg-6 ">
+                        <h5 class="ar-h5 light-text-gray-2 ar-font" data-i18n="contact_Question">
                             إن كان لديك استفسار عن خدماتنا، أو رغبة في استشارة حول التخطيط الضريبي، أو حاجة لتحديد موعد استشارة، ففريقنا من الخبراء جاهز لخدمتك.
                         </h5>
                     </div>
                 </div>
                 <div class="row flex-wrap justify-content-around align-items-center">
-                    <div class="col-12 col-lg-4 text-center text-lg-end">
+                    <div class="col-12 col-lg-4 text-center ">
                         <article>
                             <img src="./images/studio/landmarks_07.jpg" class="contact-img primary-6" alt="" loading="lazy">
                         </article>
                     </div>
                     <div class="col-12 col-lg-6 col-xl-8 mt-5">
                         <div class="row">
-                            <div class="d-flex flex-column flex-xl-row  align-items-center align-items-xl-start text-center text-xl-end col-12 col-md-6">
+                            <div class="d-flex flex-column flex-xl-row  align-items-center align-items-xl-start text-center text-xl-start col-12 col-md-6">
                                 <div class="icon-container d-flex justify-content-center align-items-center mb-lg-3  px-4">
                                     <img src="./images/icons/Phone.png"  alt="">
                                 </div>
                                 <div>
-                                    <h5 class="fw-bold ar-font">الهاتف</h5>
-                                    <p class="ar-pargraph ar-font light-text-gray-2">المكتب الرئيسي: 800 123 4567 <br>المبيعات: 800 123 4567 <br>دعم العملاء: 800 123 4567</p>
+                                    <h5 class="fw-bold ar-font  text-auto" data-i18n="contact_Phone">الهاتف</h5>
+                                    <p class="ar-pargraph ar-font light-text-gray-2  text-auto">
+                                        <span data-i18n="contact_Office">المكتب الرئيسي: 800 123 4567</span><br>
+                                        <span data-i18n="contact_Sales">المبيعات: 800 123 4567</span><br>
+                                        <span data-i18n="contact_Costumers">دعم العملاء: 800 123 4567</span>
+                                    </p>
                                 </div>
                             </div>
-                            <div class="d-flex flex-column flex-xl-row align-items-center align-items-xl-start text-center text-xl-end col-12 col-md-6">
+                            <div class="d-flex flex-column flex-xl-row align-items-center align-items-xl-start  col-12 col-md-6 text-auto">
                                     <div class="icon-container d-flex justify-content-center align-items-center mb-lg-3 px-4">
                                     <img src="./images/icons/location-01.png" class="secondary-4" alt="">
                                 </div>
                                 <div>
-                                    <h5 class="fw-bold ar-font">عنوان المحل</h5>
-                                    <p class="ar-pargraph ar-font light-text-gray-2">123 شارع المالية، جناح 456،<br>سيتيفيل، الولاية، 12345</p>
+                                    <h5 class="fw-bold ar-font" data-i18n="contact_storeAddressTitle">عنوان المحل</h5>
+                                    <p class="ar-pargraph ar-font light-text-gray-2" data-i18n="contact_storeAddress">123 شارع المالية، جناح 456،<br>سيتيفيل، الولاية، 12345</p>
                                 </div>
                             </div>
                             <div class="d-flex flex-column flex-xl-row align-items-center align-items-xl-start text-center text-xl-end col-12 col-md-6 mt-0 mt-lg-5">
@@ -181,8 +185,12 @@
                                     <img src="./images/icons/Time.png"  alt="">
                                 </div>
                                 <div>
-                                    <h5 class="fw-bold ar-font">ساعات العمل</h5>
-                                    <p class="ar-pargraph ar-font light-text-gray-2">الاثنين إلى الجمعة: 9:00 صباحًا - 6:00 مساءً <br>السبت: 10:00 صباحًا - 2:00 مساءً <br>الأحد: مغلق</p>
+                                    <h5 class="fw-bold ar-font text-auto" data-i18n="contact_workingHoursTitle">ساعات العمل</h5>
+                                    <p class="ar-pargraph ar-font light-text-gray-2 text-auto">
+                                        <span data-i18n="contact_monFri">الاثنين إلى الجمعة: 9:00 صباحًا - 6:00 مساءً</span><br>
+                                        <span data-i18n="contact_sat">السبت: 10:00 صباحًا - 2:00 مساءً</span><br>
+                                        <span data-i18n="contact_sun">الأحد: مغلق</span>
+                                    </p>
                                 </div>
                             </div>
                             <div class="d-flex flex-column flex-xl-row align-items-center align-items-xl-start text-center text-xl-end col-12 col-md-6 mt-0 mt-lg-5">
@@ -190,14 +198,19 @@
                                     <img src="./images/icons/Message.png" class="secondary-4" alt="">
                                 </div>
                                 <div>
-                                    <h5 class="fw-bold ar-font">البريد الإلكتروني</h5>
-                                    <p class="ar-pargraph ar-font light-text-gray-2">الاستفسارات العامة: info@youraccountingfirm.com <br>دعم العملاء: support@youraccountingfirm.com</p>
+                                    <h5 class="fw-bold ar-font text-auto" data-i18n="contact_emailTitle">البريد الإلكتروني</h5>
+                                    <p class="ar-pargraph ar-font light-text-gray-2 text-auto">
+                                        <span data-i18n="contact_generalInquiries">الاستفسارات العامة:</span><br>
+                                        <a href="mailto:info@youraccountingfirm.com" dir="ltr" class="text-decoration-none light-text-gray-2">info@youraccountingfirm.com</a><br>
+                                        <span data-i18n="contact_customerSupportEmail">دعم العملاء:</span><br>
+                                        <a href="mailto:support@youraccountingfirm.com" dir="ltr" class="text-decoration-none light-text-gray-2">support@youraccountingfirm.com</a>
+                                    </p>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <p class="ar-pargraph ar-font text-center mt-5">متوفرون على مدار الساعة 24/7 — دعم مستمر طوال اليوم لتلبية جميع احتياجاتك، في أي وقت.</p>
+                <p class="ar-pargraph ar-font text-center mt-5" data-i18n="contact_availability247">متوفرون على مدار الساعة 24/7 — دعم مستمر طوال اليوم لتلبية جميع احتياجاتك، في أي وقت.</p>
                 <div class="contact-map">
                     <img src="./images/others/Map.jpg" class="img-fluid" alt="">
                 </div>
@@ -205,38 +218,38 @@
         </section>
         <section  class="contact-form-section  min-vh-75">           
             <div class="container ">
-                <p class="primary-8 contactForm-text">نموذج التواصل</p>
+                <p class="primary-8 contactForm-text" data-i18n="form_badge">نموذج التواصل</p>
                 <div class="row gap-5">
                     <div class="col-lg-6">
                         <div class="mt-2">
-                        <h2 class="fw-bold ar-h2 ar-font mb-4 ">ابقَ على تواصل مع فريقنا</h2>
+                        <h2 class="fw-bold ar-h2 ar-font mb-4 " data-i18n="form_heading">ابقَ على تواصل مع فريقنا</h2>
                         </div>
                         <form>
                             <div class="row g-4 mb-4">
                                 <div class="col-12 col-md-6 ">
-                                    <label class="ar-h5 ar-font mb-2">الاسم</label>
-                                    <input type="text" placeholder="أدخل اسمك" class="form-control ar-pargraph ar-font">
+                                    <label class="ar-h5 ar-font mb-2" data-i18n="form_nameLabel">الاسم</label>
+                                    <input type="text" placeholder="أدخل اسمك" data-i18n-placeholder="form_namePlaceholder" class="form-control ar-pargraph ar-font">
                                 </div>
                                 <div class="col-12 col-md-6">
-                                    <label class="ar-h5 ar-font mb-2">الإيميل</label>
-                                    <input type="email" placeholder="أدخل الإيميل " class="form-control ar-pargraph ar-font">
+                                    <label class="ar-h5 ar-font mb-2" data-i18n="form_emailLabel">الإيميل</label>
+                                    <input type="email" placeholder="أدخل الإيميل " data-i18n-placeholder="form_emailPlaceholder" class="form-control ar-pargraph ar-font">
                                 </div>
                             </div>
 
                             <div class="row g-4 mb-4">
                                 <div class="col-12 col-md-6">
-                                    <label class="ar-h5 ar-font mb-2">رقم الموبايل</label>
-                                    <input type="text" placeholder="أدخل رقم الموبايل" class="form-control ar-pargraph ar-font">
+                                    <label class="ar-h5 ar-font mb-2" data-i18n="form_phoneLabel">رقم الموبايل</label>
+                                    <input type="text" placeholder="أدخل رقم الموبايل" data-i18n-placeholder="form_phonePlaceholder" class="form-control ar-pargraph ar-font">
                                 </div>
                                 <div class="col-12 col-md-6">
-                                    <label class="ar-h5 ar-font mb-2">المحافظة</label>
-                                    <input type="text" placeholder="أدخل المحافظة" class="form-control ar-pargraph ar-font">
+                                    <label class="ar-h5 ar-font mb-2" data-i18n="form_govLabel">المحافظة</label>
+                                    <input type="text" placeholder="أدخل المحافظة" data-i18n-placeholder="form_govPlaceholder" class="form-control ar-pargraph ar-font">
                                 </div>
                             </div>
 
                             <div class="mb-3">
-                                <label class="ar-h5 ar-font mb-2">معلومات إضافية</label>
-                                <textarea rows="5" placeholder="ملاحظات" class="form-control ar-pargraph ar-font"></textarea>
+                                <label class="ar-h5 ar-font mb-2" data-i18n="form_notesLabel">معلومات إضافية</label>
+                                <textarea rows="5" placeholder="ملاحظات" data-i18n-placeholder="form_notesPlaceholder" class="form-control ar-pargraph ar-font"></textarea>
                             </div>
 
                             <div class="d-flex ">
@@ -247,7 +260,7 @@
                         </form>
                     </div>
                     <div class="col-lg-5 px-4 py-4 ">
-                        <h3 class="ar-h3 ar-font text-center text-sm-end">أكثر من<span class="span-number position-relative d-inline-block px-1 fw-bold mx-1 ar-h1">5<span class="span-number-underLine position-absolute bottom-0 start-0 w-100"></span></span>أعوام من الخبرة 
+                        <h3 class="ar-h3 ar-font text-center text-sm-end" data-i18n="form_expMoreThan">أكثر من<span class="span-number position-relative d-inline-block px-1 fw-bold mx-1 ar-h1">5<span class="span-number-underLine position-absolute bottom-0 start-0 w-100"></span></span data-i18n="form_expYears">أعوام من الخبرة 
                         </h3>
                         <div class="row py-3 mt-2 ">
                             <div class="d-flex align-items-start col-2">
@@ -259,15 +272,17 @@
                                 <img src="./images/icons/Star.png"  alt="Star">
                                 <img src="./images/icons/Star.png"  alt="Star">
                                 <img src="./images/icons/Star.png"  alt="Star">
-                                <p class="ar-pargraph ar-font mt-2 "><span class="fw-bold">انضم إلينا</span> | أكثر من 100 عميل حول العالم!</p>
-                            </div>
-                            <h5 class="ar-h5 ar-font my-4">الرد عادةً خلال 24 ساعة خلال أيام العمل.</h5>
+                            <p class="ar-pargraph ar-font mt-2">
+                              <span class="fw-bold" data-i18n="form_joinUs">انضم إلينا</span> | 
+                              <span data-i18n="form_clientsCount">أكثر من 100 عميل حول العالم!</span>
+                            </p>                            </div>
+                            <h5 class="ar-h5 ar-font my-4" data-i18n="form_responseTime">الرد عادةً خلال 24 ساعة خلال أيام العمل.</h5>
                             <div class="than-more d-flex justify-content-center align-items-center">
-                                <h5 class="ar-h5 ar-font primary-8">لمعرفة المزيد:</h5>
+                                <h5 class="ar-h5 ar-font primary-8" data-i18n="form_learnMore">لمعرفة المزيد:</h5>
                             </div>
-                            <button class="btn-than-more-1 ar-pargraph ar-font primary-8 fw-bold px-5"><p class="d-flex       justify-content-between align-items-center">تعرّف على آلية عملنا <span>></span></p>
+                            <button class="btn-than-more-1 ar-pargraph ar-font primary-8 fw-bold px-5"><p class="d-flex       justify-content-between align-items-center" data-i18n="form_howWeWork">تعرّف على آلية عملنا <span>></span></p>
                             </button>
-                            <button class="btn-than-more-2 ar-pargraph ar-font primary-8 fw-bold px-5"><p class="d-flex   justify-content-between align-items-center">دليل المحافظات <span>></span></p>
+                            <button class="btn-than-more-2 ar-pargraph ar-font primary-8 fw-bold px-5"><p class="d-flex   justify-content-between align-items-center" data-i18n="form_govGuide">دليل المحافظات <span>></span></p>
                             </button>
                         </div>
                     </div>
@@ -280,24 +295,33 @@
                         </div>
                     </div>
                     <div class="col-lg-8 mt-5">
-                        <div class="d-flex flex-column flex-md-row align-items-center align-items-md-start text-center text-md-end">
-                            <div class="d-flex flex-column flex-md-row align-items-center align-items-md-start text-center text-md-end col-6">
+                        <div class="d-flex flex-column flex-md-row align-items-center align-items-md-start text-auto">
+                            <div class="d-flex flex-column flex-md-row align-items-center align-items-md-start  col-6">
                                 <div class="icon-container d-flex justify-content-center align-items-center   p-4">
                                     <img src="./images/icons/Phone.png"  alt="">
                                 </div>
                                 <div>
-                                    <h5 class="fw-bold ar-font">الهاتف</h5>
-                                    <p class="ar-pargraph ar-font light-text-gray-2">المكتب الرئيسي: 800 123 4567 <br>المبيعات: 800 123 4567 <br>دعم العملاء: 800 123 4567</p>
+                                    <h5 class="fw-bold ar-font" data-i18n="contact_Phone">الهاتف</h5>
+                                    <p class="ar-pargraph ar-font light-text-gray-2">
+                                      <span data-i18n="contact_Office">المكتب الرئيسي: 800 123 4567</span><br>
+                                      <span data-i18n="contact_Sales">المبيعات: 800 123 4567</span><br>
+                                      <span data-i18n="contact_Costumers">دعم العملاء: 800 123 4567</span>
+                                    </p>
                                 </div>
                             </div>
-                            <div class="d-flex flex-column flex-md-row align-items-center align-items-md-start text-center text-md-end col-6 ">
+                            <div class="d-flex flex-column flex-md-row align-items-center align-items-md-start  col-6 ">
                                 <div class="icon-container d-flex justify-content-center align-items-center p-4">
                                     <img src="./images/icons/Message.png" class="secondary-4" alt="">
                                 </div>
                                 <div>
-                                    <h5 class="fw-bold ar-font">البريد الإلكتروني</h5>
-                                    <p class="ar-pargraph ar-font light-text-gray-2">الاستفسارات العامة: info@youraccountingfirm.com <br>دعم العملاء: support@youraccountingfirm.com</p>
-                                </div>
+                                    <h5 class="fw-bold ar-font" data-i18n="contact_emailTitle">البريد الإلكتروني</h5>
+                                    <p class="ar-pargraph ar-font light-text-gray-2">
+                                      <span data-i18n="contact_generalInquiries">الاستفسارات العامة:</span><br>
+                                      <span dir="ltr">info@youraccountingfirm.com</span><br>
+                                      <span data-i18n="contact_customerSupportEmail">دعم العملاء:</span><br>
+                                      <span dir="ltr">support@youraccountingfirm.com</span>
+                                    </p>                                
+                                  </div>
                             </div>
                         </div>
                     </div>
@@ -316,8 +340,8 @@
       <div class="row">
         <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xm-12">
           <div class="coming-soon">
-            <h3 class="ar-h3 primary-9 text-end">قريبا تطبيق الموبايل الأول في سوريا</h3>
-            <p class="ar-pargraph mt-3 text-end">
+            <h3 class="ar-h3 primary-9 " data-i18n="footer_mobile">قريبا تطبيق الموبايل الأول في سوريا</h3>
+            <p class="ar-pargraph mt-3 " data-i18n="footer_mobile_detailes">
               دليلك السياحي الكامل سيصبح بين يديك، مصممًا ليكون أسهل وأكثر متعة
               وأسرع، ليمنحك تجربة سياحية غنية تجمع بين المعلومات الدقيقة
               والاكتشاف الممتع في كل خطوة.
@@ -330,7 +354,7 @@
       </div>
       <div class="news">
         <div class="ticker">
-          <p class="ar-pargraph news-item">
+          <p class="ar-pargraph news-item"data-i18n="news_text">
             كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل
             السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك
             معرفة المزيد عبر التواصل معنا.
@@ -360,7 +384,7 @@
 
   <!-- Grid container -->
   <div class="container p-4">
-    <h2 class="ar-h3 text-end mb-4">كانت رحلة لا تُنسى وأريد المزيد منها...</h2>
+    <h2 class="text-auto ar-h3 mb-4" data-i18n="Trip">كانت رحلة لا تُنسى وأريد المزيد منها...</h2>
     <hr class="mb-4">
     <!--Grid row-->
     <div class="row">
@@ -377,7 +401,7 @@
         </div>
               
 
-        <p class="ar-pargraph text-end mt-2">
+        <p class="text-auto ar-pargraph mt-2" data-i18n="footer_visitSyria_details">
     كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا.
         </p>
 
@@ -407,59 +431,62 @@
       <!--Grid column-->
 
       <!--Grid column-->
-      <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-end">
-        <h5 class="ar-h5 primary-8 mb-3">روابط سريعة</h5>
+      <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-auto">
+        <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_quick_link">روابط سريعة</h5>
 
-  <a href="./home.html">الرئيسية</a>
-  <a href="./guide.html">الدليل السياحي</a>
-  <a href="./store.html">المنتجات</a>
-  <a href="#!">البرامج</a>
-  <a href="#!">الخدمات</a>
-  <a href="./contact.html">التواصل</a>
-
-      </div>
-      <!--Grid column-->
-
-      <!--Grid column-->
-      <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-end">
-        <h5 class="ar-h5 primary-8 mb-3">دليل المحافظات</h5>
-        <a href="#!">حلب</a>
-        <a href="./governorates/damascus.html">دمشق</a>
-        <a href="#!">درعا</a>
-        <a href="#!">دير الزور</a>
-        <a href="#!">حماة</a>
-        <a href="#!">الحسكة</a>
-        <a href="#!">حمص</a>
-        <a href="#!">إدلب</a>
-        <a href="#!">اللاذقية</a>
-        <a href="#!">القنيطرة</a>
-        <a href="#!">الرقة</a>
-        <a href="#!">السويداء</a>
-        <a href="#!">طرطوس</a>
+  <a href="./home.html" data-i18n="footer_home">الرئيسية</a>
+  <a href="./guide.html" data-i18n="footer_guide">الدليل السياحي</a>
+  <a href="./store.html" data-i18n="footer_store">المنتجات</a>
+  <a href="#!" data-i18n="footer_programs">البرامج</a>
+  <a href="#!" data-i18n="footer_services">الخدمات</a>
+  <a href="./contact.html" data-i18n="footer_contact">التواصل</a>
 
       </div>
       <!--Grid column-->
 
       <!--Grid column-->
-      <div class="col-lg-3 col-md-6 mb-4 mb-md-0 text-end">
-        <h5 class="ar-h5 primary-8 mb-3"">التواصل</h5>
-        <p class="ar-pargraph">الإيميل: visitsyria@gmail.com</p>
-        <p class="ar-pargraph">رقم الموبايل: +963  994 123 223</p>
-        <p class="ar-pargraph">رابط الواتس أب</p>
+      <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-auto">
+        <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_guide">دليل المحافظات</h5>
+        <a href="#!" data-i18n="footer_aleppo">حلب</a>
+        <a href="./governorates/damascus.html" data-i18n="footer_damascus">دمشق</a>
+        <a href="#!" data-i18n="footer_daraa">درعا</a>
+        <a href="#!" data-i18n="footer_deirEzzor">دير الزور</a>
+        <a href="#!" data-i18n="footer_hama">حماة</a>
+        <a href="#!" data-i18n="footer_hasaka">الحسكة</a>
+        <a href="#!" data-i18n="footer_homs">حمص</a>
+        <a href="#!" data-i18n="footer_idleb">إدلب</a>
+        <a href="#!" data-i18n="footer_latakia">اللاذقية</a>
+        <a href="#!" data-i18n="footer_quneitra">القنيطرة</a>
+        <a href="#!" data-i18n="footer_raqqa">الرقة</a>
+        <a href="#!" data-i18n="footer_sweida">السويداء</a>
+        <a href="#!" data-i18n="footer_tartus">طرطوس</a>
+
+      </div>
+      <!--Grid column-->
+
+      <!--Grid column-->
+      <div class="col-lg-3 col-md-6 mb-4 mb-md-0 text-auto">
+        <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_contact">التواصل</h5>
+        <p class="ar-pargraph" data-i18n="footer_email">الإيميل: visitsyria@gmail.com</p>
+        <p class="ar-pargraph" data-i18n="footer_phoneNumber">رقم الموبايل: +963  994 123 223</p>
+        <p class="ar-pargraph" data-i18n="footer_whatsApp">رابط الواتس أب</p>
       </div>
       <!--Grid column-->
     </div>
     <!--Grid row-->
   </div>
+
   <!-- Grid container -->
 
   <!-- Copyright -->
   <div class="copyright p-3">
-      <p class="ar-pargraph">حقوق النشر 2026 - جميع الحقوق محفوظة</p>
-      <p class="ar-pargraph">
-        مدعوم بواسطة spotcode
+    <p class="ar-pargraph" data-i18n="footer_copyRight">حقوق النشر 2026 - جميع الحقوق محفوظة</p>
+    <div class="d-flex align-items-center gap-2">
+        <p class="ar-pargraph" data-i18n="footer_spotcode">
+            مدعوم بواسطة spotcode
+        </p>
         <img class="spotcode-logo" src="./images//icons/logo-orang.png" alt="">
-      </p>
+    </div>
   </div>
   <!-- Copyright -->
 </footer>
@@ -470,6 +497,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script><script src="./js/clock.js"></script>
 
     <script src="./js/loading.js"></script>
+    <script src="./js/language.js"></script>
 
 </body>
 </html>
