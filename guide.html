@@ -1,395 +1,335 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Guide Governorates</title>
 
-    <!-- Swiper CSS -->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
-    />
-    
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guide Governorates</title>
 
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
-      crossorigin="anonymous"
-    />
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css" />
 
-    <link
-      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Noto+Kufi+Arabic:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-      rel="stylesheet"
-    />
 
-    <link rel="stylesheet" href="./css/guide.css" />
-    <link rel="stylesheet" href="./css/library.css" />
-    <link rel="stylesheet" href="./css/citiesSlider.css">
-    <link rel="stylesheet" href="./css/navbar.css">
-    <link rel="stylesheet" href="./css/footer.css">
-    <link rel="stylesheet" href="./css/loading.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous" />
 
-  </head>
-  <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-      <div class="container-fluid">
-        <!-- navbar-brand & logo -->
-        <div class="navbar-brand">
-          <span class="navbar-brand-name">Visit Syria</span>
-          <img
-            class="navbar-logo"
-            src="./images/icons/logo-colored.png"
-            alt=""
-          />
-        </div>
-        <!-- navbar-brand & logo -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Noto+Kufi+Arabic:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
 
-        <!-- navbar-menu-button -->
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarTogglerDemo02"
-          aria-controls="navbarTogglerDemo02"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <!-- navbar-menu-button -->
+  <link rel="stylesheet" href="./css/guide.css" />
+  <link rel="stylesheet" href="./css/library.css" />
+  <link rel="stylesheet" href="./css/citiesSlider.css">
+  <link rel="stylesheet" href="./css/navbar.css">
+  <link rel="stylesheet" href="./css/footer.css">
+  <link rel="stylesheet" href="./css/loading.css">
 
-        <div class="light-background-2 collapse navbar-collapse" id="navbarTogglerDemo02">
-          <button
-          id="navbar-btn-close"
-            type="button"
-            class="btn-close"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarTogglerDemo02"
-            aria-label="close"
-          ></button>
 
-          <div class="navbar-content">
+</head>
 
-            <!-- navbar-links -->
-            <ul class="navbar-nav mb-2 mb-lg-0">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="./home.html" data-i18n="nav_home"
-                  >الرئيسية</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="./guide.html" data-i18n="nav_guide"
-                  >الدليل السياحي</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="./store.html" data-i18n="nav_store">المنتجات</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="" data-i18n="nav_programs">البرامج</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="" data-i18n="nav_services">الخدمات</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="./contact.html" data-i18n="nav_contact">التواصل</a>
-              </li>
-              <!-- navbar-links -->
-
-              <!-- navbar-language-change -->
-              <li class="nav-item">
-                <div class="navbar-settings">
-                  <div class="navbar-language">
-                    <button type="button" class="language-btn" data-lang="ar" disabled>
-                      عربية
-                    </button>
-                    <div class="divider">|</div>
-                    <button type="button" class="language-btn" data-lang="en">EN</button>
-                  </div>
-                  <!-- navbar-language-change -->
-
-                  <!-- navbar-theme-change -->
-                  <div class="navbar-theme-change">
-                    <button type="button" class="theme-btn">
-                      <img src="./images/icons/Sunlight.png" alt="" />
-                    </button>
-                    <button type="button" class="theme-btn">
-                      <img src="./images/icons/Moon_alt.png" alt="" />
-                    </button>
-                  </div>
-                  <!-- navbar-theme-change -->
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div class="light-background-1" id="timezone"></div>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <!-- navbar-brand & logo -->
+      <div class="navbar-brand">
+        <span class="navbar-brand-name">Visit Syria</span>
+        <img class="navbar-logo" src="./images/icons/logo-colored.png" alt="" />
       </div>
-    </nav>
+      <!-- navbar-brand & logo -->
 
-    <main id="main-content">
-      <section id="main-section " class="main-section min-vh-75">
-        <div class="container">
-          <div class="row align-items-center py-5">
-            <div class="col-12 col-lg-6  ">
-              <header>
-                <h2 class="secondary-5 welcom-store-text" data-i18n="guide_welcome">
-                  أهلا بكم في الدليل السياحي
-                </h2>
-                <h1 class="ar-font ar-display-3 fw-bold" data-i18n="guide_BeautyCountry">اكتشف جمال بلادنا</h1>
-                <p class="ar-font ar-pargraph">
-                    <a href="home.html" class="d-inline text-decoration-none text-reset" data-i18n="home">الرئيسية</a> &gt; <span data-i18n="guide">الدليل السياحي</span> 
-                </p>
-              </header>
-            </div>
-            <div
-              class="col-12 col-lg-6 d-flex justify-content-end"
-            >
-              <img
-                src="./images/others/horse-sword.png"
-                class="horse-sword img-fluid"
-                alt=""
-              />
-            </div>
-          </div>
+      <!-- navbar-menu-button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02"
+        aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- navbar-menu-button -->
+
+      <div class="light-background-2 collapse navbar-collapse" id="navbarTogglerDemo02">
+        <button id="navbar-btn-close" type="button" class="btn-close" data-bs-toggle="collapse"
+          data-bs-target="#navbarTogglerDemo02" aria-label="close"></button>
+
+        <div class="navbar-content">
+
+          <!-- navbar-links -->
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="./home.html" ar-content="الرئيسية"
+                en-content="Home">الرئيسية</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="./guide.html" ar-content="الدليل السياحي"
+                en-content="Tourist Guide">الدليل السياحي</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="./store.html" ar-content="المنتجات"
+                en-content="Products">المنتجات</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="" ar-content="البرامج" en-content="Programs">البرامج</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="" ar-content="الخدمات" en-content="Services">الخدمات</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="./contact.html" ar-content="التواصل"
+                en-content="Contact">التواصل</a>
+            </li>
+            <!-- navbar-links -->
+
+            <!-- navbar-language-change -->
+            <li class="nav-item">
+              <div class="navbar-settings">
+                <div class="navbar-language">
+                  <button type="button" class="language-btn" data-lang="ar" disabled>
+                    عربية
+                  </button>
+                  <div class="divider">|</div>
+                  <button type="button" class="language-btn" data-lang="en">EN</button>
+                </div>
+                <!-- navbar-language-change -->
+
+                <!-- navbar-theme-change -->
+                <div class="navbar-theme-change">
+                  <button type="button" class="theme-btn">
+                    <img src="./images/icons/Sunlight.png" alt="" />
+                  </button>
+                  <button type="button" class="theme-btn">
+                    <img src="./images/icons/Moon_alt.png" alt="" />
+                  </button>
+                </div>
+                <!-- navbar-theme-change -->
+              </div>
+            </li>
+          </ul>
         </div>
-      </section>
-      <section id="tour-guide" class="tour-guide my-5 pb-5">
-        <div class="container">
-          <div class="row">
-            <div class="col-12 col-lg-7 ">
-              <h2 class="ar-font fw-bold ar-h2 primary-5" data-i18n="guide_governoratespirit">
-                لكل محافظة روحها الخاصة التي تميزها.
+      </div>
+      <div class="light-background-1" id="timezone"></div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section id="main-section " class="main-section min-vh-75">
+      <div class="container">
+        <div class="row align-items-center py-5">
+          <div class="col-12 col-lg-6  ">
+            <header>
+              <h2 class="secondary-5 welcom-store-text" ar-content="أهلا بكم في الدليل السياحي"
+                en-content="Welcome to the Tourist Guide">
+                أهلا بكم في الدليل السياحي
               </h2>
-              <p class="ar-font ar-pargraph my-4 ms-3" data-i18n="guide_guideDetails">
-                من المفيد أن تعرف ما يوجد في بلدنا من مطاعم وأماكن ترفيهية،
-                ولهذا سنقدم لكم خدمة الدليل السياحي ليكون نقطة الانطلاق لكم،
-                سواء كنت سائحًا من الخارج أو كنت من البلد وتريد اكتشاف الجديد
-                والرائج بشكل أسرع وأجمل.
+              <h1 class="ar-font ar-display-3 fw-bold" ar-content="اكتشف جمال بلادنا"
+                en-content="Discover the Beauty of Our Country">اكتشف جمال بلادنا</h1>
+              <p class="ar-font ar-pargraph">
+                <a href="home.html" class="d-inline text-decoration-none text-reset" ar-content="الرئيسية"
+                  en-content="Home">الرئيسية</a> &gt; <span ar-content="الدليل السياحي"
+                  en-content="Tourist Guide">الدليل السياحي</span>
               </p>
-              <h5 class="ar-font ar-h5 my-5 ms-4" data-i18n="guide_guideDetails1">
-                دليلنا السياحي سيقدم تفاصيل لكل محافظة تختارها، وستشاهد أبرز
-                المطاعم والكافيهات والمعالم والنايت كلوب والفنادق، في حال كنت
-                تريد الإقامة لفترة معينة.
-              </h5>
-              <p class="ar-font ar-pargraph my-4 ms-3" data-i18n="guide_guideDetails2">
-                تفاصيلنا ستكون كافية وغزيرة، ويمكنكم معرفة المزيد باختياركم
-                المحافظة.
-              </p>
-              <button class="btn-select-governorate ar-font ar-h5" data-i18n="guide_choosgovernorate">
-                اختر المحافظة
-              </button>
-              <h4 class="ar-font ar-h4 primary-7 mt-4" data-i18n="guide_commingSoon">قريباً!!</h4>
-              <p class="ar-font ar-pargraph mb-5" data-i18n="guide_newApp">
-                سنقوم بإطلاق تطبيقنا الجديد في سوريا، ليتمتع بميزات لم تكن
-                موجودة من قبل، ونمنحكم تجربة لن تنسوها.
-              </p>
-              <div class="row gap-5">
-                <div class="col-12 col-sm-5">
-                  <img
-                    src="./images/studio/landmarks_20.jpg"
-                    class="img-landmarks01"
-                    alt=""
-                  />
-                </div>
-                <div class="col-12 col-md-5">
-                  <img
-                    src="./images/studio/landmarks_09.jpg"
-                    class="img-landmarks01"
-                    alt=""
-                  />
-                </div>
-              </div>
-            </div>
-            <div class="col-12 col-lg-5">
-              <img
-                src="./images/others/Map_01.png"
-                class="img-landmarks02 img-fluid mt-3 mt-lg-0"
-                alt=""
-              />
-              <p class="ar-font ar-pargraph my-5" data-i18n="guide_information">
-                المعلومات التي تصلنا هي معلومات دقيقة وحديثة، وسنعمل على تحديث
-                قاعدة البيانات باستمرار حتى لا تشعروا بأي اختلاف أثناء بدء
-                التجربة.
-              </p>
-              <div class="d-flex justify-content-between mb-1">
-                <h5 class="ar-font ar-h5" data-i18n="guide_InformationAccuracy">دقة المعلومات</h5>
-                <h5 class="ar-font ar-h5 fw-bold">95%</h5>
-              </div>
-              <div
-                class="progress custom-progress"
-                role="progressbar"
-                aria-label="دقة المعلومات"
-                aria-valuenow="95"
-                aria-valuemin="0"
-                aria-valuemax="100"
-              >
-                <div class="progress-bar custom-progress-bar01"></div>
-              </div>
-              <div class="d-flex justify-content-between mb-1 mt-5">
-                <h5 class="ar-font ar-h5" data-i18n="guide_CoveredPlaces">الأماكن التي تم تغطيتها</h5>
-                <h5 class="ar-font ar-h5 fw-bold">40%</h5>
-              </div>
-              <div
-                class="progress custom-progress mb-5"
-                role="progressbar"
-                aria-label="الأماكن التي تم تغطيتها"
-                aria-valuenow="40"
-                aria-valuemin="0"
-                aria-valuemax="100"
-              >
-                <div class="progress-bar custom-progress-bar02"></div>
-              </div>
-              <p class="ar-font ar-pargraph light-text-gray-2 my-4 ps-2" data-i18n="guide_CoveredPlaces1">
-                تم اختيار الأماكن بناءً على التقييم المحلي، واختيارنا للمعالم
-                سيكون بهدف رسم الصورة الثقافية السورية الرائعة في عقولنا. أما
-                المطاعم والكافيهات والنايت كلوب، فقد تم اختيار الأشهر منها والتي
-                تقدم أجمل التجارب، مع العلم أنه سيتم إضافة وتجديد القوائم بشكل
-                مستمر.
-              </p>
-              <h5 class="ar-font ar-h5" data-i18n="guide_CoveredPlaces2">
-                في حال كنت لا تعرف من أين تبدأ وتجد صعوبة في اكتشاف البلد، وقد
-                يكون ذلك صعبًا قليلًا كسائح أجنبي، يمكنك التواصل معنا، ونقدم لكم
-                أفضل البرامج السياحية التي تناسب ميزانيتك ووقتك.
-              </h5>
-            </div>
+            </header>
+          </div>
+          <div class="col-12 col-lg-6 d-flex justify-content-end">
+            <img src="./images/others/horse-sword.png" class="horse-sword img-fluid" alt="" />
           </div>
         </div>
-      </section>
+      </div>
+    </section>
+    <section id="tour-guide" class="tour-guide my-5 pb-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-lg-7 ">
+            <h2 class="ar-font fw-bold ar-h2 primary-5" ar-content="لكل محافظة روحها الخاصة التي تميزها."
+              en-content="Every governorate has its own spirit that sets it apart.">
+              لكل محافظة روحها الخاصة التي تميزها.
+            </h2>
+            <p class="ar-font ar-pargraph my-4 ms-3"
+              ar-content="من المفيد أن تعرف ما يوجد في بلدنا من مطاعم وأماكن ترفيهية، ولهذا سنقدم لكم خدمة الدليل السياحي ليكون نقطة الانطلاق لكم، سواء كنت سائحًا من الخارج أو كنت من البلد وتريد اكتشاف الجديد والرائج بشكل أسرع وأجمل."
+              en-content="It is useful to know what restaurants and entertainment venues exist in our country, so we present you the tourist guide service as your starting point — whether you're a tourist from abroad or a local wanting to discover the new and trending faster and more beautifully.">
+              من المفيد أن تعرف ما يوجد في بلدنا من مطاعم وأماكن ترفيهية،
+              ولهذا سنقدم لكم خدمة الدليل السياحي ليكون نقطة الانطلاق لكم،
+              سواء كنت سائحًا من الخارج أو كنت من البلد وتريد اكتشاف الجديد
+              والرائج بشكل أسرع وأجمل.
+            </p>
+            <h5 class="ar-font ar-h5 my-5 ms-4"
+              ar-content="دليلنا السياحي سيقدم تفاصيل لكل محافظة تختارها، وستشاهد أبرز المطاعم والكافيهات والمعالم والنايت كلوب والفنادق، في حال كنت تريد الإقامة لفترة معينة."
+              en-content="Our tourist guide will provide details for each governorate you choose, showing the top restaurants, cafés, landmarks, nightclubs and hotels, if you wish to stay for a period.">
+              دليلنا السياحي سيقدم تفاصيل لكل محافظة تختارها، وستشاهد أبرز
+              المطاعم والكافيهات والمعالم والنايت كلوب والفنادق، في حال كنت
+              تريد الإقامة لفترة معينة.
+            </h5>
+            <p class="ar-font ar-pargraph my-4 ms-3"
+              ar-content="تفاصيلنا ستكون كافية وغزيرة، ويمكنكم معرفة المزيد باختياركم المحافظة."
+              en-content="Our details will be sufficient and rich, and you can learn more by choosing the governorate.">
+              تفاصيلنا ستكون كافية وغزيرة، ويمكنكم معرفة المزيد باختياركم
+              المحافظة.
+            </p>
+            <button class="btn-select-governorate ar-font ar-h5" ar-content="اختر المحافظة"
+              en-content="Choose the Governorate">
+              اختر المحافظة
+            </button>
+            <h4 class="ar-font ar-h4 primary-7 mt-4" ar-content="قريباً!!" en-content="Coming Soon!!">قريباً!!</h4>
+            <p class="ar-font ar-pargraph mb-5"
+              ar-content="سنقوم بإطلاق تطبيقنا الجديد في سوريا، ليتمتع بميزات لم تكن موجودة من قبل، ونمنحكم تجربة لن تنسوها."
+              en-content="We will launch our new app in Syria, featuring features that never existed before, and giving you an experience you won't forget.">
+              سنقوم بإطلاق تطبيقنا الجديد في سوريا، ليتمتع بميزات لم تكن
+              موجودة من قبل، ونمنحكم تجربة لن تنسوها.
+            </p>
+            <div class="row gap-5">
+              <div class="col-12 col-sm-5">
+                <img src="./images/studio/landmarks_20.jpg" class="img-landmarks01" alt="" />
+              </div>
+              <div class="col-12 col-md-5">
+                <img src="./images/studio/landmarks_09.jpg" class="img-landmarks01" alt="" />
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5">
+            <img src="./images/others/Map_01.png" class="img-landmarks02 img-fluid mt-3 mt-lg-0" alt="" />
+            <p class="ar-font ar-pargraph my-5"
+              ar-content="المعلومات التي تصلنا هي معلومات دقيقة وحديثة، وسنعمل على تحديث قاعدة البيانات باستمرار حتى لا تشعروا بأي اختلاف أثناء بدء التجربة."
+              en-content="The information we receive is accurate and up-to-date, and we will keep updating the database so you feel no discrepancy when starting the experience.">
+              المعلومات التي تصلنا هي معلومات دقيقة وحديثة، وسنعمل على تحديث
+              قاعدة البيانات باستمرار حتى لا تشعروا بأي اختلاف أثناء بدء
+              التجربة.
+            </p>
+            <div class="d-flex justify-content-between mb-1">
+              <h5 class="ar-font ar-h5" ar-content="دقة المعلومات" en-content="Information Accuracy">دقة المعلومات</h5>
+              <h5 class="ar-font ar-h5 fw-bold">95%</h5>
+            </div>
+            <div class="progress custom-progress" role="progressbar" aria-label="دقة المعلومات" aria-valuenow="95"
+              aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar custom-progress-bar01"></div>
+            </div>
+            <div class="d-flex justify-content-between mb-1 mt-5">
+              <h5 class="ar-font ar-h5" ar-content="الأماكن التي تم تغطيتها" en-content="Places Covered">الأماكن التي تم
+                تغطيتها</h5>
+              <h5 class="ar-font ar-h5 fw-bold">40%</h5>
+            </div>
+            <div class="progress custom-progress mb-5" role="progressbar" aria-label="الأماكن التي تم تغطيتها"
+              aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar custom-progress-bar02"></div>
+            </div>
+            <p class="ar-font ar-pargraph light-text-gray-2 my-4 ps-2"
+              ar-content="تم اختيار الأماكن بناءً على التقييم المحلي، واختيارنا للمعالم سيكون بهدف رسم الصورة الثقافية السورية الرائعة في عقولنا. أما المطاعم والكافيهات والنايت كلوب، فقد تم اختيار الأشهر منها والتي تقدم أجمل التجارب، مع العلم أنه سيتم إضافة وتجديد القوائم بشكل مستمر."
+              en-content="Places were selected based on local ratings, and our choice of landmarks aims to paint the wonderful Syrian cultural image in our minds. As for restaurants, cafés and nightclubs, we chose the most famous ones offering the most beautiful experiences, knowing that the lists will be continuously updated and renewed.">
+              تم اختيار الأماكن بناءً على التقييم المحلي، واختيارنا للمعالم
+              سيكون بهدف رسم الصورة الثقافية السورية الرائعة في عقولنا. أما
+              المطاعم والكافيهات والنايت كلوب، فقد تم اختيار الأشهر منها والتي
+              تقدم أجمل التجارب، مع العلم أنه سيتم إضافة وتجديد القوائم بشكل
+              مستمر.
+            </p>
+            <h5 class="ar-font ar-h5"
+              ar-content="في حال كنت لا تعرف من أين تبدأ وتجد صعوبة في اكتشاف البلد، وقد يكون ذلك صعبًا قليلًا كسائح أجنبي، يمكنك التواصل معنا، ونقدم لكم أفضل البرامج السياحية التي تناسب ميزانيتك ووقتك."
+              en-content="If you don't know where to start and find it difficult to discover the country — which may be a bit difficult as a foreign tourist — you can contact us, and we'll offer you the best tourist programs that fit your budget and time.">
+              في حال كنت لا تعرف من أين تبدأ وتجد صعوبة في اكتشاف البلد، وقد
+              يكون ذلك صعبًا قليلًا كسائح أجنبي، يمكنك التواصل معنا، ونقدم لكم
+              أفضل البرامج السياحية التي تناسب ميزانيتك ووقتك.
+            </h5>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<!-- cities-slider -->
-<div id="slide-container" class="slide-container swiper">
+    <!-- cities-slider -->
+    <div id="slide-container" class="slide-container swiper">
       <div id="slide-content" class="slide-content another-slide-content">
-        <h1 id="swiper-title" class="ar-h1 secondary-5 text-auto" data-i18n="home_SyrianGovernorates">المحافظات السورية</h1>
+        <h1 id="swiper-title" class="ar-h1 secondary-5  " ar-content="المحافظات السورية"
+          en-content="Syrian Governorates">المحافظات السورية</h1>
         <div id="swiper-wrapper" class="card-wrapper swiper-wrapper">
-          
+
           <!-- swiper-slide -->
           <div id="card" class="card swiper-slide" data-bs-toggle="modal" data-bs-target="#aleppo">
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src="./images/governorates/Aleppo/Aleppo_01.jpg"
-                  alt=""
-                  class="card-img"
-                />
+                <img src="./images/governorates/Aleppo/Aleppo_01.jpg" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Aleppo">حلب</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_AleppoDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="حلب" en-content="Aleppo">حلب</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
           <!-- swiper-slide -->
 
           <!-- swiper-slide -->
-         <div id="card" class="card swiper-slide" data-bs-toggle="modal" data-bs-target="#damascus">
+          <div id="card" class="card swiper-slide" data-bs-toggle="modal" data-bs-target="#damascus">
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src="./images/governorates/Damascus/Damascus_01.jpg"
-                  alt=""
-                  class="card-img"
-                />
+                <img src="./images/governorates/Damascus/Damascus_01.jpg" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Damascus">دمشق</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_DamascusDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="دمشق" en-content="Damascus">دمشق</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
           <!-- swiper-slide -->
 
           <!-- swiper-slide -->
-        <div id="card" class="card swiper-slide" data-bs-toggle="modal" data-bs-target="#homs">
+          <div id="card" class="card swiper-slide" data-bs-toggle="modal" data-bs-target="#homs">
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src="./images/governorates/homs/homs_01.jpg"
-                  alt=""
-                  class="card-img"
-                />
+                <img src="./images/governorates/homs/homs_01.jpg" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                 <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Homs">حمص</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_HomsDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="حمص" en-content="Homs">حمص</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -400,39 +340,29 @@
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src=""
-                  alt=""
-                  class="card-img"
-                />
+                <img src="" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                 <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Hama">حماة</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_HamaDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="حماة" en-content="Hama">حماة</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -443,39 +373,29 @@
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src=""
-                  alt=""
-                  class="card-img"
-                />
+                <img src="" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                 <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Latakia">اللاذقية</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_LatakiaDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="اللاذقية" en-content="Latakia">اللاذقية</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -486,39 +406,29 @@
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src=""
-                  alt=""
-                  class="card-img"
-                />
+                <img src="" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                 <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Tartus">طرطوس</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_TartusDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="طرطوس" en-content="Tartus">طرطوس</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -529,39 +439,29 @@
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src=""
-                  alt=""
-                  class="card-img"
-                />
+                <img src="" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                 <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Idleb">إدلب</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_IdlebDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="إدلب" en-content="Idlib">إدلب</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -572,39 +472,29 @@
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src=""
-                  alt=""
-                  class="card-img"
-                />
+                <img src="" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                 <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_DerEzzor">دير الزور</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_DerEzzorDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="دير الزور" en-content="Deir ez-Zor">دير الزور</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -615,39 +505,29 @@
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src=""
-                  alt=""
-                  class="card-img"
-                />
+                <img src="" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                 <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Raqa">الرقة</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_RaqaDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="الرقة" en-content="Raqqa">الرقة</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -658,39 +538,29 @@
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src=""
-                  alt=""
-                  class="card-img"
-                />
+                <img src="" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                 <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Hasaka">الحسكة</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_HasakaDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="الحسكة" en-content="Al-Hasakah">الحسكة</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -701,39 +571,29 @@
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src=""
-                  alt=""
-                  class="card-img"
-                />
+                <img src="" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                 <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Daraa">درعا</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_DaraaDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="درعا" en-content="Daraa">درعا</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -744,39 +604,29 @@
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src=""
-                  alt=""
-                  class="card-img"
-                />
+                <img src="" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                 <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Swida">السويداء</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_SwidaDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="السويداء" en-content="As-Suwayda">السويداء</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -787,39 +637,29 @@
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src=""
-                  alt=""
-                  class="card-img"
-                />
+                <img src="" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                 <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Qunitra">القنيطرة</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_QunitraDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="القنيطرة" en-content="Quneitra">القنيطرة</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -830,39 +670,29 @@
             <div class="image-content">
               <span class="overlay"></span>
               <div class="card-image">
-                <img
-                  src=""
-                  alt=""
-                  class="card-img"
-                />
+                <img src="" alt="" class="card-img" />
               </div>
             </div>
 
             <div class="card-content">
               <div class="card-content-floral">
-                <img
-                  class="floral-1"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 1.png"
-                  alt=""
-                />
-                <img
-                  class="floral-2"
-                  src="./images/icons/Elegant Blue Floral Corner Frame 2.png"
-                  alt=""
-                />
+                <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
+                <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
               </div>
-              <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Palmyra">تدمر</h3>
-              <p dir="rtl" class="ar-pargraph description" data-i18n="slide_PalmyraDes">
+              <h3 class="ar-h3 secondary-5 name" ar-content="تدمر" en-content="Palmyra">تدمر</h3>
+              <p dir="rtl" class="ar-pargraph description"
+                ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+                en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
                 أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
               </p>
               <div class="card-details-1">
-                <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-                <span data-i18n="slide_Hotel">الفنادق: 12</span>
+                <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+                <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
               </div>
               <div class="card-details-2">
-                <span data-i18n="slide_Resturant">المطاعم: 8</span>
-                <span data-i18n="slide_Landmark">المعالم: 6</span>
-                <span data-i18n="slide_club">نايت كلوب: 10</span>
+                <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+                <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+                <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
               </div>
             </div>
           </div>
@@ -878,644 +708,660 @@
     </div>
 
     <!-- Modal -->
-<div class="modal fade" id="damascus" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div id="modal-dialog" class="modal-dialog modal-dialog-centered">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="../../visit-syria/images/governorates/Damascus/Restaurants/cali/1.jpg" alt="">
-          <img class="modal-image-2" src="../../visit-syria/images/governorates/Damascus/Damascus_04.jpg" alt="">
-          <img class="modal-image-3" src="../../visit-syria/images/governorates/Damascus/NightClub/nightClub_02.jpg" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../../visit-syria/images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../../visit-syria/images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../../visit-syria/images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../../visit-syria/images/others/background_01.png" alt="">
+    <div class="modal fade" id="damascus" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div id="modal-dialog" class="modal-dialog modal-dialog-centered">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../../visit-syria/images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../../visit-syria/images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="../../visit-syria/images/governorates/Damascus/Restaurants/cali/1.jpg"
+                alt="">
+              <img class="modal-image-2" src="../../visit-syria/images/governorates/Damascus/Damascus_04.jpg" alt="">
+              <img class="modal-image-3" src="../../visit-syria/images/governorates/Damascus/NightClub/nightClub_02.jpg"
+                alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../../visit-syria/images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../../visit-syria/images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../../visit-syria/images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../../visit-syria/images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1"
+                  src="../../visit-syria/images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2"
+                  src="../../visit-syria/images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="دمشق" en-content="Damascus">دمشق</h3>
+              <button class="modal-btn ar-h5">
+                <a class="modal-link" href="./governorates/damascus.html" ar-content="فتح الدليل"
+                  en-content="Open Guide">فتح الدليل</a>
+              </button>
+            </div>
           </div>
-          <h3 class="ar-h3 secondary-5" data-i18n="modal_Damascus">دمشق</h3>
-          <button class="modal-btn ar-h5">
-            <a class="modal-link" href="./governorates/damascus.html" data-i18n="modal_link">فتح الدليل</a>
-          </button>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<!-- Modal -->
- 
     <!-- Modal -->
-<div class="modal fade" id="aleppo" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="" alt="">
-          <img class="modal-image-2" src="" alt="">
-          <img class="modal-image-3" src="" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
-          </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
-          </div>
-          <h3 class="ar-h3 secondary-5">حلب</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-<!-- Modal -->
 
     <!-- Modal -->
-<div class="modal fade" id="homs" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="" alt="">
-          <img class="modal-image-2" src="" alt="">
-          <img class="modal-image-3" src="" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+    <div class="modal fade" id="aleppo" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="" alt="">
+              <img class="modal-image-2" src="" alt="">
+              <img class="modal-image-3" src="" alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="حلب" en-content="Aleppo">حلب</h3>
+              <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+            </div>
           </div>
-          <h3 class="ar-h3 secondary-5">حمص</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<!-- Modal -->
+    <!-- Modal -->
 
     <!-- Modal -->
-<div class="modal fade" id="hama" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="" alt="">
-          <img class="modal-image-2" src="" alt="">
-          <img class="modal-image-3" src="" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+    <div class="modal fade" id="homs" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="" alt="">
+              <img class="modal-image-2" src="" alt="">
+              <img class="modal-image-3" src="" alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="حمص" en-content="Homs">حمص</h3>
+              <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+            </div>
           </div>
-          <h3 class="ar-h3 secondary-5">حماة</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<!-- Modal -->
+    <!-- Modal -->
 
     <!-- Modal -->
-<div class="modal fade" id="palmyra" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="" alt="">
-          <img class="modal-image-2" src="" alt="">
-          <img class="modal-image-3" src="" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+    <div class="modal fade" id="hama" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="" alt="">
+              <img class="modal-image-2" src="" alt="">
+              <img class="modal-image-3" src="" alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="حماة" en-content="Hama">حماة</h3>
+              <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+            </div>
           </div>
-          <h3 class="ar-h3 secondary-5">تدمر</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<!-- Modal -->
+    <!-- Modal -->
 
     <!-- Modal -->
-<div class="modal fade" id="latakia" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="" alt="">
-          <img class="modal-image-2" src="" alt="">
-          <img class="modal-image-3" src="" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+    <div class="modal fade" id="palmyra" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="" alt="">
+              <img class="modal-image-2" src="" alt="">
+              <img class="modal-image-3" src="" alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="تدمر" en-content="Palmyra">تدمر</h3>
+              <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+            </div>
           </div>
-          <h3 class="ar-h3 secondary-5">اللاذقية</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<!-- Modal -->
+    <!-- Modal -->
 
     <!-- Modal -->
-<div class="modal fade" id="tartus" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="" alt="">
-          <img class="modal-image-2" src="" alt="">
-          <img class="modal-image-3" src="" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+    <div class="modal fade" id="latakia" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="" alt="">
+              <img class="modal-image-2" src="" alt="">
+              <img class="modal-image-3" src="" alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="اللاذقية" en-content="Latakia">اللاذقية</h3>
+              <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+            </div>
           </div>
-          <h3 class="ar-h3 secondary-5">طرطوس</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<!-- Modal -->
+    <!-- Modal -->
 
     <!-- Modal -->
-<div class="modal fade" id="idlib" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="" alt="">
-          <img class="modal-image-2" src="" alt="">
-          <img class="modal-image-3" src="" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+    <div class="modal fade" id="tartus" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="" alt="">
+              <img class="modal-image-2" src="" alt="">
+              <img class="modal-image-3" src="" alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="طرطوس" en-content="Tartus">طرطوس</h3>
+              <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+            </div>
           </div>
-          <h3 class="ar-h3 secondary-5">إدلب</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<!-- Modal -->
+    <!-- Modal -->
 
     <!-- Modal -->
-<div class="modal fade" id="deir-ezzor" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="" alt="">
-          <img class="modal-image-2" src="" alt="">
-          <img class="modal-image-3" src="" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+    <div class="modal fade" id="idlib" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="" alt="">
+              <img class="modal-image-2" src="" alt="">
+              <img class="modal-image-3" src="" alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="إدلب" en-content="Idlib">إدلب</h3>
+              <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+            </div>
           </div>
-          <h3 class="ar-h3 secondary-5">دير الزور</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<!-- Modal -->
+    <!-- Modal -->
 
     <!-- Modal -->
-<div class="modal fade" id="raqqa" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="" alt="">
-          <img class="modal-image-2" src="" alt="">
-          <img class="modal-image-3" src="" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+    <div class="modal fade" id="deir-ezzor" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="" alt="">
+              <img class="modal-image-2" src="" alt="">
+              <img class="modal-image-3" src="" alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="دير الزور" en-content="Deir ez-Zor">دير الزور</h3>
+              <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+            </div>
           </div>
-          <h3 class="ar-h3 secondary-5">الرقة</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<!-- Modal -->
+    <!-- Modal -->
 
     <!-- Modal -->
-<div class="modal fade" id="al-hasakah" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div id="modal-dialog" class="modal-dialog">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="" alt="">
-          <img class="modal-image-2" src="" alt="">
-          <img class="modal-image-3" src="" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+    <div class="modal fade" id="raqqa" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="" alt="">
+              <img class="modal-image-2" src="" alt="">
+              <img class="modal-image-3" src="" alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="الرقة" en-content="Raqqa">الرقة</h3>
+              <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+            </div>
           </div>
-          <h3 class="ar-h3 secondary-5">الحسكة</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<!-- Modal -->
+    <!-- Modal -->
 
     <!-- Modal -->
-<div class="modal fade" id="daraa" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="" alt="">
-          <img class="modal-image-2" src="" alt="">
-          <img class="modal-image-3" src="" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+    <div class="modal fade" id="al-hasakah" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div id="modal-dialog" class="modal-dialog">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="" alt="">
+              <img class="modal-image-2" src="" alt="">
+              <img class="modal-image-3" src="" alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="الحسكة" en-content="Al-Hasakah">الحسكة</h3>
+              <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+            </div>
           </div>
-          <h3 class="ar-h3 secondary-5">درعا</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<!-- Modal -->
+    <!-- Modal -->
 
     <!-- Modal -->
-<div class="modal fade" id="as-suwayda" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="" alt="">
-          <img class="modal-image-2" src="" alt="">
-          <img class="modal-image-3" src="" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+    <div class="modal fade" id="daraa" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="" alt="">
+              <img class="modal-image-2" src="" alt="">
+              <img class="modal-image-3" src="" alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="درعا" en-content="Daraa">درعا</h3>
+              <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+            </div>
           </div>
-          <h3 class="ar-h3 secondary-5">السويداء</h3>
-          <button class="modal-btn ar-h5">فتح الدليل</button>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<!-- Modal -->
+    <!-- Modal -->
 
     <!-- Modal -->
-<div class="modal fade" id="quneitra" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div id="modal-content" class="modal-content">
-      <div id="modal-header" class="modal-header">
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div id="modal-body" class="modal-body">
-        <div class="modal-body-images">
-          <img class="modal-image-1" src="" alt="">
-          <img class="modal-image-2" src="" alt="">
-          <img class="modal-image-3" src="" alt="">
-          <div class="modal-body-florals">
-            <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
-            <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+    <div class="modal fade" id="as-suwayda" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
-        </div>
-        <div class="modal-footer">
-          <div class="modal-footer-florals">
-            <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
-            <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="" alt="">
+              <img class="modal-image-2" src="" alt="">
+              <img class="modal-image-3" src="" alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="السويداء" en-content="As-Suwayda">السويداء</h3>
+              <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+            </div>
           </div>
-          <h3 class="ar-h3 secondary-5">القنيطرة</h3>
-          <button class="ar-h5">فتح الدليل</button>
         </div>
       </div>
     </div>
-  </div>
-</div>
-<!-- Modal -->
-      
-<!-- page-footer -->
-      <footer class="text-lg-start mt-5 pt-5">
+    <!-- Modal -->
+
+    <!-- Modal -->
+    <div class="modal fade" id="quneitra" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div id="modal-content" class="modal-content">
+          <div id="modal-header" class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div id="modal-body" class="modal-body">
+            <div class="modal-body-images">
+              <img class="modal-image-1" src="" alt="">
+              <img class="modal-image-2" src="" alt="">
+              <img class="modal-image-3" src="" alt="">
+              <div class="modal-body-florals">
+                <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+                <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <div class="modal-footer-florals">
+                <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+                <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+              </div>
+              <h3 class="ar-h3 secondary-5" ar-content="القنيطرة" en-content="Quneitra">القنيطرة</h3>
+              <button class="ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal -->
+
+    <!-- page-footer -->
+    <footer class="text-lg-start mt-5 pt-5">
       <div class="footer-florals">
         <img src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" class="footer-floral-1">
         <img src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" class="footer-floral-2">
       </div>
       <!-- mobile-app-section -->
-    <div class="container">
-      <div class="row">
-        <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xm-12">
-          <div class="coming-soon">
-            <h3 class="ar-h3 primary-9 " data-i18n="footer_mobile">قريبا تطبيق الموبايل الأول في سوريا</h3>
-            <p class="ar-pargraph mt-3 " data-i18n="footer_mobile_detailes">
-              دليلك السياحي الكامل سيصبح بين يديك، مصممًا ليكون أسهل وأكثر متعة
-              وأسرع، ليمنحك تجربة سياحية غنية تجمع بين المعلومات الدقيقة
-              والاكتشاف الممتع في كل خطوة.
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xm-12">
+            <div class="coming-soon">
+              <h3 class="ar-h3 primary-9 " ar-content="قريبا تطبيق الموبايل الأول في سوريا"
+                en-content="Soon the first mobile app in Syria">قريبا تطبيق الموبايل الأول في سوريا</h3>
+              <p class="ar-pargraph mt-3 "
+                ar-content="دليلك السياحي الكامل سيصبح بين يديك، مصممًا ليكون أسهل وأكثر متعة وأسرع، ليمنحك تجربة سياحية غنية تجمع بين المعلومات الدقيقة والاكتشاف الممتع في كل خطوة."
+                en-content="Your complete tourist guide will be in your hands, designed to be easier, more enjoyable and faster, giving you a rich tourism experience combining accurate information and enjoyable discovery at every step.">
+                دليلك السياحي الكامل سيصبح بين يديك، مصممًا ليكون أسهل وأكثر متعة
+                وأسرع، ليمنحك تجربة سياحية غنية تجمع بين المعلومات الدقيقة
+                والاكتشاف الممتع في كل خطوة.
+              </p>
+            </div>
+          </div>
+          <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xm-12">
+            <img class="mobile" src="./images/others/moble1 & 2.png" alt="" />
+          </div>
+        </div>
+        <div class="news">
+          <div class="ticker">
+            <p class="ar-pargraph news-item"
+              ar-content="كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا."
+              en-content="Whether a restaurant, hotel or entertainment venue, to be with us in the free tourist guide or special programs, also under certain terms. You can learn more by contacting us.">
+              كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل
+              السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك
+              معرفة المزيد عبر التواصل معنا.
             </p>
           </div>
         </div>
-        <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xm-12">
-          <img class="mobile" src="./images/others/moble1 & 2.png" alt="" />
-        </div>
       </div>
-      <div class="news">
-        <div class="ticker">
-          <p class="ar-pargraph news-item"data-i18n="news_text">
-            كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل
-            السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك
-            معرفة المزيد عبر التواصل معنا.
-          </p>
-        </div>
-      </div>
-    </div>
-    <!-- mobile-app-section -->
+      <!-- mobile-app-section -->
 
-    <div class="container-fluid p-0 py-2">
-      <div class="row justify-content-around flex-nowrap">
-        <!-- landmarks-section -->
-      <div class="landmarks">
-          <img src="./images/studio/landmarks_10.jpg" alt="">
-          <img src="./images/studio/landmarks_05.jpg" alt="">
-          <img src="./images/studio/landmarks_11.jpg" alt="">
-          <img src="./images/studio/landmarks_12.jpg" alt="">
-          <img src="./images/studio/landmarks_04.jpg" alt="">
-          <img src="./images/studio/landmarks_13.jpg" alt="">
-          <img src="./images/studio/landmarks_14.jpg" alt="">
-          <img src="./images/studio/landmarks_03.jpg" alt="">
-      </div>
-      <!-- landmarks-section -->
-        </div>
-      </div>
-    </div>
-
-  <!-- Grid container -->
-  <div class="container p-4">
-    <h2 class="text-auto ar-h3 mb-4" data-i18n="Trip">كانت رحلة لا تُنسى وأريد المزيد منها...</h2>
-    <hr class="mb-4">
-    <!--Grid row-->
-    <div class="row">
-      <!--Grid column-->
-      <div class="col-lg-5 col-md-12 mb-4 mb-md-0">
-        <div class="brand text-right">
-
-          <span class="footer-visit-syria">Visit Syria</span>
-          <img
-          class="footer-logo"
-          src="./images/icons/visit syria logo.png"
-          alt=""
-          />
-        </div>
-              
-
-        <p class="text-auto ar-pargraph mt-2" data-i18n="footer_visitSyria_details">
-    كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا.
-        </p>
-
-        <div class="social-logos">
-          <div class="social-icon">
-<a href="">
-
-  <img class="instagram-logo" src="./images/icons/instagram.png" alt="">
-</a>
+      <div class="container-fluid p-0 py-2">
+        <div class="row justify-content-around flex-nowrap">
+          <!-- landmarks-section -->
+          <div class="landmarks">
+            <img src="./images/studio/landmarks_10.jpg" alt="">
+            <img src="./images/studio/landmarks_05.jpg" alt="">
+            <img src="./images/studio/landmarks_11.jpg" alt="">
+            <img src="./images/studio/landmarks_12.jpg" alt="">
+            <img src="./images/studio/landmarks_04.jpg" alt="">
+            <img src="./images/studio/landmarks_13.jpg" alt="">
+            <img src="./images/studio/landmarks_14.jpg" alt="">
+            <img src="./images/studio/landmarks_03.jpg" alt="">
           </div>
-          <div class="social-icon">
-<a href="#">
-
-  <img class="linkedin-logo" src="./images/icons/linkedin-icon.png" alt="">
-</a>
-          </div>
-          <div class="social-icon">
-<a href="#">
-
-  <img class="facebook-logo" src="./images/icons/facebook-icon.png" alt="">
-</a>
-          </div>
-
+          <!-- landmarks-section -->
         </div>
-
       </div>
-      <!--Grid column-->
-
-      <!--Grid column-->
-      <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-auto">
-        <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_quick_link">روابط سريعة</h5>
-
-  <a href="./home.html" data-i18n="footer_home">الرئيسية</a>
-  <a href="./guide.html" data-i18n="footer_guide">الدليل السياحي</a>
-  <a href="./store.html" data-i18n="footer_store">المنتجات</a>
-  <a href="#!" data-i18n="footer_programs">البرامج</a>
-  <a href="#!" data-i18n="footer_services">الخدمات</a>
-  <a href="./contact.html" data-i18n="footer_contact">التواصل</a>
-
       </div>
-      <!--Grid column-->
 
-      <!--Grid column-->
-      <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-auto">
-        <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_guide">دليل المحافظات</h5>
-        <a href="#!" data-i18n="footer_aleppo">حلب</a>
-        <a href="./governorates/damascus.html" data-i18n="footer_damascus">دمشق</a>
-        <a href="#!" data-i18n="footer_daraa">درعا</a>
-        <a href="#!" data-i18n="footer_deirEzzor">دير الزور</a>
-        <a href="#!" data-i18n="footer_hama">حماة</a>
-        <a href="#!" data-i18n="footer_hasaka">الحسكة</a>
-        <a href="#!" data-i18n="footer_homs">حمص</a>
-        <a href="#!" data-i18n="footer_idleb">إدلب</a>
-        <a href="#!" data-i18n="footer_latakia">اللاذقية</a>
-        <a href="#!" data-i18n="footer_quneitra">القنيطرة</a>
-        <a href="#!" data-i18n="footer_raqqa">الرقة</a>
-        <a href="#!" data-i18n="footer_sweida">السويداء</a>
-        <a href="#!" data-i18n="footer_tartus">طرطوس</a>
+      <!-- Grid container -->
+      <div class="container p-4">
+        <h2 class="  ar-h3 mb-4" ar-content="كانت رحلة لا تُنسى وأريد المزيد منها..."
+          en-content="It was an unforgettable trip and I want more of it...">كانت رحلة لا تُنسى وأريد المزيد منها...
+        </h2>
+        <hr class="mb-4">
+        <!--Grid row-->
+        <div class="row">
+          <!--Grid column-->
+          <div class="col-lg-5 col-md-12 mb-4 mb-md-0">
+            <div class="brand text-right">
 
+              <span class="footer-visit-syria">Visit Syria</span>
+              <img class="footer-logo" src="./images/icons/visit syria logo.png" alt="" />
+            </div>
+
+
+            <p class="  ar-pargraph mt-2"
+              ar-content="كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا."
+              en-content="Whether a restaurant, hotel or entertainment venue, to be with us in the free tourist guide or special programs, also under certain terms. You can learn more by contacting us.">
+              كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة، وذلك تحت
+              شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا.
+            </p>
+
+            <div class="social-logos">
+              <div class="social-icon">
+                <a href="">
+
+                  <img class="instagram-logo" src="./images/icons/instagram.png" alt="">
+                </a>
+              </div>
+              <div class="social-icon">
+                <a href="#">
+
+                  <img class="linkedin-logo" src="./images/icons/linkedin-icon.png" alt="">
+                </a>
+              </div>
+              <div class="social-icon">
+                <a href="#">
+
+                  <img class="facebook-logo" src="./images/icons/facebook-icon.png" alt="">
+                </a>
+              </div>
+
+            </div>
+
+          </div>
+          <!--Grid column-->
+
+          <!--Grid column-->
+          <div class="col-lg-2 col-md-6 mb-4 mb-md-0  ">
+            <h5 class="ar-h5 primary-8 mb-3" ar-content="روابط سريعة" en-content="Quick Links">روابط سريعة</h5>
+
+            <a href="./home.html" ar-content="الرئيسية" en-content="Home">الرئيسية</a>
+            <a href="./guide.html" ar-content="الدليل السياحي" en-content="Tourist Guide">الدليل السياحي</a>
+            <a href="./store.html" ar-content="المنتجات" en-content="Products">المنتجات</a>
+            <a href="#!" ar-content="البرامج" en-content="Programs">البرامج</a>
+            <a href="#!" ar-content="الخدمات" en-content="Services">الخدمات</a>
+            <a href="./contact.html" ar-content="التواصل" en-content="Contact">التواصل</a>
+
+          </div>
+          <!--Grid column-->
+
+          <!--Grid column-->
+          <div class="col-lg-2 col-md-6 mb-4 mb-md-0  ">
+            <h5 class="ar-h5 primary-8 mb-3" ar-content="دليل المحافظات" en-content="Governorates Guide">دليل المحافظات
+            </h5>
+            <a href="#!" ar-content="حلب" en-content="Aleppo">حلب</a>
+            <a href="./governorates/damascus.html" ar-content="دمشق" en-content="Damascus">دمشق</a>
+            <a href="#!" ar-content="درعا" en-content="Daraa">درعا</a>
+            <a href="#!" ar-content="دير الزور" en-content="Deir ez-Zor">دير الزور</a>
+            <a href="#!" ar-content="حماة" en-content="Hama">حماة</a>
+            <a href="#!" ar-content="الحسكة" en-content="Al-Hasakah">الحسكة</a>
+            <a href="#!" ar-content="حمص" en-content="Homs">حمص</a>
+            <a href="#!" ar-content="إدلب" en-content="Idlib">إدلب</a>
+            <a href="#!" ar-content="اللاذقية" en-content="Latakia">اللاذقية</a>
+            <a href="#!" ar-content="القنيطرة" en-content="Quneitra">القنيطرة</a>
+            <a href="#!" ar-content="الرقة" en-content="Raqqa">الرقة</a>
+            <a href="#!" ar-content="السويداء" en-content="As-Suwayda">السويداء</a>
+            <a href="#!" ar-content="طرطوس" en-content="Tartus">طرطوس</a>
+
+          </div>
+          <!--Grid column-->
+
+          <!--Grid column-->
+          <div class="col-lg-3 col-md-6 mb-4 mb-md-0  ">
+            <h5 class="ar-h5 primary-8 mb-3" ar-content="التواصل" en-content="Contact">التواصل</h5>
+            <p class="ar-pargraph" ar-content="الإيميل: visitsyria@gmail.com" en-content="Email: visitsyria@gmail.com">
+              الإيميل: visitsyria@gmail.com</p>
+            <p class="ar-pargraph" ar-content="رقم الموبايل: +963 994 123 223" en-content="Mobile: +963 994 123 223">رقم
+              الموبايل: +963 994 123 223</p>
+            <p class="ar-pargraph" ar-content="رابط الواتس أب" en-content="WhatsApp Link">رابط الواتس أب</p>
+          </div>
+          <!--Grid column-->
+        </div>
+        <!--Grid row-->
       </div>
-      <!--Grid column-->
 
-      <!--Grid column-->
-      <div class="col-lg-3 col-md-6 mb-4 mb-md-0 text-auto">
-        <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_contact">التواصل</h5>
-        <p class="ar-pargraph" data-i18n="footer_email">الإيميل: visitsyria@gmail.com</p>
-        <p class="ar-pargraph" data-i18n="footer_phoneNumber">رقم الموبايل: +963  994 123 223</p>
-        <p class="ar-pargraph" data-i18n="footer_whatsApp">رابط الواتس أب</p>
-      </div>
-      <!--Grid column-->
-    </div>
-    <!--Grid row-->
-  </div>
+      <!-- Grid container -->
 
-  <!-- Grid container -->
-
-  <!-- Copyright -->
-  <div class="copyright p-3">
-    <p class="ar-pargraph" data-i18n="footer_copyRight">حقوق النشر 2026 - جميع الحقوق محفوظة</p>
-    <div class="d-flex align-items-center gap-2">
-        <p class="ar-pargraph" data-i18n="footer_spotcode">
+      <!-- Copyright -->
+      <div class="copyright p-3">
+        <p class="ar-pargraph" ar-content="حقوق النشر 2026 - جميع الحقوق محفوظة"
+          en-content="Copyright 2026 - All rights reserved">حقوق النشر 2026 - جميع الحقوق محفوظة</p>
+        <div class="d-flex align-items-center gap-2">
+          <p class="ar-pargraph" ar-content="مدعوم بواسطة spotcode" en-content="Powered by spotcode">
             مدعوم بواسطة spotcode
-        </p>
-        <img class="spotcode-logo" src="./images//icons/logo-orang.png" alt="">
-    </div>
-  </div>  <!-- Copyright -->
-</footer>
-    </main>
+          </p>
+          <img class="spotcode-logo" src="./images//icons/logo-orang.png" alt="">
+        </div>
+      </div> <!-- Copyright -->
+    </footer>
+  </main>
 
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="./js/clock.js"></script>
-        <script src="./js/citiesSlider.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/clock.js"></script>
+  <script src="./js/citiesSlider.js" defer></script>
 
   <!-- Swiper JS -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 
   <!-- -- Loading page JS -- -->
-    <script src="./js/loading.js"></script>
-    <script src="./js/language.js"></script>
+  <script src="./js/loading.js"></script>
+  <script src="./js/language.js"></script>
 
 
 
-  </body>
+</body>
+
 </html>

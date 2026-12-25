@@ -85,15 +85,21 @@ header a:hover {
     width: 40%;
 }
 
-.text-auto {
-    direction: rtl;
-    text-align: right;
+.text-right,
+.text-left,
+[style*="text-align: right"],
+[style*="text-align: left"],
+[style*="text-align:right"],
+[style*="text-align:left"] {
+    text-align: start !important;
 }
 
-html[lang="en"] .text-auto,
-[dir="ltr"] .text-auto {
-    direction: ltr;
-    text-align: left;
+html[dir="ltr"] {
+    text-align: start;
+}
+
+html[dir="rtl"] {
+    text-align: start;
 }
 
 

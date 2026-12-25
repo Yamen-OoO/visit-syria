@@ -234,15 +234,21 @@ html[dir="ltr"] .flip-x {
   color: #999;
 }
 
-.text-auto {
-  direction: rtl;
-  text-align: right;
+.text-right,
+.text-left,
+[style*="text-align: right"],
+[style*="text-align: left"],
+[style*="text-align:right"],
+[style*="text-align:left"] {
+  text-align: start !important;
 }
 
-html[lang="en"] .text-auto,
-[dir="ltr"] .text-auto {
-  direction: ltr;
-  text-align: left;
+html[dir="ltr"] {
+  text-align: start;
+}
+
+html[dir="rtl"] {
+  text-align: start;
 }
 
 @media (max-width: 991.98px) {

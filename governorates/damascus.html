@@ -22,6 +22,26 @@
   <link rel="stylesheet" href="../css/footer.css">
   <link rel="stylesheet" href="../css/loading.css">
 
+  <!-- Language alignment override: always use logical start instead of left/right -->
+  <!-- <style>
+    .text-right,
+    .text-left,
+    [style*="text-align: right"],
+    [style*="text-align: left"],
+    [style*="text-align:right"],
+    [style*="text-align:left"] {
+      text-align: start !important;
+    }
+
+    html[dir="ltr"] {
+      text-align: start;
+    }
+
+    html[dir="rtl"] {
+      text-align: start;
+    }
+  </style> -->
+
 </head>
 
 <body>
@@ -52,22 +72,26 @@
           <!-- navbar-links -->
           <ul class="navbar-nav mb-2 mb-lg-0">
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="home.html" data-i18n="nav_home">الرئيسية</a>
+              <a class="nav-link active" aria-current="page" href="home.html" ar-content="الرئيسية"
+                en-content="Home">الرئيسية</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="../guide.html" data-i18n="nav_guide">الدليل السياحي</a>
+              <a class="nav-link" aria-current="page" href="../guide.html" ar-content="الدليل السياحي"
+                en-content="Tourist Guide">الدليل السياحي</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="../store.html" data-i18n="nav_store">المنتجات</a>
+              <a class="nav-link" aria-current="page" href="../store.html" ar-content="المنتجات"
+                en-content="Products">المنتجات</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="" data-i18n="nav_programs">البرامج</a>
+              <a class="nav-link" aria-current="page" href="" ar-content="البرامج" en-content="Programs">البرامج</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="" data-i18n="nav_services">الخدمات</a>
+              <a class="nav-link" aria-current="page" href="" ar-content="الخدمات" en-content="Services">الخدمات</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="../contact.html" data-i18n="nav_contact">التواصل</a>
+              <a class="nav-link" aria-current="page" href="../contact.html" ar-content="التواصل"
+                en-content="Contact">التواصل</a>
             </li>
             <!-- navbar-links -->
 
@@ -106,14 +130,15 @@
   <div class="main-section">
     <img class="city-image" src="../images/governorates/Damascus/Damascus_06.png" alt="" />
     <div class="guide-title text-center mt-5">
-      <h2 class="welcome ar-h2 secondary-5 mt-5" data-i18n="damascus_welcome">مرحباً بك في الشام</h2>
-      <h1 class="city-guide" data-i18n="damascus_guideTitle">دليل محافظة دمشق</h1>
+      <h2 class="welcome ar-h2 secondary-5 mt-5" ar-content="مرحباً بك في الشام" en-content="Welcome to Al-Sham">مرحباً
+        بك في الشام</h2>
+      <h1 class="city-guide" ar-content="دليل محافظة دمشق" en-content="Damascus Governorate Guide">دليل محافظة دمشق</h1>
       <div class="breadcrumb-nav">
-        <span data-i18n="nav_home">الرئيسية</span>
+        <span ar-content="الرئيسية" en-content="Home">الرئيسية</span>
         <span class="mx-1 d-inline-block flip-x">&gt;</span>
-        <span data-i18n="nav_guide">الدليل السياحي</span>
+        <span ar-content="الدليل السياحي" en-content="Tourist Guide">الدليل السياحي</span>
         <span class="mx-1 d-inline-block flip-x">&gt;</span>
-        <span data-i18n="slide_Damascus">دمشق</span>
+        <span ar-content="دمشق" en-content="Damascus">دمشق</span>
       </div>
     </div>
   </div>
@@ -130,7 +155,7 @@
   <div class="slide-container a-slide-container">
     <div class="slide-content swiper a-slide-content">
       <h2 class="ar-h2 swiper-title mb-5">
-        <span class="number">1)</span> <span data-i18n="category_restaurants">المطاعم</span>
+        <span class="number">1)</span> <span ar-content="المطاعم" en-content="Restaurants">المطاعم</span>
       </h2>
       <div class="my-card-wrapper swiper-wrapper my-swiper-wrapper">
         <!-- swiper-slide -->
@@ -140,26 +165,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">La Capitale Damascus</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
               <img src="" alt="" />
             </div>
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="rest_laCapitale_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="rest_laCapitale_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="rest_laCapitale_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -167,27 +195,28 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
             <button type="button" data-id="1" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -200,26 +229,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">Cali</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
               <img src="" alt="" />
             </div>
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="rest_laCapitale_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="rest_laCapitale_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="rest_laCapitale_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -227,27 +259,28 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
             <button type="button" data-id="1" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -260,26 +293,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">La Capitale Damascus</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
               <img src="" alt="" />
             </div>
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="rest_laCapitale_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="rest_laCapitale_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="rest_laCapitale_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -287,27 +323,28 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
             <button type="button" data-id="1" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -320,26 +357,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">La Capitale Damascus</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
               <img src="" alt="" />
             </div>
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="rest_laCapitale_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="rest_laCapitale_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="rest_laCapitale_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -347,27 +387,28 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
             <button type="button" data-id="1" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -386,7 +427,7 @@
   <div class="slide-container a-slide-container">
     <div class="slide-content swiper a-slide-content">
       <h2 class="ar-h2 swiper-title mb-5">
-        <span class="number">2)</span> <span data-i18n="category_cafes">الكافيهات</span>
+        <span class="number">2)</span> <span ar-content="الكافيهات" en-content="Cafés">الكافيهات</span>
       </h2>
 
       <div class="card-wrapper swiper-wrapper my-swiper-wrapper">
@@ -395,28 +436,31 @@
           <img class="card-logo" src="../images/icons/logo-resturant.png" alt="" />
           <img src="../images/governorates/Damascus/Café/Café_01.jpg" class="my-card-img" alt="..." />
           <div class="card-body py-4">
-            <h3 class="card-title ar-h3" data-i18n="cafe_alQishla_name">القشلة</h3>
+            <h3 class="card-title ar-h3" ar-content="القشلة" en-content="Al-Qishla">القشلة</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -424,28 +468,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
 
@@ -459,26 +504,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">R house</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -486,28 +534,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -518,28 +567,31 @@
           <img class="card-logo" src="../images/icons/logo-resturant.png" alt="" />
           <img src="../images/governorates/Damascus/Café/nofra/1.jpg" class="my-card-img" alt="..." />
           <div class="card-body py-4">
-            <h3 class="card-title ar-h3" data-i18n="cafe_alNawfara_name">النوفرة</h3>
+            <h3 class="card-title ar-h3" ar-content="النوفرة" en-content="Al-Nawfara">النوفرة</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -547,28 +599,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -581,26 +634,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">La Capitale Damascus</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -608,28 +664,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -648,7 +705,7 @@
   <div class="slide-container a-slide-container">
     <div class="slide-content swiper a-slide-content">
       <h2 class="ar-h2 swiper-title mb-5">
-        <span class="number">3)</span> <span data-i18n="category_nightclubs">نايت كلوب</span>
+        <span class="number">3)</span> <span ar-content="نايت كلوب" en-content="Nightclubs">نايت كلوب</span>
       </h2>
 
       <div class="card-wrapper swiper-wrapper my-swiper-wrapper">
@@ -659,26 +716,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">Viva Rooftop</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -686,28 +746,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -720,26 +781,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">La joya Rooftop</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -747,28 +811,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -781,26 +846,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">La Capitale Damascus</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -808,28 +876,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -842,26 +911,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">La Capitale Damascus</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -869,28 +941,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -909,7 +982,7 @@
   <div class="slide-container a-slide-container">
     <div class="slide-content swiper a-slide-content">
       <h2 class="ar-h2 swiper-title mb-5">
-        <span class="number">4)</span> <span data-i18n="category_landmarks">المعالم</span>
+        <span class="number">4)</span> <span ar-content="المعالم" en-content="Landmarks">المعالم</span>
       </h2>
 
       <div class="card-wrapper swiper-wrapper my-swiper-wrapper">
@@ -918,28 +991,31 @@
           <img class="card-logo" src="../images/icons/logo-resturant.png" alt="" />
           <img src="../images/governorates/Damascus/landmarks/hijaz/1.jpg" class="my-card-img" alt="..." />
           <div class="card-body py-4">
-            <h3 class="card-title ar-h3" data-i18n="landmark_hijazStation_name">محطة الحجاز</h3>
+            <h3 class="card-title ar-h3" ar-content="محطة الحجاز" en-content="Hijaz Station">محطة الحجاز</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -947,28 +1023,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -981,26 +1058,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">Straight street Bab Sharqi</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -1008,28 +1088,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -1042,26 +1123,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">La Capitale Damascus</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -1069,28 +1153,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -1103,26 +1188,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">La Capitale Damascus</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -1130,28 +1218,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -1165,11 +1254,12 @@
     </div>
   </div>
   <!-- Landmarks-Swiper -->
+
   <!-- Hotels-Swiper -->
   <div class="slide-container a-slide-container">
     <div class="slide-content swiper a-slide-content">
       <h2 class="ar-h2 swiper-title mb-5">
-        <span class="number">5)</span> <span data-i18n="category_hotels">الفنادق</span>
+        <span class="number">5)</span> <span ar-content="الفنادق" en-content="Hotels">الفنادق</span>
       </h2>
 
       <div class="card-wrapper swiper-wrapper my-swiper-wrapper">
@@ -1180,26 +1270,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">Golden Mazzeh</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -1207,28 +1300,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -1241,26 +1335,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">La Capitale Damascus</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -1268,28 +1365,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -1302,26 +1400,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">La Capitale Damascus</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -1329,28 +1430,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -1363,26 +1465,29 @@
           <div class="card-body py-4">
             <h3 class="card-title ar-h3">La Capitale Damascus</h3>
             <div class="types primary-9 py-2">
-              <span data-i18n="cuisine_oriental">شرقي</span>
-              <span data-i18n="cuisine_western">غربي</span>
-              <span data-i18n="cuisine_grills">مشاوي</span>
+              <span ar-content="شرقي" en-content="Oriental">شرقي</span>
+              <span ar-content="غربي" en-content="Western">غربي</span>
+              <span ar-content="مشاوي" en-content="Grills">مشاوي</span>
             </div>
 
             <div class="card-text py-2">
-              <p class="light-text-gray-2" data-i18n="cafe_alQishla_desc">
+              <p class="light-text-gray-2"
+                ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+                en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
                 اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل
                 السياحي الذي سنقدمه لك.
               </p>
-              <p class="ar-pargraph" data-i18n="cafe_alQishla_address">
+              <p class="ar-pargraph" ar-content="دمشق - شارع الحمرا - مقابل الجامع الأموي"
+                en-content="Damascus - Al-Hamra Street - Facing the Umayyad Mosque">
                 دمشق - شارع الحمرا - مقابل الجامع الأموي
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="working_hours">ساعات العمل:</span>
-                <span data-i18n="cafe_alQishla_hours">8 صباحاً - 12 مساءً</span>
-                <span class="open-now ar-pargraph ms-2" data-i18n="status_openNow">مفتوح الآن</span>
+                <span ar-content="ساعات العمل:" en-content="Working Hours:">ساعات العمل:</span>
+                <span ar-content="8 صباحاً - 12 مساءً" en-content="8 AM - 12 AM">8 صباحاً - 12 مساءً</span>
+                <span class="open-now ar-pargraph ms-2" ar-content="مفتوح الآن" en-content="Open Now">مفتوح الآن</span>
               </p>
               <p class="ar-pargraph">
-                <span data-i18n="contact_number">رقم التواصل:</span>
+                <span ar-content="رقم التواصل:" en-content="Contact Number:">رقم التواصل:</span>
                 <a href="tel:+963965560905" dir="ltr" class="text-decoration-none text-reset">+963 965560905</a>
               </p>
             </div>
@@ -1390,28 +1495,29 @@
             <div class="card-icons">
               <div class="icon">
                 <img src="../images/icons/group_add.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_familyFriendly">مناسب للعائلات</span>
+                <span class="light-text-gray-2" ar-content="مناسب للعائلات" en-content="Family Friendly">مناسب
+                  للعائلات</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Wi-Fi.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_wifi">واي فاي</span>
+                <span class="light-text-gray-2" ar-content="واي فاي" en-content="Wi-Fi">واي فاي</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/package_car.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_takeaway">طلبات خارجية</span>
+                <span class="light-text-gray-2" ar-content="طلبات خارجية" en-content="Takeaway">طلبات خارجية</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/Tree.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_nature">طبيعة</span>
+                <span class="light-text-gray-2" ar-content="طبيعة" en-content="Nature">طبيعة</span>
               </div>
               <div class="icon">
                 <img src="../images/icons/parking.png" alt="" />
-                <span class="light-text-gray-2" data-i18n="feat_parking">موقف سيارات</span>
+                <span class="light-text-gray-2" ar-content="موقف سيارات" en-content="Parking">موقف سيارات</span>
               </div>
             </div>
 
             <button type="button" data-id="5" data-bs-toggle="modal" data-bs-target="#modal"
-              class="open-modal-button card-button w-100" data-i18n="btn_viewMore">
+              class="open-modal-button card-button w-100" ar-content="عرض المزيد" en-content="View More">
               عرض المزيد
             </button>
           </div>
@@ -1429,7 +1535,8 @@
   <!-- cities-slider -->
   <div id="slide-container" class="slide-container swiper ">
     <div id="slide-content" class="slide-content another-slide-content">
-      <h1 id="swiper-title" class="ar-h1 secondary-5 text-auto" data-i18n="home_SyrianGovernorates">المحافظات السورية
+      <h1 id="swiper-title" class="ar-h1 secondary-5  " ar-content="المحافظات السورية" en-content="Syrian Governorates">
+        المحافظات السورية
       </h1>
       <div id="swiper-wrapper" class="card-wrapper swiper-wrapper">
 
@@ -1447,18 +1554,20 @@
               <img class="floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Aleppo">حلب</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_AleppoDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="حلب" en-content="Aleppo">حلب</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1479,18 +1588,20 @@
               <img class="floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Damascus">دمشق</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_DamascusDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="دمشق" en-content="Damascus">دمشق</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1510,18 +1621,20 @@
               <img class="floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Homs">حمص</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_HomsDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="حمص" en-content="Homs">حمص</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1541,18 +1654,20 @@
               <img class="floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Hama">حماة</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_HamaDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="حماة" en-content="Hama">حماة</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1572,18 +1687,20 @@
               <img class="floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Latakia">اللاذقية</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_LatakiaDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="اللاذقية" en-content="Latakia">اللاذقية</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1603,18 +1720,20 @@
               <img class="floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Tartus">طرطوس</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_TartusDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="طرطوس" en-content="Tartus">طرطوس</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1634,18 +1753,20 @@
               <img class="floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Idleb">إدلب</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_IdlebDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="إدلب" en-content="Idlib">إدلب</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1665,18 +1786,20 @@
               <img class="floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_DerEzzor">دير الزور</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_DerEzzorDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="دير الزور" en-content="Deir ez-Zor">دير الزور</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1696,18 +1819,20 @@
               <img class="floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Raqa">الرقة</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_RaqaDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="الرقة" en-content="Raqqa">الرقة</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1727,18 +1852,20 @@
               <img class="floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Hasaka">الحسكة</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_HasakaDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="الحسكة" en-content="Al-Hasakah">الحسكة</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1758,18 +1885,20 @@
               <img class="floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Daraa">درعا</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_DaraaDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="درعا" en-content="Daraa">درعا</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1789,18 +1918,20 @@
               <img class="floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Swida">السويداء</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_SwidaDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="السويداء" en-content="As-Suwayda">السويداء</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1820,18 +1951,20 @@
               <img class="floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Qunitra">القنيطرة</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_QunitraDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="القنيطرة" en-content="Quneitra">القنيطرة</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1851,18 +1984,20 @@
               <img class="floral-1" src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" />
               <img class="floral-2" src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" />
             </div>
-            <h3 class="ar-h3 secondary-5 name" data-i18n="slide_Palmyra">تدمر</h3>
-            <p dir="rtl" class="ar-pargraph description" data-i18n="slide_PalmyraDes">
+            <h3 class="ar-h3 secondary-5 name" ar-content="تدمر" en-content="Palmyra">تدمر</h3>
+            <p dir="rtl" class="ar-pargraph description"
+              ar-content="أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق."
+              en-content="The oldest continuously inhabited city in the world, home to the Umayyad Mosque and Damascus Citadel.">
               أقدم مدينة مأهولة في العالم، وفيها الجامع الأموي وقلعة دمشق.
             </p>
             <div class="card-details-1">
-              <span data-i18n="slide_Coffe">الكافيهات: 9</span>
-              <span data-i18n="slide_Hotel">الفنادق: 12</span>
+              <span ar-content="الكافيهات: 9" en-content="Cafés: 9">الكافيهات: 9</span>
+              <span ar-content="الفنادق: 12" en-content="Hotels: 12">الفنادق: 12</span>
             </div>
             <div class="card-details-2">
-              <span data-i18n="slide_Resturant">المطاعم: 8</span>
-              <span data-i18n="slide_Landmark">المعالم: 6</span>
-              <span data-i18n="slide_club">نايت كلوب: 10</span>
+              <span ar-content="المطاعم: 8" en-content="Restaurants: 8">المطاعم: 8</span>
+              <span ar-content="المعالم: 6" en-content="Landmarks: 6">المعالم: 6</span>
+              <span ar-content="نايت كلوب: 10" en-content="Nightclubs: 10">نايت كلوب: 10</span>
             </div>
           </div>
         </div>
@@ -1905,9 +2040,10 @@
               <img class="modal-footer-floral-2"
                 src="../../visit-syria/images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_Damascus">دمشق</h3>
+            <h3 class="ar-h3 secondary-5" ar-content="دمشق" en-content="Damascus">دمشق</h3>
             <button class="modal-btn ar-h5">
-              <a class="modal-link" href="../visit-syria/governorates/damascus.html" data-i18n="modal_link">فتح
+              <a class="modal-link" href="../visit-syria/governorates/damascus.html" ar-content="فتح الدليل"
+                en-content="Open Guide">فتح
                 الدليل</a>
             </button>
           </div>
@@ -1941,8 +2077,8 @@
               <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
               <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_Aleppo">حلب</h3>
-            <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
+            <h3 class="ar-h3 secondary-5" ar-content="حلب" en-content="Aleppo">حلب</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
           </div>
         </div>
       </div>
@@ -1974,8 +2110,8 @@
               <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
               <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_Homs">حمص</h3>
-            <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
+            <h3 class="ar-h3 secondary-5" ar-content="حمص" en-content="Homs">حمص</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
           </div>
         </div>
       </div>
@@ -2007,8 +2143,8 @@
               <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
               <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_Hama">حماة</h3>
-            <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
+            <h3 class="ar-h3 secondary-5" ar-content="حماة" en-content="Hama">حماة</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
           </div>
         </div>
       </div>
@@ -2040,8 +2176,8 @@
               <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
               <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_Palmyra">تدمر</h3>
-            <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
+            <h3 class="ar-h3 secondary-5" ar-content="تدمر" en-content="Palmyra">تدمر</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
           </div>
         </div>
       </div>
@@ -2073,8 +2209,8 @@
               <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
               <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_Latakia">اللاذقية</h3>
-            <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
+            <h3 class="ar-h3 secondary-5" ar-content="اللاذقية" en-content="Latakia">اللاذقية</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
           </div>
         </div>
       </div>
@@ -2106,8 +2242,247 @@
               <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
               <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_Tartus">طرطوس</h3>
-            <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
+            <h3 class="ar-h3 secondary-5" ar-content="طرطوس" en-content="Tartus">طرطوس</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Modal -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="idlib" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div id="modal-content" class="modal-content">
+        <div id="modal-header" class="modal-header">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div id="modal-body" class="modal-body">
+          <div class=" modal-body-images">
+            <img class="modal-image-1" src="../../visit-syria/images/governorates/Damascus/Restaurants/cali/1.jpg"
+              alt="">
+            <img class="modal-image-2" src="../../visit-syria/images/governorates/Damascus/Damascus_04.jpg" alt="">
+            <img class="modal-image-3" src="../../visit-syria/images/governorates/Damascus/NightClub/nightClub_02.jpg"
+              alt="">
+            <div class="modal-body-florals">
+              <img class="modal-body-floral-1" src="../../visit-syria/images/others/background_01.png" alt="">
+              <img class="modal-body-floral-2" src="../../visit-syria/images/others/background_01.png" alt="">
+              <img class="modal-body-floral-3" src="../../visit-syria/images/others/background_01.png" alt="">
+              <img class="modal-body-floral-4" src="../../visit-syria/images/others/background_01.png" alt="">
+            </div>
+          </div>
+          <div class="modal-footer">
+            <div class="modal-footer-florals">
+              <img class="modal-footer-floral-1"
+                src="../../visit-syria/images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+              <img class="modal-footer-floral-2"
+                src="../../visit-syria/images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+            </div>
+            <h3 class="ar-h3 secondary-5" ar-content="دمشق" en-content="Damascus">دمشق</h3>
+            <button class="modal-btn ar-h5">
+              <a class="modal-link" href="../visit-syria/governorates/damascus.html" ar-content="فتح الدليل"
+                en-content="Open Guide">فتح
+                الدليل</a>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Modal -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="aleppo" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div id="modal-content" class="modal-content">
+        <div id="modal-header" class="modal-header">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div id="modal-body" class="modal-body">
+          <div class="modal-body-images">
+            <img class="modal-image-1" src="" alt="">
+            <img class="modal-image-2" src="" alt="">
+            <img class="modal-image-3" src="" alt="">
+            <div class="modal-body-florals">
+              <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+            </div>
+          </div>
+          <div class="modal-footer">
+            <div class="modal-footer-florals">
+              <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+              <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+            </div>
+            <h3 class="ar-h3 secondary-5" ar-content="حلب" en-content="Aleppo">حلب</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Modal -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="homs" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div id="modal-content" class="modal-content">
+        <div id="modal-header" class="modal-header">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div id="modal-body" class="modal-body">
+          <div class="modal-body-images">
+            <img class="modal-image-1" src="" alt="">
+            <img class="modal-image-2" src="" alt="">
+            <img class="modal-image-3" src="" alt="">
+            <div class="modal-body-florals">
+              <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+            </div>
+          </div>
+          <div class="modal-footer">
+            <div class="modal-footer-florals">
+              <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+              <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+            </div>
+            <h3 class="ar-h3 secondary-5" ar-content="حمص" en-content="Homs">حمص</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Modal -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="hama" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div id="modal-content" class="modal-content">
+        <div id="modal-header" class="modal-header">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div id="modal-body" class="modal-body">
+          <div class="modal-body-images">
+            <img class="modal-image-1" src="" alt="">
+            <img class="modal-image-2" src="" alt="">
+            <img class="modal-image-3" src="" alt="">
+            <div class="modal-body-florals">
+              <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+            </div>
+          </div>
+          <div class="modal-footer">
+            <div class="modal-footer-florals">
+              <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+              <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+            </div>
+            <h3 class="ar-h3 secondary-5" ar-content="حماة" en-content="Hama">حماة</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Modal -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="palmyra" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div id="modal-content" class="modal-content">
+        <div id="modal-header" class="modal-header">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div id="modal-body" class="modal-body">
+          <div class="modal-body-images">
+            <img class="modal-image-1" src="" alt="">
+            <img class="modal-image-2" src="" alt="">
+            <img class="modal-image-3" src="" alt="">
+            <div class="modal-body-florals">
+              <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+            </div>
+          </div>
+          <div class="modal-footer">
+            <div class="modal-footer-florals">
+              <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+              <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+            </div>
+            <h3 class="ar-h3 secondary-5" ar-content="تدمر" en-content="Palmyra">تدمر</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Modal -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="latakia" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div id="modal-content" class="modal-content">
+        <div id="modal-header" class="modal-header">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div id="modal-body" class="modal-body">
+          <div class="modal-body-images">
+            <img class="modal-image-1" src="" alt="">
+            <img class="modal-image-2" src="" alt="">
+            <img class="modal-image-3" src="" alt="">
+            <div class="modal-body-florals">
+              <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+            </div>
+          </div>
+          <div class="modal-footer">
+            <div class="modal-footer-florals">
+              <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+              <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+            </div>
+            <h3 class="ar-h3 secondary-5" ar-content="اللاذقية" en-content="Latakia">اللاذقية</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Modal -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="tartus" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div id="modal-content" class="modal-content">
+        <div id="modal-header" class="modal-header">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div id="modal-body" class="modal-body">
+          <div class="modal-body-images">
+            <img class="modal-image-1" src="" alt="">
+            <img class="modal-image-2" src="" alt="">
+            <img class="modal-image-3" src="" alt="">
+            <div class="modal-body-florals">
+              <img class="modal-body-floral-1" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-2" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-3" src="../images/others/background_01.png" alt="">
+              <img class="modal-body-floral-4" src="../images/others/background_01.png" alt="">
+            </div>
+          </div>
+          <div class="modal-footer">
+            <div class="modal-footer-florals">
+              <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
+              <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
+            </div>
+            <h3 class="ar-h3 secondary-5" ar-content="طرطوس" en-content="Tartus">طرطوس</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
           </div>
         </div>
       </div>
@@ -2139,8 +2514,8 @@
               <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
               <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_Idleb">إدلب</h3>
-            <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
+            <h3 class="ar-h3 secondary-5" ar-content="إدلب" en-content="Idlib">إدلب</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
           </div>
         </div>
       </div>
@@ -2172,8 +2547,8 @@
               <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
               <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_DerEzzor">دير الزور</h3>
-            <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
+            <h3 class="ar-h3 secondary-5" ar-content="دير الزور" en-content="Deir ez-Zor">دير الزور</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
           </div>
         </div>
       </div>
@@ -2205,8 +2580,8 @@
               <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
               <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_Raqaa">الرقة</h3>
-            <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
+            <h3 class="ar-h3 secondary-5" ar-content="الرقة" en-content="Raqqa">الرقة</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
           </div>
         </div>
       </div>
@@ -2238,8 +2613,8 @@
               <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
               <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_Hasaka">الحسكة</h3>
-            <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
+            <h3 class="ar-h3 secondary-5" ar-content="الحسكة" en-content="Al-Hasakah">الحسكة</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
           </div>
         </div>
       </div>
@@ -2271,8 +2646,8 @@
               <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
               <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_Daraa">درعا</h3>
-            <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
+            <h3 class="ar-h3 secondary-5" ar-content="درعا" en-content="Daraa">درعا</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
           </div>
         </div>
       </div>
@@ -2304,8 +2679,8 @@
               <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
               <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_Swidaa">السويداء</h3>
-            <button class="modal-btn ar-h5" data-i18n="modal_link">فتح الدليل</button>
+            <h3 class="ar-h3 secondary-5" ar-content="السويداء" en-content="As-Suwayda">السويداء</h3>
+            <button class="modal-btn ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
           </div>
         </div>
       </div>
@@ -2337,8 +2712,8 @@
               <img class="modal-footer-floral-1" src="../images/icons/Elegant Blue Floral Corner Frame 1.png" alt="">
               <img class="modal-footer-floral-2" src="../images/icons/Elegant Blue Floral Corner Frame 2.png" alt="">
             </div>
-            <h3 class="ar-h3 secondary-5" data-i18n="modal_Qunitera">القنيطرة</h3>
-            <button class="ar-h5" data-i18n="modal_link">فتح الدليل</button>
+            <h3 class="ar-h3 secondary-5" ar-content="القنيطرة" en-content="Quneitra">القنيطرة</h3>
+            <button class="ar-h5" ar-content="فتح الدليل" en-content="Open Guide">فتح الدليل</button>
           </div>
         </div>
       </div>
@@ -2348,8 +2723,11 @@
 
   <!-- foods-section -->
   <div class="container food-section">
-    <h2 class="primary-7 ar-h2 text-center" data-i18n="damascus_famousFoodsTitle">الأكلات المشهورة</h2>
-    <p class="ar-pargraph text-center" data-i18n="damascus_famousFoodsDesc">
+    <h2 class="primary-7 ar-h2 text-center" ar-content="الأكلات المشهورة" en-content="Famous Dishes">الأكلات المشهورة
+    </h2>
+    <p class="ar-pargraph text-center"
+      ar-content="تشتهر دمشق بأطباقها الشامية الأصيلة، ومن أبرزها التماري كعك والمعروك والناعم، إضافة إلى المأكولات الشرقية المتنوعة."
+      en-content="Damascus is famous for its authentic Levantine dishes, most notably Tamari cakes, Ma'rouk and Na'em, in addition to various oriental foods.">
       تشتهر دمشق بأطباقها الشامية الأصيلة، ومن أبرزها التماري كعك والمعروك
       والناعم، إضافة إلى المأكولات الشرقية المتنوعة.
     </p>
@@ -2360,8 +2738,11 @@
         <div class="col-8 col-xl-4 col-lg-4 col-md-6 col-sm-8">
           <div class="card">
             <img src="../images/governorates/Damascus/sweets_03.png" alt="" />
-            <h5 class="ar-h5" data-i18n="home_places">الكثير من الأماكن و المعالم</h5>
-            <p class="ar-pargraph" data-i18n="home_placesDet">
+            <h5 class="ar-h5" ar-content="الكثير من الأماكن و المعالم" en-content="Many Places and Landmarks">الكثير من
+              الأماكن و المعالم</h5>
+            <p class="ar-pargraph"
+              ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+              en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
               اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة،
               بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك.
             </p>
@@ -2371,8 +2752,11 @@
         <div class="col-8 col-xl-4 col-lg-4 col-md-6 col-sm-8">
           <div class="card">
             <img src="../images/governorates/Damascus/sweets_02.png" alt="" />
-            <h5 class="ar-h5" data-i18n="home_places">الكثير من الأماكن و المعالم</h5>
-            <p class="ar-pargraph" data-i18n="home_placesDet">
+            <h5 class="ar-h5" ar-content="الكثير من الأماكن و المعالم" en-content="Many Places and Landmarks">الكثير من
+              الأماكن و المعالم</h5>
+            <p class="ar-pargraph"
+              ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+              en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
               اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة،
               بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك.
             </p>
@@ -2382,8 +2766,11 @@
         <div class="col-8 col-xl-4 col-lg-4 col-md-6 col-sm-8">
           <div class="card">
             <img src="../images/governorates/Damascus/sweets_01.png" alt="" />
-            <h5 class="ar-h5" data-i18n="home_places">الكثير من الأماكن و المعالم</h5>
-            <p class="ar-pargraph" data-i18n="home_placesDet">
+            <h5 class="ar-h5" ar-content="الكثير من الأماكن و المعالم" en-content="Many Places and Landmarks">الكثير من
+              الأماكن و المعالم</h5>
+            <p class="ar-pargraph"
+              ar-content="اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة، بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك."
+              en-content="Discover Syria's landmarks and entertainment venues — distinctive restaurants and cafés — quickly and in full detail, through the tourist guide we provide.">
               اكتشف معالم سوريا وأماكنها الترفيهية، من مطاعم وكافيهات مميزة،
               بشكل سريع ومع كافة التفاصيل، عبر الدليل السياحي الذي سنقدمه لك.
             </p>
@@ -2402,27 +2789,28 @@
 
   <!-- counter-section -->
   <div class="container counter-section">
-    <h2 class="primary-7 ar-h2 text-center" data-i18n="damascus_digitalInfoTitle">المعلومات الرقمية</h2>
+    <h2 class="primary-7 ar-h2 text-center" ar-content="المعلومات الرقمية" en-content="Digital Information">المعلومات
+      الرقمية</h2>
     <div class="row justify-content-center py-4 gy-4">
       <div class="col-xl-4 col-lg-4 col-md-4">
         <div class="year">
           <img src="../images/icons/Hourglass01.png" alt="" />
           <span class="num" data-num="9000">0</span>
-          <h5 class="light-text-gray-2" data-i18n="stat_year">سنة</h5>
+          <h5 class="light-text-gray-2" ar-content="سنة" en-content="Year">سنة</h5>
         </div>
       </div>
       <div class="col-xl-4 col-lg-4 col-md-4">
         <div class="distance">
           <img src="../images/icons/Direction_alt.png" alt="" />
           <span class="num" data-num="105">0</span>
-          <h5 class="light-text-gray-2" data-i18n="stat_area">مساحة</h5>
+          <h5 class="light-text-gray-2" ar-content="مساحة" en-content="Area">مساحة</h5>
         </div>
       </div>
       <div class="col-xl-4 col-lg-4 col-md-4">
         <div class="people">
           <img src="../images/icons/Group.png" alt="" />
           <span class="num" data-num="2">0</span>
-          <h5 class="light-text-gray-2" data-i18n="stat_population">نسمة</h5>
+          <h5 class="light-text-gray-2" ar-content="نسمة" en-content="Inhabitants">نسمة</h5>
         </div>
       </div>
     </div>
@@ -2431,8 +2819,11 @@
 
   <!-- four-seasons-section -->
   <div class="container four-seasons-section">
-    <h2 class="primary-7 ar-h2 text-center" data-i18n="damascus_bestTimeTitle">أفضل أوقات الزيارة</h2>
-    <p class="ar-pargraph text-center" data-i18n="damascus_bestTimeDesc">
+    <h2 class="primary-7 ar-h2 text-center" ar-content="أفضل أوقات الزيارة" en-content="Best Times to Visit">أفضل أوقات
+      الزيارة</h2>
+    <p class="ar-pargraph text-center"
+      ar-content="أفضل وقت لزيارة دمشق هو فصلا الربيع والخريف، وتحديدًا شهرا مايو وأكتوبر، حيث يكون الطقس لطيفًا ومعتدلًا ومناسبًا للتنزه والاستكشاف."
+      en-content="The best time to visit Damascus is spring and autumn, specifically May and October, when the weather is mild and moderate and suitable for walking and exploring.">
       أفضل وقت لزيارة دمشق هو فصلا الربيع والخريف، وتحديدًا شهرا مايو وأكتوبر،
       حيث يكون الطقس لطيفًا ومعتدلًا ومناسبًا للتنزه والاستكشاف.
     </p>
@@ -2445,8 +2836,8 @@
             <path
               d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708" />
           </svg>
-          <h4 class="ar-h4 text-white mt-3" data-i18n="month_may">مايو</h4>
-          <h5 class="ar-h5 text-white" data-i18n="weather_cold">بارد</h5>
+          <h4 class="ar-h4 text-white mt-3" ar-content="مايو" en-content="May">مايو</h4>
+          <h5 class="ar-h5 text-white" ar-content="بارد" en-content="Cold">بارد</h5>
         </div>
         <img class="season-card-line-1" src="../images/others/Rectangle .png" alt="" />
       </div>
@@ -2457,8 +2848,8 @@
             <path
               d="M8 16a4 4 0 0 0 4-4 4 4 0 0 0 0-8 4 4 0 0 0-8 0 4 4 0 1 0 0 8 4 4 0 0 0 4 4m3-12q0 .11-.03.247c-.544.241-1.091.638-1.598 1.084A3 3 0 0 0 8 5c-.494 0-.96.12-1.372.331-.507-.446-1.054-.843-1.597-1.084A1 1 0 0 1 5 4a3 3 0 0 1 6 0m-.812 6.052A3 3 0 0 0 11 8a3 3 0 0 0-.812-2.052c.215-.18.432-.346.647-.487C11.34 5.131 11.732 5 12 5a3 3 0 1 1 0 6c-.268 0-.66-.13-1.165-.461a7 7 0 0 1-.647-.487m-3.56.617a3 3 0 0 0 2.744 0c.507.446 1.054.842 1.598 1.084q.03.137.03.247a3 3 0 1 1-6 0q0-.11.03-.247c.544-.242 1.091-.638 1.598-1.084m-.816-4.721A3 3 0 0 0 5 8c0 .794.308 1.516.812 2.052a7 7 0 0 1-.647.487C4.66 10.869 4.268 11 4 11a3 3 0 0 1 0-6c.268 0 .66.13 1.165.461.215.141.432.306.647.487M8 9a1 1 0 1 1 0-2 1 1 0 0 1 0 2" />
           </svg>
-          <h4 class="ar-h4 text-white mt-3" data-i18n="month_may">مايو</h4>
-          <h5 class="ar-h5 text-white" data-i18n="weather_cold">بارد</h5>
+          <h4 class="ar-h4 text-white mt-3" ar-content="مايو" en-content="May">مايو</h4>
+          <h5 class="ar-h5 text-white" ar-content="بارد" en-content="Cold">بارد</h5>
         </div>
         <img class="season-card-line-2" src="../images/others/Rectangle .png" alt="" />
       </div>
@@ -2469,8 +2860,8 @@
             <path
               d="M8 16a.5.5 0 0 1-.5-.5v-1.293l-.646.647a.5.5 0 0 1-.707-.708L7.5 12.793V8.866l-3.4 1.963-.496 1.85a.5.5 0 1 1-.966-.26l.237-.882-1.12.646a.5.5 0 0 1-.5-.866l1.12-.646-.884-.237a.5.5 0 1 1 .26-.966l1.848.495L7 8 3.6 6.037l-1.85.495a.5.5 0 0 1-.258-.966l.883-.237-1.12-.646a.5.5 0 1 1 .5-.866l1.12.646-.237-.883a.5.5 0 1 1 .966-.258l.495 1.849L7.5 7.134V3.207L6.147 1.854a.5.5 0 1 1 .707-.708l.646.647V.5a.5.5 0 1 1 1 0v1.293l.647-.647a.5.5 0 1 1 .707.708L8.5 3.207v3.927l3.4-1.963.496-1.85a.5.5 0 1 1 .966.26l-.236.882 1.12-.646a.5.5 0 0 1 .5.866l-1.12.646.883.237a.5.5 0 1 1-.26.966l-1.848-.495L9 8l3.4 1.963 1.849-.495a.5.5 0 0 1 .259.966l-.883.237 1.12.646a.5.5 0 0 1-.5.866l-1.12-.646.236.883a.5.5 0 1 1-.966.258l-.495-1.849-3.4-1.963v3.927l1.353 1.353a.5.5 0 0 1-.707.708l-.647-.647V15.5a.5.5 0 0 1-.5.5z" />
           </svg>
-          <h4 class="ar-h4 primary-8 mt-3" data-i18n="month_may">مايو</h4>
-          <h5 class="ar-h5 primary-8" data-i18n="weather_cold">بارد</h5>
+          <h4 class="ar-h4 primary-8 mt-3" ar-content="مايو" en-content="May">مايو</h4>
+          <h5 class="ar-h5 primary-8" ar-content="بارد" en-content="Cold">بارد</h5>
         </div>
         <img class="season-card-line-3" src="../images/others/Rectangle .png" alt="" />
       </div>
@@ -2481,8 +2872,8 @@
             <path
               d="M1.4 1.7c.216.289.65.84 1.725 1.274 1.093.44 2.884.774 5.834.528l.37-.023c1.823-.06 3.117.598 3.956 1.579C14.16 6.082 14.5 7.41 14.5 8.5c0 .58-.032 1.285-.229 1.997q.198.248.382.54c.756 1.2 1.19 2.563 1.348 3.966a1 1 0 0 1-1.98.198c-.13-.97-.397-1.913-.868-2.77C12.173 13.386 10.565 14 8 14c-1.854 0-3.32-.544-4.45-1.435-1.125-.887-1.89-2.095-2.391-3.383C.16 6.62.16 3.646.509 1.902L.73.806zm-.05 1.39c-.146 1.609-.008 3.809.74 5.728.457 1.17 1.13 2.213 2.079 2.961.942.744 2.185 1.22 3.83 1.221 2.588 0 3.91-.66 4.609-1.445-1.789-2.46-4.121-1.213-6.342-2.68-.74-.488-1.735-1.323-1.844-2.308-.023-.214.237-.274.38-.112 1.4 1.6 3.573 1.757 5.59 2.045 1.227.215 2.21.526 3.033 1.158.058-.39.075-.782.075-1.158 0-.91-.288-1.988-.975-2.792-.626-.732-1.622-1.281-3.167-1.229l-.316.02c-3.05.253-5.01-.08-6.291-.598a5.3 5.3 0 0 1-1.4-.811" />
           </svg>
-          <h4 class="ar-h4 primary-8 mt-3" data-i18n="month_may">مايو</h4>
-          <h5 class="ar-h5 primary-8" data-i18n="weather_cold">بارد</h5>
+          <h4 class="ar-h4 primary-8 mt-3" ar-content="مايو" en-content="May">مايو</h4>
+          <h5 class="ar-h5 primary-8" ar-content="بارد" en-content="Cold">بارد</h5>
         </div>
         <img class="season-card-line-4" src="../images/others/Rectangle .png" alt="" />
       </div>
@@ -2492,9 +2883,12 @@
 
   <!-- guide-epilogue -->
   <div class="guide-epilogue">
-    <div class="text p-4 text-auto">
-      <h2 class="ar-h2 primary-7" data-i18n="damascus_jasmineTitle">الشام أرض الياسمين</h2>
-      <p class="ar-pargraph mt-4" data-i18n="damascus_jasmineDesc1">
+    <div class="text p-4  ">
+      <h2 class="ar-h2 primary-7" ar-content="الشام أرض الياسمين" en-content="Al-Sham, Land of Jasmine">الشام أرض
+        الياسمين</h2>
+      <p class="ar-pargraph mt-4"
+        ar-content="تعد دمشق، أو الشام كما يحب أهلها تسميتها، من أقدم المدن المأهولة في العالم، حيث يمتد تاريخها لآلاف السنين لتكون شاهدة على تعاقب حضارات عظيمة. يعود استيطانها إلى الألفية السابعة قبل الميلاد، مما يجعلها من أوائل المدن التي عرفها الإنسان، وقد ذكرت في العديد من النصوص التاريخية والدينية القديمة. كانت دمشق محطة رئيسية على طرق التجارة القديمة، ومركزًا ثقافيًا ودينيًا واقتصاديًا مهمًا في المنطقة، تربط بين الشرق والغرب، وتلتقي فيها القوافل والتجار والعلماء."
+        en-content="Damascus — or Al-Sham as its people like to call it — is one of the oldest continuously inhabited cities in the world. Its history extends for thousands of years, witnessing the succession of great civilizations. Its settlement dates back to the seventh millennium BC, making it one of the earliest cities known to man, and it has been mentioned in many ancient historical and religious texts. Damascus was a major stop on ancient trade routes and an important cultural, religious and economic center in the region, connecting East and West, where caravans, merchants and scholars met.">
         تعد دمشق، أو الشام كما يحب أهلها تسميتها، من أقدم المدن المأهولة في
         العالم، حيث يمتد تاريخها لآلاف السنين لتكون شاهدة على تعاقب حضارات
         عظيمة. يعود استيطانها إلى الألفية السابعة قبل الميلاد، مما يجعلها من
@@ -2503,7 +2897,9 @@
         ومركزًا ثقافيًا ودينيًا واقتصاديًا مهمًا في المنطقة، تربط بين الشرق
         والغرب، وتلتقي فيها القوافل والتجار والعلماء.
       </p>
-      <p class="ar-pargraph" data-i18n="damascus_jasmineDesc2">
+      <p class="ar-pargraph"
+        ar-content="عبر تاريخها الطويل، احتضنت دمشق آثارًا ومعالم تعكس عراقة الحضارة العربية والإسلامية، من الجامع الأموي الذي يعد من أعظم المساجد في العالم، إلى أسواقها القديمة مثل سوق الحميدية والبزورية، وأزقتها التاريخية التي تحكي قصصًا من عصور مختلفة. وقد تعاقبت عليها حضارات متعددة، من الآراميين واليونانيين والرومان، إلى الفتح الإسلامي والعصور الأموية والعباسية والأيوبية والمملوكية والعثمانية، تاركةً بصماتها في العمارة والثقافة والتراث."
+        en-content="Throughout its long history, Damascus has embraced monuments and landmarks reflecting the richness of Arab and Islamic civilization, from the Umayyad Mosque — one of the greatest mosques in the world — to its ancient souks like Souq al-Hamidiyya and Souq al-Buzuriyya, and its historic alleys that tell stories from different eras. Many civilizations succeeded one another here — Arameans, Greeks, Romans, then the Islamic conquest, the Umayyad, Abbasid, Ayyubid, Mamluk and Ottoman eras — leaving their mark on architecture, culture and heritage.">
         عبر تاريخها الطويل، احتضنت دمشق آثارًا ومعالم تعكس عراقة الحضارة
         العربية والإسلامية، من الجامع الأموي الذي يعد من أعظم المساجد في
         العالم، إلى أسواقها القديمة مثل سوق الحميدية والبزورية، وأزقتها
@@ -2619,7 +3015,8 @@
                     <div class="card p-3 h-100 shadow-none modal-card-5">
                       <div class="d-flex align-items-center gap-2 mb-2">
                         <img src="../images/icons/Map01.png" alt="" />
-                        <h5 class="ar-h5 primary-7 mb-0">معلومات إضافية</h5>
+                        <h5 class="ar-h5 primary-7 mb-0" ar-content="معلومات إضافية"
+                          en-content="Additional Information">معلومات إضافية</h5>
                       </div>
                       <div class="d-flex gap-2 me-2">
                         <img src="../images/icons/Done_duotone.png" alt="" />
@@ -2695,8 +3092,11 @@
       <div class="row">
         <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xm-12">
           <div class="coming-soon">
-            <h3 class="ar-h3 primary-9 text-auto" data-i18n="footer_mobile">قريبا تطبيق الموبايل الأول في سوريا</h3>
-            <p class="ar-pargraph mt-3 text-auto" data-i18n="footer_mobile_detailes">
+            <h3 class="ar-h3 primary-9  " ar-content="قريبا تطبيق الموبايل الأول في سوريا"
+              en-content="Soon the first mobile app in Syria">قريبا تطبيق الموبايل الأول في سوريا</h3>
+            <p class="ar-pargraph mt-3  "
+              ar-content="دليلك السياحي الكامل سيصبح بين يديك، مصممًا ليكون أسهل وأكثر متعة وأسرع، ليمنحك تجربة سياحية غنية تجمع بين المعلومات الدقيقة والاكتشاف الممتع في كل خطوة."
+              en-content="Your complete tourist guide will be in your hands, designed to be easier, more enjoyable and faster, giving you a rich tourism experience combining accurate information and enjoyable discovery at every step.">
               دليلك السياحي الكامل سيصبح بين يديك، مصممًا ليكون أسهل وأكثر متعة
               وأسرع، ليمنحك تجربة سياحية غنية تجمع بين المعلومات الدقيقة
               والاكتشاف الممتع في كل خطوة.
@@ -2709,7 +3109,9 @@
       </div>
       <div class="news">
         <div class="ticker">
-          <p class="ar-pargraph news-item" data-i18n="news_text">
+          <p class="ar-pargraph news-item"
+            ar-content="كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا."
+            en-content="Whether a restaurant, hotel or entertainment venue, to be with us in the free tourist guide or special programs, also under certain terms. You can learn more by contacting us.">
             كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل
             السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك
             معرفة المزيد عبر التواصل معنا.
@@ -2739,7 +3141,8 @@
 
     <!-- Grid container -->
     <div class="container p-4">
-      <h2 class="ar-h3  mb-4 text-auto" data-i18n="Trip">كانت رحلة لا تُنسى وأريد المزيد منها...</h2>
+      <h2 class="ar-h3  mb-4  " ar-content="كانت رحلة لا تُنسى وأريد المزيد منها..."
+        en-content="It was an unforgettable trip and I want more of it...">كانت رحلة لا تُنسى وأريد المزيد منها...</h2>
       <hr class="mb-4">
       <!--Grid row-->
       <div class="row">
@@ -2752,7 +3155,9 @@
           </div>
 
 
-          <p class="ar-pargraph  mt-2 text-auto" data-i18n="footer_visitSyria_details">
+          <p class="ar-pargraph  mt-2  "
+            ar-content="كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا."
+            en-content="Whether a restaurant, hotel or entertainment venue, to be with us in the free tourist guide or special programs, also under certain terms. You can learn more by contacting us.">
             كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة، وذلك تحت
             شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا.
           </p>
@@ -2783,45 +3188,48 @@
         <!--Grid column-->
 
         <!--Grid column-->
-        <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-auto">
-          <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_quick_link">روابط سريعة</h5>
+        <div class="col-lg-2 col-md-6 mb-4 mb-md-0  ">
+          <h5 class="ar-h5 primary-8 mb-3" ar-content="روابط سريعة" en-content="Quick Links">روابط سريعة</h5>
 
-          <a href="../home.html" data-i18n="footer_home">الرئيسية</a>
-          <a href="../guide.html" data-i18n="footer_guide">الدليل السياحي</a>
-          <a href="../store.html" data-i18n="footer_store">المنتجات</a>
-          <a href="#!" data-i18n="footer_programs">البرامج</a>
-          <a href="#!" data-i18n="footer_services">الخدمات</a>
-          <a href="../contact.html" data-i18n="footer_contact">التواصل</a>
-
-        </div>
-        <!--Grid column-->
-
-        <!--Grid column-->
-        <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-auto">
-          <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_guide">دليل المحافظات</h5>
-          <a href="#!" data-i18n="footer_aleppo">حلب</a>
-          <a href="../governorates/damascus.html" data-i18n="footer_damascus">دمشق</a>
-          <a href="#!" data-i18n="footer_daraa">درعا</a>
-          <a href="#!" data-i18n="footer_deirEzzor">دير الزور</a>
-          <a href="#!" data-i18n="footer_hama">حماة</a>
-          <a href="#!" data-i18n="footer_hasaka">الحسكة</a>
-          <a href="#!" data-i18n="footer_homs">حمص</a>
-          <a href="#!" data-i18n="footer_idleb">إدلب</a>
-          <a href="#!" data-i18n="footer_latakia">اللاذقية</a>
-          <a href="#!" data-i18n="footer_quneitra">القنيطرة</a>
-          <a href="#!" data-i18n="footer_raqqa">الرقة</a>
-          <a href="#!" data-i18n="footer_sweida">السويداء</a>
-          <a href="#!" data-i18n="footer_tartus">طرطوس</a>
+          <a href="../home.html" ar-content="الرئيسية" en-content="Home">الرئيسية</a>
+          <a href="../guide.html" ar-content="الدليل السياحي" en-content="Tourist Guide">الدليل السياحي</a>
+          <a href="../store.html" ar-content="المنتجات" en-content="Products">المنتجات</a>
+          <a href="#!" ar-content="البرامج" en-content="Programs">البرامج</a>
+          <a href="#!" ar-content="الخدمات" en-content="Services">الخدمات</a>
+          <a href="../contact.html" ar-content="التواصل" en-content="Contact">التواصل</a>
 
         </div>
         <!--Grid column-->
 
         <!--Grid column-->
-        <div class="col-lg-3 col-md-6 mb-4 mb-md-0 text-auto">
-          <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_contact">التواصل</h5>
-          <p class="ar-pargraph" data-i18n="footer_email">الإيميل: visitsyria@gmail.com</p>
-          <p class="ar-pargraph" data-i18n="footer_phoneNumber">رقم الموبايل: +963 994 123 223</p>
-          <p class="ar-pargraph" data-i18n="footer_whatsApp">رابط الواتس أب</p>
+        <div class="col-lg-2 col-md-6 mb-4 mb-md-0  ">
+          <h5 class="ar-h5 primary-8 mb-3" ar-content="دليل المحافظات" en-content="Governorates Guide">دليل المحافظات
+          </h5>
+          <a href="#!" ar-content="حلب" en-content="Aleppo">حلب</a>
+          <a href="../governorates/damascus.html" ar-content="دمشق" en-content="Damascus">دمشق</a>
+          <a href="#!" ar-content="درعا" en-content="Daraa">درعا</a>
+          <a href="#!" ar-content="دير الزور" en-content="Deir ez-Zor">دير الزور</a>
+          <a href="#!" ar-content="حماة" en-content="Hama">حماة</a>
+          <a href="#!" ar-content="الحسكة" en-content="Al-Hasakah">الحسكة</a>
+          <a href="#!" ar-content="حمص" en-content="Homs">حمص</a>
+          <a href="#!" ar-content="إدلب" en-content="Idlib">إدلب</a>
+          <a href="#!" ar-content="اللاذقية" en-content="Latakia">اللاذقية</a>
+          <a href="#!" ar-content="القنيطرة" en-content="Quneitra">القنيطرة</a>
+          <a href="#!" ar-content="الرقة" en-content="Raqqa">الرقة</a>
+          <a href="#!" ar-content="السويداء" en-content="As-Suwayda">السويداء</a>
+          <a href="#!" ar-content="طرطوس" en-content="Tartus">طرطوس</a>
+
+        </div>
+        <!--Grid column-->
+
+        <!--Grid column-->
+        <div class="col-lg-3 col-md-6 mb-4 mb-md-0  ">
+          <h5 class="ar-h5 primary-8 mb-3" ar-content="التواصل" en-content="Contact">التواصل</h5>
+          <p class="ar-pargraph" ar-content="الإيميل: visitsyria@gmail.com" en-content="Email: visitsyria@gmail.com">
+            الإيميل: visitsyria@gmail.com</p>
+          <p class="ar-pargraph" ar-content="رقم الموبايل: +963 994 123 223" en-content="Mobile: +963 994 123 223">رقم
+            الموبايل: +963 994 123 223</p>
+          <p class="ar-pargraph" ar-content="رابط الواتس أب" en-content="WhatsApp Link">رابط الواتس أب</p>
         </div>
         <!--Grid column-->
       </div>
@@ -2831,9 +3239,10 @@
 
     <!-- Copyright -->
     <div class="copyright p-3">
-      <p class="ar-pargraph" data-i18n="footer_copyRight">حقوق النشر 2026 - جميع الحقوق محفوظة</p>
+      <p class="ar-pargraph" ar-content="حقوق النشر 2026 - جميع الحقوق محفوظة"
+        en-content="Copyright 2026 - All rights reserved">حقوق النشر 2026 - جميع الحقوق محفوظة</p>
       <div class="d-flex align-items-center gap-2">
-        <p class="ar-pargraph" data-i18n="footer_spotcode">
+        <p class="ar-pargraph" ar-content="مدعوم بواسطة spotcode" en-content="Powered by spotcode">
           مدعوم بواسطة spotcode
         </p>
         <img class="spotcode-logo" src="../images//icons/logo-orang.png" alt="">

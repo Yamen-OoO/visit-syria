@@ -356,15 +356,21 @@ header a:hover {
     color: #C9477B;
 }
 
-.text-auto {
-    direction: rtl;
-    text-align: right;
+.text-right,
+.text-left,
+[style*="text-align: right"],
+[style*="text-align: left"],
+[style*="text-align:right"],
+[style*="text-align:left"] {
+    text-align: start !important;
 }
 
-html[lang="en"] .text-auto,
-[dir="ltr"] .text-auto {
-    direction: ltr;
-    text-align: left;
+html[dir="ltr"] {
+    text-align: start;
+}
+
+html[dir="rtl"] {
+    text-align: start;
 }
 
 

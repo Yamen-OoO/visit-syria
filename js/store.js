@@ -101,12 +101,11 @@ const productsData = [
 ];
 
 
-
 window.renderProducts = function (filterCategory) {
     const productsContainer = document.getElementById("products-container");
     if (!productsContainer) return;
 
-    const currentLang = localStorage.getItem("site_lang") || "ar";
+    const currentLang = document.documentElement.lang === "en" ? "en" : "ar";
 
     if (!filterCategory) {
         const activeBtn = document.querySelector(".btn-filter.active");
@@ -127,10 +126,19 @@ window.renderProducts = function (filterCategory) {
             <div class="col-12 col-md-6 col-lg-4 fade-in-card">
                 <article class="product-card">
                     <div class="product-img-wrapper position-relative d-flex justify-content-center align-items-center mb-4">
-                        <img src="${product.image}" class="img-fluid position-relative" alt="${title}" loading="lazy">
+                        <img src="${product.image}"
+                             class="img-fluid position-relative"
+                             alt="${title}"
+                             ar-alt="${product.titleAr}"
+                             en-alt="${product.titleEn}"
+                             loading="lazy">
                     </div>
-                    <p class="m-0 ar-font">${categoryName}</p>
-                    <h3 class="mb-4 ar-font ar-h3">${title}</h3>
+                    <p class="m-0 ar-font"
+                       ar-content="${product.categoryAr}"
+                       en-content="${product.categoryEn}">${categoryName}</p>
+                    <h3 class="mb-4 ar-font ar-h3"
+                        ar-content="${product.titleAr}"
+                        en-content="${product.titleEn}">${title}</h3>
                 </article>
             </div>
         `;
@@ -151,5 +159,9 @@ document.addEventListener("DOMContentLoaded", () => {
             const selectedFilter = button.getAttribute("data-filter");
             window.renderProducts(selectedFilter);
         });
+    });
+
+    document.addEventListener("site-language-change", () => {
+        window.renderProducts();
     });
 });

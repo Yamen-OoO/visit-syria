@@ -1,372 +1,393 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Store</title>
-<link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
-      crossorigin="anonymous"
-    />
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Noto+Kufi+Arabic:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./css/store.css">
-    <link rel="stylesheet" href="./css/library.css">
-    <link rel="stylesheet" href="./css/navbar.css">
-    <link rel="stylesheet" href="./css/footer.css">
-    <link rel="stylesheet" href="./css/loading.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Store</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Noto+Kufi+Arabic:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/store.css">
+  <link rel="stylesheet" href="./css/library.css">
+  <link rel="stylesheet" href="./css/navbar.css">
+  <link rel="stylesheet" href="./css/footer.css">
+  <link rel="stylesheet" href="./css/loading.css">
+
 
 </head>
+
 <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-      <div class="container-fluid">
-        <!-- navbar-brand & logo -->
-        <div class="navbar-brand">
-          <span class="navbar-brand-name">Visit Syria</span>
-          <img
-            class="navbar-logo"
-            src="./images/icons/logo-colored.png"
-            alt=""
-          />
-        </div>
-        <!-- navbar-brand & logo -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <!-- navbar-brand & logo -->
+      <div class="navbar-brand">
+        <span class="navbar-brand-name">Visit Syria</span>
+        <img class="navbar-logo" src="./images/icons/logo-colored.png" alt="" />
+      </div>
+      <!-- navbar-brand & logo -->
 
-        <!-- navbar-menu-button -->
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarTogglerDemo02"
-          aria-controls="navbarTogglerDemo02"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <!-- navbar-menu-button -->
+      <!-- navbar-menu-button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02"
+        aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- navbar-menu-button -->
 
-        <div class="light-background-2 collapse navbar-collapse" id="navbarTogglerDemo02">
-          <button
-          id="navbar-btn-close"
-            type="button"
-            class="btn-close"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarTogglerDemo02"
-            aria-label="close"
-          ></button>
+      <div class="light-background-2 collapse navbar-collapse" id="navbarTogglerDemo02">
+        <button id="navbar-btn-close" type="button" class="btn-close" data-bs-toggle="collapse"
+          data-bs-target="#navbarTogglerDemo02" aria-label="close"></button>
 
-          <div class="navbar-content">
+        <div class="navbar-content">
 
+          <!-- navbar-links -->
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="./home.html" ar-content="الرئيسية"
+                en-content="Home">الرئيسية</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="./guide.html" ar-content="الدليل السياحي"
+                en-content="Tourist Guide">الدليل السياحي</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="./store.html" ar-content="المنتجات"
+                en-content="Products">المنتجات</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="" ar-content="البرامج" en-content="Programs">البرامج</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="" ar-content="الخدمات" en-content="Services">الخدمات</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="./contact.html" ar-content="التواصل"
+                en-content="Contact">التواصل</a>
+            </li>
             <!-- navbar-links -->
-            <ul class="navbar-nav mb-2 mb-lg-0">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="./home.html" data-i18n="nav_home"
-                  >الرئيسية</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="./guide.html" data-i18n="nav_guide"
-                  >الدليل السياحي</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="./store.html" data-i18n="nav_store">المنتجات</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="" data-i18n="nav_programs">البرامج</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="" data-i18n="nav_services">الخدمات</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="./contact.html" data-i18n="nav_contact">التواصل</a>
-              </li>
-              <!-- navbar-links -->
 
-              <!-- navbar-language-change -->
-              <li class="nav-item">
-                <div class="navbar-settings">
-                  <div class="navbar-language">
-                    <button type="button" class="language-btn" data-lang="ar" disabled>
-                      عربية
-                    </button>
-                    <div class="divider">|</div>
-                    <button type="button" class="language-btn" data-lang="en">EN</button>
-                  </div>
-                  <!-- navbar-language-change -->
-
-                  <!-- navbar-theme-change -->
-                  <div class="navbar-theme-change">
-                    <button type="button" class="theme-btn">
-                      <img src="./images/icons/Sunlight.png" alt="" />
-                    </button>
-                    <button type="button" class="theme-btn">
-                      <img src="./images/icons/Moon_alt.png" alt="" />
-                    </button>
-                  </div>
-                  <!-- navbar-theme-change -->
+            <!-- navbar-language-change -->
+            <li class="nav-item">
+              <div class="navbar-settings">
+                <div class="navbar-language">
+                  <button type="button" class="language-btn" data-lang="ar" disabled>
+                    عربية
+                  </button>
+                  <div class="divider">|</div>
+                  <button type="button" class="language-btn" data-lang="en">EN</button>
                 </div>
-              </li>
-            </ul>
+                <!-- navbar-language-change -->
+
+                <!-- navbar-theme-change -->
+                <div class="navbar-theme-change">
+                  <button type="button" class="theme-btn">
+                    <img src="./images/icons/Sunlight.png" alt="" />
+                  </button>
+                  <button type="button" class="theme-btn">
+                    <img src="./images/icons/Moon_alt.png" alt="" />
+                  </button>
+                </div>
+                <!-- navbar-theme-change -->
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="light-background-1" id="timezone"></div>
+    </div>
+  </nav>
+  <main id="main-content">
+    <section id="main-section " class="main-section min-vh-75">
+      <div class="container">
+        <div class="row align-items-center py-5">
+          <div class="col-12 col-lg-6 ">
+            <header>
+              <h2 class="secondary-5 welcom-store-text " ar-content="أهلاً بكم في متجرنا"
+                en-content="Welcome to Our Store">أهلاً بكم في متجرنا</h2>
+              <h1 class="ar-font ar-display-3 fw-bold" ar-content="اقتنِ ما يميزك" en-content="Own What Sets You Apart">
+                اقتنِ ما يميزك</h1>
+              <p class="ar-font ar-pargraph">
+                <a href="home.html" class="d-inline text-decoration-none text-reset" ar-content="الرئيسية"
+                  en-content="Home">الرئيسية</a> &gt;
+                <span ar-content="المتجر" en-content="Store">المتجر</span>
+              </p>
+            </header>
+          </div>
+          <div class="col-12 col-lg-6">
+            <article class="d-flex justify-content-end  align-items-center px-3">
+              <img src="./images/icons/logo-colored01.png" class="logoColored">
+              <img src="./images/products/handbag_02.png" class="handbag01" alt="">
+              <img src="./images/products/handbag_03.png" class="handbag02" alt="">
+              <img src="./images/products/handbag_04.png" class="handbag03" alt="">
+            </article>
           </div>
         </div>
-        <div class="light-background-1" id="timezone"></div>
       </div>
-    </nav>
-    <main id="main-content">
-        <section id="main-section " class="main-section min-vh-75">
-            <div class="container">
-                <div class="row align-items-center py-5">
-                    <div class="col-12 col-lg-6 ">
-                        <header>
-                            <h2 class="secondary-5 welcom-store-text " data-i18n="welcome_store">أهلاً بكم في متجرنا</h2>
-                            <h1 class="ar-font ar-display-3 fw-bold" data-i18n="hero_title">اقتنِ ما يميزك</h1>
-                            <p class="ar-font ar-pargraph">
-                                <a href="home.html" class="d-inline text-decoration-none text-reset" data-i18n="home">الرئيسية</a> &gt; <span data-i18n="store">المتجر</span> 
-                            </p>
-                        </header>
-                    </div>
-                    <div class="col-12 col-lg-6">
-                        <article class="d-flex justify-content-end  align-items-center px-3">
-                            <img src="./images/icons/logo-colored01.png" class="logoColored" >
-                            <img src="./images/products/handbag_02.png" class="handbag01"  alt="">
-                            <img src="./images/products/handbag_03.png" class="handbag02"  alt="">
-                            <img src="./images/products/handbag_04.png" class="handbag03"  alt="">
-                        </article>
-                    </div>
+    </section>
+    <section id="memories-section" class="memories-section min-vh-100 py-5">
+      <div class="container">
+        <div class="row ">
+          <div class="col-12 col-lg-6">
+            <header>
+              <h2 class="ar-font ar-h2 primary-5 mb-4" ar-content="خذ معك ذكرياتك الجميلة من عندنا"
+                en-content="Take Beautiful Memories With You From Us">خذ معك ذكرياتك الجميلة من عندنا</h2>
+              <p class="ar-font ar-pargraph"
+                ar-content="لدينا متجر يضم كافة المستلزمات التي تكمل تجربتك عند زيارتك لسوريا. منتجاتنا مصنوعة يدويًا بصناعة محلية عالية الجودة، وتحمل رسومات عصرية مميزة ومتنوعة. تجدونها في متجرنا الواقع في منطقة باب شرقي."
+                en-content="We have a store with all the supplies that complete your experience when visiting Syria. Our products are handmade with high-quality local craftsmanship, featuring distinctive and diverse modern designs. You can find them in our store located in the Bab Sharqi area.">
+                لدينا متجر يضم كافة المستلزمات التي تكمل تجربتك عند
+                زيارتك لسوريا. منتجاتنا مصنوعة يدويًا بصناعة محلية عالية الجودة، وتحمل رسومات عصرية مميزة ومتنوعة.
+                تجدونها في متجرنا الواقع في منطقة باب شرقي.
+              </p>
+              <a class="market-location ar-font ar-pargraph" href="#" ar-content="انقر هنا لعرض موقع المحل."
+                en-content="Click here to view the shop location.">انقر هنا لعرض موقع
+                المحل.</a>
+            </header>
+            <div class="row mt-5">
+              <div class="d-flex col-12 col-lg-6">
+                <div class="iconLove d-flex justify-content-center align-items-center   px-4">
+                  <img src="./images/icons/Love01.png" alt="">
                 </div>
-            </div>
-        </section>
-        <section id="memories-section" class="memories-section min-vh-100 py-5">
-            <div class="container">
-                <div class="row ">
-                    <div class="col-12 col-lg-6">
-                        <header>
-                            <h2 class="ar-font ar-h2 primary-5 mb-4" data-i18n="secondary_title">خذ معك ذكرياتك الجميلة من عندنا</h2>
-                            <p class="ar-font ar-pargraph" data-i18n="details">لدينا متجر يضم كافة المستلزمات التي تكمل تجربتك عند زيارتك لسوريا. منتجاتنا مصنوعة يدويًا بصناعة محلية عالية الجودة، وتحمل رسومات عصرية مميزة ومتنوعة. تجدونها في متجرنا الواقع في منطقة باب شرقي.
-                            </p>
-                            <a class="market-location ar-font ar-pargraph" href="#" data-i18n="click_location">انقر هنا لعرض موقع المحل.</a>
-                        </header>
-                        <div class="row mt-5">
-                            <div class="d-flex col-12 col-lg-6">
-                                <div class="iconLove d-flex justify-content-center align-items-center   px-4">
-                                    <img src="./images/icons/Love01.png"  alt="">
-                                </div>
-                                <div>
-                                    <h5 class="ar-font en-main-pargraph fw-bold" data-i18n="Heartpiece">قطعة في القلب</h5>
-                                    <p class="ar-pargraph ar-font light-text-gray-2" data-i18n="Heartpiece_title">خذ قطعة من سوريا معك, تذكاراً لرحلة لا تنسى.</p>
-                                </div>
-                            </div>
-                            <div class="d-flex col-12 col-lg-6">
-                                    <div class="iconHappy d-flex justify-content-center align-items-center px-4">
-                                    <img src="./images/icons/happy01.png" class="secondary-4" alt="">
-                                </div>
-                                <div>
-                                    <h5 class="ar-font en-main-pargraph fw-bold" data-i18n="BuildStory">ابني قصة</h5>
-                                    <p class="ar-pargraph ar-font light-text-gray-2" data-i18n="BuildStory_title">منتجاتنا ليست تذكاراً فقط, بل قصة تحملها معك.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-12 col-lg-6 mt-5 mt-lg-0">
-                        <article class="d-flex justify-content-center justify-content-lg-end align-items-center ">
-                            <img src="./images/products/Sweater_02.jpg" class="sweaterImg01 primary-6" alt="" loading="lazy">
-                        </article>
-                    </div>
-                </div>
-                <article class="d-flex justify-content-center align-items-center py-5 mt-5">
-                    <img src="./images/products/Sweater_02.jpg" class="sweaterImg02 primary-6"  alt="" loading="lazy">
-                    <img src="./images/products/Sweater_01.jpg" class="sweaterImg03 primary-6"  alt="" loading="lazy">
-                </article>
-                </div>
-        </section>
-        <section id="product-section" class="product-section container-fluid min-vh-100 py-5">
-            <div class="container mb-5">
                 <div>
-                    <h2 class="product-text ar-display-3 secondary-5" data-i18n="products_title">المنتجات</h2>
+                  <h5 class="ar-font en-main-pargraph fw-bold" ar-content="قطعة في القلب"
+                    en-content="A Piece in the Heart">قطعة في القلب</h5>
+                  <p class="ar-pargraph ar-font light-text-gray-2"
+                    ar-content="خذ قطعة من سوريا معك, تذكاراً لرحلة لا تنسى."
+                    en-content="Take a piece of Syria with you, a souvenir of an unforgettable trip.">خذ قطعة من سوريا
+                    معك,
+                    تذكاراً لرحلة لا تنسى.</p>
                 </div>
-                <div class="filter-box  my-5">
-                    <button class="btn-filter ar-font ar-h5 secondary-5 mx-lg-2" data-filter="all" data-i18n="filter_all">الكل</button>
-                    <button class="btn-filter ar-font ar-h5 secondary-5 mx-lg-2 active" data-filter="bags" data-i18n="filter_bags">الحقائب</button>
-                    <button class="btn-filter ar-font ar-h5 secondary-5 mt-3 mx-lg-2" data-filter="sweaters" data-i18n="filter_sweaters">كنزات</button>
-                    <button class="btn-filter ar-font ar-h5 secondary-5 mt-3 mx-lg-2" data-filter="prints" data-i18n="filter_prints">مطبوعات</button>
+              </div>
+              <div class="d-flex col-12 col-lg-6">
+                <div class="iconHappy d-flex justify-content-center align-items-center px-4">
+                  <img src="./images/icons/happy01.png" class="secondary-4" alt="">
                 </div>
-                <div class="row g-4 py-5" id="products-container">
+                <div>
+                  <h5 class="ar-font en-main-pargraph fw-bold" ar-content="ابني قصة" en-content="Build a Story">ابني قصة
+                  </h5>
+                  <p class="ar-pargraph ar-font light-text-gray-2"
+                    ar-content="منتجاتنا ليست تذكاراً فقط, بل قصة تحملها معك."
+                    en-content="Our products are not just a souvenir, but a story you carry with you.">منتجاتنا ليست
+                    تذكاراً
+                    فقط, بل قصة تحملها معك.</p>
                 </div>
+              </div>
             </div>
-        </section>
+          </div>
+          <div class="col-12 col-lg-6 mt-5 mt-lg-0">
+            <article class="d-flex justify-content-center justify-content-lg-end align-items-center ">
+              <img src="./images/products/Sweater_02.jpg" class="sweaterImg01 primary-6" alt="" loading="lazy">
+            </article>
+          </div>
+        </div>
+        <article class="d-flex justify-content-center align-items-center py-5 mt-5">
+          <img src="./images/products/Sweater_02.jpg" class="sweaterImg02 primary-6" alt="" loading="lazy">
+          <img src="./images/products/Sweater_01.jpg" class="sweaterImg03 primary-6" alt="" loading="lazy">
+        </article>
+      </div>
+    </section>
+    <section id="product-section" class="product-section container-fluid min-vh-100 py-5">
+      <div class="container mb-5">
+        <div>
+          <h2 class="product-text ar-display-3 secondary-5" ar-content="المنتجات" en-content="Products">المنتجات</h2>
+        </div>
+        <div class="filter-box  my-5">
+          <button class="btn-filter ar-font ar-h5 secondary-5 mx-lg-2" data-filter="all" ar-content="الكل"
+            en-content="All">الكل</button>
+          <button class="btn-filter ar-font ar-h5 secondary-5 mx-lg-2 active" data-filter="bags" ar-content="الحقائب"
+            en-content="Bags">الحقائب</button>
+          <button class="btn-filter ar-font ar-h5 secondary-5 mt-3 mx-lg-2" data-filter="sweaters" ar-content="كنزات"
+            en-content="Sweaters">كنزات</button>
+          <button class="btn-filter ar-font ar-h5 secondary-5 mt-3 mx-lg-2" data-filter="prints" ar-content="مطبوعات"
+            en-content="Prints">مطبوعات</button>
+        </div>
+        <div class="row g-4 py-5" id="products-container">
+        </div>
+      </div>
+    </section>
 
-        <!-- ---------------------------- قسم تطبيق الموبايل ----------------------------------- -->
-       <footer class="text-lg-start mt-5 pt-5">
+    <!-- ---------------------------- قسم تطبيق الموبايل ----------------------------------- -->
+    <footer class="text-lg-start mt-5 pt-5">
       <div class="footer-florals">
         <img src="./images/icons/Elegant Blue Floral Corner Frame 1.png" alt="" class="footer-floral-1">
         <img src="./images/icons/Elegant Blue Floral Corner Frame 2.png" alt="" class="footer-floral-2">
       </div>
       <!-- mobile-app-section -->
-    <div class="container">
-      <div class="row">
-        <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xm-12">
-          <div class="coming-soon">
-            <h3 class="ar-h3 primary-9 " data-i18n="footer_mobile">قريبا تطبيق الموبايل الأول في سوريا</h3>
-            <p class="ar-pargraph mt-3 " data-i18n="footer_mobile_detailes">
-              دليلك السياحي الكامل سيصبح بين يديك، مصممًا ليكون أسهل وأكثر متعة
-              وأسرع، ليمنحك تجربة سياحية غنية تجمع بين المعلومات الدقيقة
-              والاكتشاف الممتع في كل خطوة.
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xm-12">
+            <div class="coming-soon">
+              <h3 class="ar-h3 primary-9 " ar-content="قريبا تطبيق الموبايل الأول في سوريا"
+                en-content="Soon the first mobile app in Syria">قريبا تطبيق الموبايل الأول في سوريا</h3>
+              <p class="ar-pargraph mt-3 "
+                ar-content="دليلك السياحي الكامل سيصبح بين يديك، مصممًا ليكون أسهل وأكثر متعة وأسرع، ليمنحك تجربة سياحية غنية تجمع بين المعلومات الدقيقة والاكتشاف الممتع في كل خطوة."
+                en-content="Your complete tourist guide will be in your hands, designed to be easier, more enjoyable and faster, giving you a rich tourism experience combining accurate information and enjoyable discovery at every step.">
+                دليلك السياحي الكامل سيصبح بين يديك، مصممًا ليكون أسهل وأكثر متعة
+                وأسرع، ليمنحك تجربة سياحية غنية تجمع بين المعلومات الدقيقة
+                والاكتشاف الممتع في كل خطوة.
+              </p>
+            </div>
+          </div>
+          <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xm-12">
+            <img class="mobile" src="./images/others/moble1 & 2.png" alt="" />
+          </div>
+        </div>
+        <div class="news">
+          <div class="ticker">
+            <p class="ar-pargraph news-item"
+              ar-content="كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا."
+              en-content="Whether a restaurant, hotel or entertainment venue, to be with us in the free tourist guide or special programs, also under certain terms. You can learn more by contacting us.">
+              كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل
+              السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك
+              معرفة المزيد عبر التواصل معنا.
             </p>
           </div>
         </div>
-        <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xm-12">
-          <img class="mobile" src="./images/others/moble1 & 2.png" alt="" />
-        </div>
       </div>
-      <div class="news">
-        <div class="ticker">
-          <p class="ar-pargraph news-item"data-i18n="news_text">
-            كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل
-            السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك
-            معرفة المزيد عبر التواصل معنا.
-          </p>
-        </div>
-      </div>
-    </div>
-    <!-- mobile-app-section -->
+      <!-- mobile-app-section -->
 
-    <div class="container-fluid p-0 py-2">
-      <div class="row justify-content-around flex-nowrap">
-        <!-- landmarks-section -->
-      <div class="landmarks">
-          <img src="./images/studio/landmarks_10.jpg" alt="">
-          <img src="./images/studio/landmarks_05.jpg" alt="">
-          <img src="./images/studio/landmarks_11.jpg" alt="">
-          <img src="./images/studio/landmarks_12.jpg" alt="">
-          <img src="./images/studio/landmarks_04.jpg" alt="">
-          <img src="./images/studio/landmarks_13.jpg" alt="">
-          <img src="./images/studio/landmarks_14.jpg" alt="">
-          <img src="./images/studio/landmarks_03.jpg" alt="">
-      </div>
-      <!-- landmarks-section -->
-        </div>
-      </div>
-    </div>
-
-  <!-- Grid container -->
-  <div class="container p-4">
-    <h2 class="text-auto ar-h3 mb-4" data-i18n="Trip">كانت رحلة لا تُنسى وأريد المزيد منها...</h2>
-    <hr class="mb-4">
-    <!--Grid row-->
-    <div class="row">
-      <!--Grid column-->
-      <div class="col-lg-5 col-md-12 mb-4 mb-md-0">
-        <div class="brand text-right">
-
-          <span class="footer-visit-syria">Visit Syria</span>
-          <img
-          class="footer-logo"
-          src="./images/icons/visit syria logo.png"
-          alt=""
-          />
-        </div>
-              
-
-        <p class="text-auto ar-pargraph mt-2" data-i18n="footer_visitSyria_details">
-    كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا.
-        </p>
-
-        <div class="social-logos">
-          <div class="social-icon">
-<a href="">
-
-  <img class="instagram-logo" src="./images/icons/instagram.png" alt="">
-</a>
+      <div class="container-fluid p-0 py-2">
+        <div class="row justify-content-around flex-nowrap">
+          <!-- landmarks-section -->
+          <div class="landmarks">
+            <img src="./images/studio/landmarks_10.jpg" alt="">
+            <img src="./images/studio/landmarks_05.jpg" alt="">
+            <img src="./images/studio/landmarks_11.jpg" alt="">
+            <img src="./images/studio/landmarks_12.jpg" alt="">
+            <img src="./images/studio/landmarks_04.jpg" alt="">
+            <img src="./images/studio/landmarks_13.jpg" alt="">
+            <img src="./images/studio/landmarks_14.jpg" alt="">
+            <img src="./images/studio/landmarks_03.jpg" alt="">
           </div>
-          <div class="social-icon">
-<a href="#">
-
-  <img class="linkedin-logo" src="./images/icons/linkedin-icon.png" alt="">
-</a>
-          </div>
-          <div class="social-icon">
-<a href="#">
-
-  <img class="facebook-logo" src="./images/icons/facebook-icon.png" alt="">
-</a>
-          </div>
-
+          <!-- landmarks-section -->
         </div>
-
       </div>
-      <!--Grid column-->
-
-      <!--Grid column-->
-      <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-auto">
-        <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_quick_link">روابط سريعة</h5>
-
-  <a href="./home.html" data-i18n="footer_home">الرئيسية</a>
-  <a href="./guide.html" data-i18n="footer_guide">الدليل السياحي</a>
-  <a href="./store.html" data-i18n="footer_store">المنتجات</a>
-  <a href="#!" data-i18n="footer_programs">البرامج</a>
-  <a href="#!" data-i18n="footer_services">الخدمات</a>
-  <a href="./contact.html" data-i18n="footer_contact">التواصل</a>
-
       </div>
-      <!--Grid column-->
 
-      <!--Grid column-->
-      <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-auto">
-        <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_guide">دليل المحافظات</h5>
-        <a href="#!" data-i18n="footer_aleppo">حلب</a>
-        <a href="./governorates/damascus.html" data-i18n="footer_damascus">دمشق</a>
-        <a href="#!" data-i18n="footer_daraa">درعا</a>
-        <a href="#!" data-i18n="footer_deirEzzor">دير الزور</a>
-        <a href="#!" data-i18n="footer_hama">حماة</a>
-        <a href="#!" data-i18n="footer_hasaka">الحسكة</a>
-        <a href="#!" data-i18n="footer_homs">حمص</a>
-        <a href="#!" data-i18n="footer_idleb">إدلب</a>
-        <a href="#!" data-i18n="footer_latakia">اللاذقية</a>
-        <a href="#!" data-i18n="footer_quneitra">القنيطرة</a>
-        <a href="#!" data-i18n="footer_raqqa">الرقة</a>
-        <a href="#!" data-i18n="footer_sweida">السويداء</a>
-        <a href="#!" data-i18n="footer_tartus">طرطوس</a>
+      <!-- Grid container -->
+      <div class="container p-4">
+        <h2 class="  ar-h3 mb-4" ar-content="كانت رحلة لا تُنسى وأريد المزيد منها..."
+          en-content="It was an unforgettable trip and I want more of it...">كانت رحلة لا تُنسى وأريد المزيد منها...
+        </h2>
+        <hr class="mb-4">
+        <!--Grid row-->
+        <div class="row">
+          <!--Grid column-->
+          <div class="col-lg-5 col-md-12 mb-4 mb-md-0">
+            <div class="brand text-right">
 
+              <span class="footer-visit-syria">Visit Syria</span>
+              <img class="footer-logo" src="./images/icons/visit syria logo.png" alt="" />
+            </div>
+
+
+            <p class="  ar-pargraph mt-2"
+              ar-content="كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة، وذلك تحت شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا."
+              en-content="Whether a restaurant, hotel or entertainment venue, to be with us in the free tourist guide or special programs, also under certain terms. You can learn more by contacting us.">
+              كان مطعمًا أو فندقًا أو مكانًا ترفيهيًا، ليكون معنا في الدليل السياحي المجاني أو البرامج الخاصة، وذلك تحت
+              شروط معينة أيضًا. يمكنك معرفة المزيد عبر التواصل معنا.
+            </p>
+
+            <div class="social-logos">
+              <div class="social-icon">
+                <a href="">
+
+                  <img class="instagram-logo" src="./images/icons/instagram.png" alt="">
+                </a>
+              </div>
+              <div class="social-icon">
+                <a href="#">
+
+                  <img class="linkedin-logo" src="./images/icons/linkedin-icon.png" alt="">
+                </a>
+              </div>
+              <div class="social-icon">
+                <a href="#">
+
+                  <img class="facebook-logo" src="./images/icons/facebook-icon.png" alt="">
+                </a>
+              </div>
+
+            </div>
+
+          </div>
+          <!--Grid column-->
+
+          <!--Grid column-->
+          <div class="col-lg-2 col-md-6 mb-4 mb-md-0  ">
+            <h5 class="ar-h5 primary-8 mb-3" ar-content="روابط سريعة" en-content="Quick Links">روابط سريعة</h5>
+
+            <a href="./home.html" ar-content="الرئيسية" en-content="Home">الرئيسية</a>
+            <a href="./guide.html" ar-content="الدليل السياحي" en-content="Tourist Guide">الدليل السياحي</a>
+            <a href="./store.html" ar-content="المنتجات" en-content="Products">المنتجات</a>
+            <a href="#!" ar-content="البرامج" en-content="Programs">البرامج</a>
+            <a href="#!" ar-content="الخدمات" en-content="Services">الخدمات</a>
+            <a href="./contact.html" ar-content="التواصل" en-content="Contact">التواصل</a>
+
+          </div>
+          <!--Grid column-->
+
+          <!--Grid column-->
+          <div class="col-lg-2 col-md-6 mb-4 mb-md-0  ">
+            <h5 class="ar-h5 primary-8 mb-3" ar-content="دليل المحافظات" en-content="Governorates Guide">دليل المحافظات
+            </h5>
+            <a href="#!" ar-content="حلب" en-content="Aleppo">حلب</a>
+            <a href="./governorates/damascus.html" ar-content="دمشق" en-content="Damascus">دمشق</a>
+            <a href="#!" ar-content="درعا" en-content="Daraa">درعا</a>
+            <a href="#!" ar-content="دير الزور" en-content="Deir ez-Zor">دير الزور</a>
+            <a href="#!" ar-content="حماة" en-content="Hama">حماة</a>
+            <a href="#!" ar-content="الحسكة" en-content="Al-Hasakah">الحسكة</a>
+            <a href="#!" ar-content="حمص" en-content="Homs">حمص</a>
+            <a href="#!" ar-content="إدلب" en-content="Idlib">إدلب</a>
+            <a href="#!" ar-content="اللاذقية" en-content="Latakia">اللاذقية</a>
+            <a href="#!" ar-content="القنيطرة" en-content="Quneitra">القنيطرة</a>
+            <a href="#!" ar-content="الرقة" en-content="Raqqa">الرقة</a>
+            <a href="#!" ar-content="السويداء" en-content="As-Suwayda">السويداء</a>
+            <a href="#!" ar-content="طرطوس" en-content="Tartus">طرطوس</a>
+
+          </div>
+          <!--Grid column-->
+
+          <!--Grid column-->
+          <div class="col-lg-3 col-md-6 mb-4 mb-md-0  ">
+            <h5 class="ar-h5 primary-8 mb-3" ar-content="التواصل" en-content="Contact">التواصل</h5>
+            <p class="ar-pargraph" ar-content="الإيميل: visitsyria@gmail.com" en-content="Email: visitsyria@gmail.com">
+              الإيميل: visitsyria@gmail.com</p>
+            <p class="ar-pargraph" ar-content="رقم الموبايل: +963 994 123 223" en-content="Mobile: +963 994 123 223">رقم
+              الموبايل: +963 994 123 223</p>
+            <p class="ar-pargraph" ar-content="رابط الواتس أب" en-content="WhatsApp Link">رابط الواتس أب</p>
+          </div>
+          <!--Grid column-->
+        </div>
+        <!--Grid row-->
       </div>
-      <!--Grid column-->
+      <!-- Grid container -->
 
-      <!--Grid column-->
-      <div class="col-lg-3 col-md-6 mb-4 mb-md-0 text-auto">
-        <h5 class="ar-h5 primary-8 mb-3" data-i18n="footer_contact">التواصل</h5>
-        <p class="ar-pargraph" data-i18n="footer_email">الإيميل: visitsyria@gmail.com</p>
-        <p class="ar-pargraph" data-i18n="footer_phoneNumber">رقم الموبايل: +963  994 123 223</p>
-        <p class="ar-pargraph" data-i18n="footer_whatsApp">رابط الواتس أب</p>
-      </div>
-      <!--Grid column-->
-    </div>
-    <!--Grid row-->
-  </div>
-  <!-- Grid container -->
-
-  <!-- Copyright -->
-  <div class="copyright p-3">
-    <p class="ar-pargraph" data-i18n="footer_copyRight">حقوق النشر 2026 - جميع الحقوق محفوظة</p>
-    <div class="d-flex align-items-center gap-2">
-        <p class="ar-pargraph" data-i18n="footer_spotcode">
+      <!-- Copyright -->
+      <div class="copyright p-3">
+        <p class="ar-pargraph" ar-content="حقوق النشر 2026 - جميع الحقوق محفوظة"
+          en-content="Copyright 2026 - All rights reserved">حقوق النشر 2026 - جميع الحقوق محفوظة</p>
+        <div class="d-flex align-items-center gap-2">
+          <p class="ar-pargraph" ar-content="مدعوم بواسطة spotcode" en-content="Powered by spotcode">
             مدعوم بواسطة spotcode
-        </p>
-        <img class="spotcode-logo" src="./images//icons/logo-orang.png" alt="">
-    </div>
-  </div>
-  <!-- Copyright -->
-</footer>
+          </p>
+          <img class="spotcode-logo" src="./images//icons/logo-orang.png" alt="">
+        </div>
+      </div>
+      <!-- Copyright -->
+    </footer>
 
 
-    </main>
+  </main>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>    <script src="./js/store.js"></script>
-    <script src="./js/clock.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/store.js"></script>
+  <script src="./js/clock.js"></script>
 
-    <script src="./js/loading.js"></script>
+  <script src="./js/loading.js"></script>
 
-<script src="./js/language.js"></script>
+  <script src="./js/language.js"></script>
 </body>
-</html>
 
+</html>
