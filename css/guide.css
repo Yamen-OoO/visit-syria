@@ -109,3 +109,38 @@ html[dir="rtl"] {
         height: 80%;
     }
 }
+
+html[data-theme="dark"] .main-section {
+    background: linear-gradient(
+        to bottom,
+        #58BDF2 0%,
+        #1E1F38 50%,
+        #1E1F38 100%
+    );
+}
+html[data-theme="dark"] .main-section h1{
+    color: #ffffff;
+}
+
+/* ================= Tour Guide - Dark Mode ================= */
+
+html[data-theme="dark"] .tour-guide {
+    background-color: #1E1F38;
+}
+
+/* Large black headings */
+html[data-theme="dark"] .tour-guide h2,
+html[data-theme="dark"] .tour-guide h5 {
+    color: #FFFFFF;
+}
+
+/* Small black paragraphs */
+html[data-theme="dark"] .tour-guide p {
+    color: #B8B8C8;
+}
+
+#main-content > .tour-guide {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}

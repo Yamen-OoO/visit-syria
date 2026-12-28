@@ -263,3 +263,105 @@ hr {
     height: 29px;
 }
 }
+
+/* ==============================
+   FOOTER - DARK MODE
+============================== */
+
+/* خلفية التذييل */
+html[data-theme="dark"] footer {
+    background-color: #1E1F38;
+    color: #FFFFFF;
+}
+
+/* إزالة الفراغ العلوي */
+html[data-theme="dark"] footer {
+    margin-top: 0;
+}
+
+/* عنوان تطبيق الموبايل */
+html[data-theme="dark"] footer .coming-soon h3 {
+    color: #366680;
+}
+
+/* وصف قسم تطبيق الموبايل */
+html[data-theme="dark"] footer .coming-soon p {
+    color: #FFFFFF;
+}
+
+/* خلفية قسم الموبايل شفافة */
+html[data-theme="dark"] footer .coming-soon,
+html[data-theme="dark"] footer .mobile {
+    background-color: transparent;
+}
+
+/* خلفية قسم صور المعالم */
+html[data-theme="dark"] footer .container-fluid {
+    background-color: transparent;
+}
+
+/* عناوين ومحتوى التذييل */
+html[data-theme="dark"] footer h2,
+html[data-theme="dark"] footer h5,
+html[data-theme="dark"] footer p,
+html[data-theme="dark"] footer a {
+    color: #FFFFFF;
+}
+
+/* عناوين الأقسام */
+html[data-theme="dark"] footer h5 {
+    color: #95BDD2;
+}
+
+/* الخط الفاصل */
+html[data-theme="dark"] footer hr {
+    background-color: #56839B;
+    border-color: #56839B;
+}
+
+/* حدود أيقونات التواصل */
+html[data-theme="dark"] footer .social-icon {
+    border-color: #FFFFFF;
+}
+
+/* الشريط الوردي: لا تغيير في لونه */
+html[data-theme="dark"] footer .news {
+    background-color: #C9477B;
+}
+
+html[data-theme="dark"] footer .news-item {
+    color: #FFFFFF;
+}
+
+/* الشريط الأخير: لا تغيير في لونه */
+html[data-theme="dark"] footer .copyright {
+    background-color: #95BDD2;
+}
+
+html[data-theme="dark"] footer .copyright p {
+    color: #1E1F38;
+}
+html[data-theme="dark"] footer a:hover {
+    color: #0a58ca;
+}
+
+
+@media (max-width: 674px) {
+  footer .row.justify-content-around.flex-nowrap {
+    flex-wrap: wrap !important;
+  }
+
+  footer .landmarks {
+    max-width: 100%;
+  }
+}
+
+@media (min-width: 675px) and (max-width: 1100px) {
+  footer .row.justify-content-around.flex-nowrap {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+.news {
+  width: 100%;
+}

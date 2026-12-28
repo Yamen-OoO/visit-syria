@@ -42,7 +42,7 @@ header a:hover {
 }
 
 .contact-option-section {
-    margin: 100px 0;
+    /* margin: 100px 0; */
 }
 
 .contact-img {
@@ -77,7 +77,7 @@ header a:hover {
 
 
 .contact-form-section {
-    margin: 100px 0 500px 0;
+    margin:  0;
     position: relative;
     z-index: 1;
 }
@@ -411,3 +411,88 @@ html[dir="rtl"] {
         text-align: center;
     }
 }
+
+/* ================= DARK MODE - CONTACT PAGE ================= */
+
+/* Main Section */
+html[data-theme="dark"] .main-section {
+    background-image: linear-gradient(
+        to bottom,
+        #58BDF2 0%,
+        #1E1F38 50%,
+        #1E1F38 100%
+    );
+}
+
+html[data-theme="dark"] .main-section h1,
+html[data-theme="dark"] .main-section p,
+html[data-theme="dark"] .main-section p a,
+html[data-theme="dark"] .main-section p span {
+    color: #FFFFFF !important;
+}
+
+/* Contact Option Section */
+html[data-theme="dark"] .contact-option-section {
+    background-color: #1E1F38;
+}
+
+html[data-theme="dark"] .contact-option-section h2,
+html[data-theme="dark"] .contact-option-section h5:not(.light-text-gray-2) {
+    color: #FFFFFF;
+}
+
+html[data-theme="dark"] .contact-option-section p,
+html[data-theme="dark"] .contact-option-section .light-text-gray-2 {
+    color: #B8B8C8 !important;
+}
+
+/* Contact Form Section */
+html[data-theme="dark"] .contact-form-section {
+    background-color: #1E1F38;
+}
+
+html[data-theme="dark"] .contact-form-section h2,
+html[data-theme="dark"] .contact-form-section h3,
+html[data-theme="dark"] .contact-form-section h5,
+html[data-theme="dark"] .contact-form-section label {
+    color: #FFFFFF;
+}
+
+html[data-theme="dark"] .contact-form-section p {
+    color: #B8B8C8;
+}
+
+/* Form Inputs */
+html[data-theme="dark"] .contact-form-section .form-control {
+    background-color: #232440;
+    color: #FFFFFF;
+    border-color: #56839B;
+}
+
+html[data-theme="dark"] .contact-form-section .form-control::placeholder {
+    color: #B8B8C8;
+}
+
+html[data-theme="dark"] .contact-form-section .form-control:focus {
+    border-color: #95BDD2;
+    box-shadow: 0 0 0 0.25rem rgba(149, 189, 210, 0.2);
+}
+
+/* More Buttons */
+html[data-theme="dark"] .btn-than-more-1,
+html[data-theme="dark"] .btn-than-more-2 {
+    background-color: #232440;
+    color: #FFFFFF;
+}
+
+html[data-theme="dark"] .btn-than-more-1:hover,
+html[data-theme="dark"] .btn-than-more-2:hover {
+    background-color: #56839B;
+}
+
+/* Contact Icons Background */
+html[data-theme="dark"] .icon-container {
+    background-color: #56839B;
+}
+
+/* ================= END DARK MODE ================= */

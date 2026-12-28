@@ -4,11 +4,11 @@
 }
 
 #swiper-title {
-  font-family: "pHalls Khodkar", sans-serif;
-  margin-bottom: 30px;
-  direction: rtl;
+    font-family: "pHalls Khodkar", sans-serif;
+    margin-top: 80px;
+    margin-bottom: 20px;
+    direction: rtl;
 }
-
 .modal-link {
   color: white;
 }
@@ -26,20 +26,32 @@
 /* slide-layout */
 #slide-container {
   font-family: var(--main-ar-font-family);
-  max-height: 700px;
+  position: relative;
+  isolation: isolate;
+  z-index: 10;
+
+  max-height: none;
   display: flex;
   align-items: center;
   justify-content: center;
-  max-width: 1100px;
   width: 100%;
-  padding: 40px 0;
+  max-width: none;
+  padding: 20px 0 40px;
+  /* overflow: visible; */
+   overflow-x: clip;
+  overflow-y: visible;
 }
 
 #slide-content {
+  position: relative;
+  z-index: 2;
+  width: calc(100% - 80px);
+  max-width: 1100px;
   height: auto;
-  margin: 0 40px;
+  margin: 0 auto;
   overflow: hidden;
   padding-bottom: 15px;
+  transform: translateY(-55px);
 }
 
 /* slide-layout */
@@ -85,7 +97,7 @@
 }
 
 .card-image .card-img {
-  height: 320px;
+  height: 350px;
   width: 100%;
   object-fit: cover;
   border-top-left-radius: 15px;
@@ -126,26 +138,89 @@
   transition: color 0.3s ease;
 }
 
-.my-next {
-  width: 65px;
-  height: 65px;
+.my-next,
+.my-prev {
+  width: 62px;
+  height: 62px;
   background-color: #b4daee;
   color: white;
   border-radius: 50%;
-  padding: 10px;
-  right: 0;
-
+  padding: 6px;
+}
+.my-next {
+  right: calc((100% - 1100px) / 3 + 15px);
 }
 
 .my-prev {
-  width: 65px;
-  height: 65px;
-  background-color: #b4daee;
-  color: white !important;
-  border-radius: 50%;
-  padding: 10px;
-  left: 0;
+  left: calc((100% - 1100px) / 3 + 15px);
 }
+@media (max-width: 1200px) {
+  .my-next {
+    right: 10px;
+  }
+
+  .my-prev {
+    left: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+   .my-next,
+  .my-prev {
+    width: 34px;
+    height: 34px;
+    padding: 4px;
+    font-size: 16px;
+  }
+
+  .my-next::after,
+  .my-prev::after {
+    font-size: 16px;
+  }
+  /* .my-next,
+  .my-prev {
+    width: 34px;
+    height: 34px;
+    padding: 4px;
+  } */
+
+}
+@media (min-width: 577px) and (max-width: 998px){
+
+   #slide-container {
+        max-height: none;
+        overflow: visible;
+    }
+
+    #slide-content {
+        overflow: visible;
+        height: auto;
+        max-height: none;
+        transform: translateY(-30px);
+    }
+    #slide-content {
+        overflow: visible;
+        padding-bottom: 30px;
+    }
+  }
+
+  #slide-content {
+    transform: translateY(-30px);
+    overflow: hidden;
+    padding-bottom: 15px;
+  }
+
+  .my-next,
+  .my-prev {
+    width: 42px;
+    height: 42px;
+    padding: 4px;
+  }
+
+  .my-next::after,
+  .my-prev::after {
+    font-size: 16px;
+  }
 
 /* swiper-buttons */
 
@@ -349,4 +424,227 @@
   }
 }
 
-/* modal-mediaQuery */
+
+/* =================================
+   Governorates Section - Dark Theme
+================================= */
+
+/* Full-width section background */
+html[data-theme="dark"] #slide-container {
+  position: relative;
+  isolation: isolate;
+}
+
+/* Background extends across the viewport */
+html[data-theme="dark"] #slide-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100vw;
+  height: 100%;
+  background-color: #1E1F38;
+  z-index: -1;
+}
+
+
+
+/* Cards */
+html[data-theme="dark"] #card {
+  background-color: #232440;
+  border: 1px solid #B8B8C8;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Governorate names */
+html[data-theme="dark"] .name {
+  color: #FFFFFF;
+}
+
+/* Card descriptions */
+html[data-theme="dark"] .description {
+  color: #B8B8C8;
+}
+
+/* Card details */
+html[data-theme="dark"] .card-details-1,
+html[data-theme="dark"] .card-details-2 {
+  color: #FFFFFF;
+}
+
+/* Swiper navigation */
+html[data-theme="dark"] .swiper-navBtn {
+  color: #FFFFFF;
+}
+
+html[data-theme="dark"] .my-next,
+html[data-theme="dark"] .my-prev {
+  background-color: #56839B;
+  color: #FFFFFF !important;
+}
+
+/* Swiper pagination */
+html[data-theme="dark"] .swiper-pagination-bullet {
+  background-color: #95BDD2;
+}
+
+html[data-theme="dark"] .swiper-pagination-bullet-active {
+  background-color: #56839B;
+}
+
+/* Modal */
+html[data-theme="dark"] #modal-content {
+  background-color: #232440;
+  color: #FFFFFF;
+}
+
+html[data-theme="dark"] #modal-header,
+html[data-theme="dark"] .modal-body,
+html[data-theme="dark"] .modal-footer {
+  color: #FFFFFF;
+}
+
+html[data-theme="dark"] .modal-body p,
+html[data-theme="dark"] .modal-body h1,
+html[data-theme="dark"] .modal-body h2,
+html[data-theme="dark"] .modal-body h3,
+html[data-theme="dark"] .modal-body h4 {
+  color: #FFFFFF;
+}
+
+/* Modal close button */
+html[data-theme="dark"] .btn-close {
+  filter: invert(1);
+}
+
+/* Modal action button */
+html[data-theme="dark"] .modal-btn {
+  background-color: #56839B;
+  color: #FFFFFF;
+}
+
+/* Modal links */
+html[data-theme="dark"] .modal-link,
+html[data-theme="dark"] .modal-link:hover {
+  color: #FFFFFF;
+}
+
+
+#slide-container {
+  overflow-x: hidden;
+}
+@media (min-width: 577px) and (max-width: 1200px) {
+  #slide-container .my-next {
+    right: 20px;
+  }
+}
+
+
+
+/* =================================
+   Governorates Slider - Dark Theme
+================================= */
+
+/* Slider background */
+html[data-theme="dark"] #slide-container {
+    background-color: #1E1F38;
+}
+
+/* Slider title */
+/* html[data-theme="dark"] #slide-container h1,
+html[data-theme="dark"] #swiper-title {
+    color: #FFFFFF !important;
+} */
+
+/* Cards */
+html[data-theme="dark"] #slide-container .card {
+    background-color: #232440;
+    border: 1px solid rgba(184, 184, 200, 0.25);
+    color: #FFFFFF;
+}
+
+/* Governorate names */
+html[data-theme="dark"] #slide-container .name {
+    color: #FFFFFF !important;
+}
+
+/* Descriptions */
+html[data-theme="dark"] #slide-container .description {
+    color: #B8B8C8 !important;
+}
+
+/* Card details */
+html[data-theme="dark"] #slide-container .card-details-1,
+html[data-theme="dark"] #slide-container .card-details-2,
+html[data-theme="dark"] #slide-container .card-details-1 span,
+html[data-theme="dark"] #slide-container .card-details-2 span {
+    color: #B8B8C8;
+}
+
+/* Navigation buttons */
+html[data-theme="dark"] #slide-container .my-next,
+html[data-theme="dark"] #slide-container .my-prev {
+    background-color: #56839B;
+    color: #FFFFFF;
+}
+
+/* Pagination */
+html[data-theme="dark"] #slide-container .swiper-pagination-bullet {
+    background-color: #95BDD2;
+}
+
+html[data-theme="dark"] #slide-container .swiper-pagination-bullet-active {
+    background-color: #56839B;
+}
+
+/* Modal */
+html[data-theme="dark"] .modal-content {
+    background-color: #232440;
+    color: #FFFFFF;
+    border: 1px solid rgba(184, 184, 200, 0.2);
+}
+
+html[data-theme="dark"] .modal-header {
+    border-bottom-color: rgba(184, 184, 200, 0.2);
+}
+
+html[data-theme="dark"] .modal-footer {
+    border-top-color: rgba(184, 184, 200, 0.2);
+}
+
+/* Modal text */
+html[data-theme="dark"] .modal-content h1,
+html[data-theme="dark"] .modal-content h2,
+html[data-theme="dark"] .modal-content h3,
+html[data-theme="dark"] .modal-content h4,
+html[data-theme="dark"] .modal-content h5,
+html[data-theme="dark"] .modal-content p,
+html[data-theme="dark"] .modal-content span {
+    color: #FFFFFF;
+}
+
+/* Modal close button */
+html[data-theme="dark"] .modal-content .btn-close {
+    filter: invert(1);
+}
+
+/* Modal action button */
+html[data-theme="dark"] .modal-content .modal-btn {
+    background-color: #56839B;
+    color: #FFFFFF;
+}
+
+/* Modal links */
+html[data-theme="dark"] .modal-content .modal-link,
+html[data-theme="dark"] .modal-content .modal-link:hover {
+    color: #95BDD2;
+}
+
+/* Modal backdrop */
+html[data-theme="dark"] .modal-backdrop {
+    --bs-backdrop-bg: #000000;
+    --bs-backdrop-opacity: 0.75;
+}
+
+

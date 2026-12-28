@@ -14,39 +14,34 @@ setInterval(() => {
 }, 5000);
 
 /* ========Buttons for images in services======== */
+const guideTabs = document.querySelectorAll(".service-Row3-tab");
+const guideContents = document.querySelectorAll("#guide-panel [data-content]");
+const guidePanel = document.querySelector("#guide-panel");
 
-const tabs = document.querySelectorAll(".service-Row3-tab");
-const imageList = document.querySelector(".service3-Row3-images");
-const images = {
-    landmarks: [
-        "./images/governorates/Damascus/landmarks/landmarks_02.jpg",
-        "./images/governorates/Damascus/landmarks/landmarks_03.jpg",
-        "./images/governorates/Damascus/landmarks/landmarks_04.jpg"
-    ],
-    restaurants: [
-        "./images/governorates/Damascus/Restaurants/Restaurants_01.jpg",
-        "./images/governorates/Damascus/Restaurants/Restaurants_02.jpg",
-        "./images/governorates/Damascus/Restaurants/Restaurants_03.jpg"
-    ],
-    hotels: [
-        "./images/governorates/Damascus/Hotel/hotel_01.jpg",
-        "./images/governorates/Damascus/Hotel/hotel_02.jpg",
-        "./images/governorates/Damascus/Hotel/hotel_03.jpg"
-    ]
-}
-tabs.forEach(tab => {
-    tab.addEventListener("click", () => {
-        let category = tab.dataset.category;
+function activateGuideTab(tab) {
+    const category = tab.dataset.category;
 
-        imageList.innerHTML = images[category].map(src => `<li><img src="${src}" alt=""></li>`).join("");
+    guideTabs.forEach(item => {
+        const active = item === tab;
 
-
-
-        tabs.forEach(button => {
-            button.classList.remove("active")
-        });
-        tab.classList.add("active")
+        item.classList.toggle("active", active);
+        item.setAttribute("tabindex", active ? "0" : "-1");
+        item.setAttribute("aria-selected", String(active));
     });
+
+    guideContents.forEach(content => {
+        content.hidden = content.dataset.content !== category;
+    });
+
+    guidePanel.setAttribute("aria-labelledby", tab.id);
+}
+
+guideTabs.forEach(tab => {
+    tab.addEventListener("click", () => activateGuideTab(tab));
 });
 
+const initialTab = document.querySelector(
+    '.service-Row3-tab[data-category="landmarks"]'
+);
 
+if (initialTab) activateGuideTab(initialTab);

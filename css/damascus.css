@@ -905,3 +905,139 @@ body.modal-open {
 hr {
   margin: 8px;
 }
+
+
+
+
+
+
+/* =================================
+   Damascus Guide - Dark Theme
+================================= */
+
+/* Main section */
+
+/* html[data-theme="dark"] .welcome,
+html[data-theme="dark"] .city-guide {
+    color: #FFFFFF !important;
+} */
+
+html[data-theme="dark"] .breadcrumb-nav,
+html[data-theme="dark"] .breadcrumb-nav span {
+    color: #000000;
+}
+
+/* Section titles */
+html[data-theme="dark"] .swiper-title {
+    color: #FFFFFF !important;
+}
+
+html[data-theme="dark"] .swiper-title .number {
+    color: #95BDD2;
+}
+
+/* Restaurant and other cards */
+html[data-theme="dark"] .a-slide-container .card,
+html[data-theme="dark"] .food-cards .card,
+html[data-theme="dark"] .four-seasons-section .card {
+    background-color: #232440;
+    color: #FFFFFF;
+    border-color: rgba(184, 184, 200, 0.2);
+}
+
+/* Card text */
+html[data-theme="dark"] .card-title,
+html[data-theme="dark"] .card-body,
+html[data-theme="dark"] .card-body p,
+html[data-theme="dark"] .card-icons span,
+html[data-theme="dark"] .food-cards h5,
+html[data-theme="dark"] .four-seasons-section .card {
+    color: #FFFFFF;
+}
+
+/* Secondary text */
+html[data-theme="dark"] .light-text-gray-2 {
+    color: #B8B8C8 !important;
+}
+
+/* Categories */
+html[data-theme="dark"] .types span,
+html[data-theme="dark"] .four-seasons-section .colored {
+    background-color: #56839B;
+    color: #FFFFFF;
+}
+
+/* Open status */
+html[data-theme="dark"] .open-now {
+    color: #75D66A !important;
+}
+
+/* Buttons */
+html[data-theme="dark"] .card-button {
+    background-color: #56839B;
+    color: #FFFFFF;
+}
+
+html[data-theme="dark"] .card-button:hover {
+    background-color: #95BDD2;
+    color: #1E1F38;
+}
+
+/* Guide epilogue */
+html[data-theme="dark"] .guide-epilogue {
+    background-color: #232440;
+    color: #FFFFFF;
+}
+
+html[data-theme="dark"] .guide-epilogue .text {
+    color: #FFFFFF;
+}
+
+/* Modals */
+html[data-theme="dark"] .modal-content {
+    background-color: #232440;
+    color: #FFFFFF;
+    border-color: rgba(184, 184, 200, 0.2);
+}
+
+html[data-theme="dark"] .modal-content h1,
+html[data-theme="dark"] .modal-content h2,
+html[data-theme="dark"] .modal-content h3,
+html[data-theme="dark"] .modal-content h4,
+html[data-theme="dark"] .modal-content h5,
+html[data-theme="dark"] .modal-content p,
+html[data-theme="dark"] .modal-content span,
+html[data-theme="dark"] .modal-content label {
+    color: #FFFFFF;
+}
+
+html[data-theme="dark"] .modal-details-button,
+html[data-theme="dark"] .modal-foodMenu-button {
+    color: #B8B8C8;
+}
+
+html[data-theme="dark"] .modal-details-button.active,
+html[data-theme="dark"] .modal-foodMenu-button.active {
+    border-bottom-color: #95BDD2;
+    color: #FFFFFF;
+}
+
+html[data-theme="dark"] .social-icon {
+    border-color: #B8B8C8;
+}
+
+html[data-theme="dark"] .modal-swiper-span {
+    background-color: #1E1F38;
+    color: #FFFFFF;
+}
+
+/* Modal close button */
+html[data-theme="dark"] .btn-close {
+    filter: invert(1);
+}
+
+/* Modal location and contact buttons */
+html[data-theme="dark"] .modal-location-button,
+html[data-theme="dark"] .modal-show-location-button {
+    color: #95BDD2;
+}

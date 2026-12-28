@@ -1,26 +1,28 @@
+
 @font-face {
     font-family: "Patung";
     src: url("./Patung.ttf") format("truetype");
 }
 
-/* navbar */
-.navbar-nav{
+/* =====================================
+   NAVBAR GENERAL
+===================================== */
+
+.navbar-nav {
     display: flex;
     align-items: center;
     gap: 25px;
     margin-left: 25px;
-    
 }
 
 .navbar {
     position: sticky;
     top: 0;
-    border-bottom: 1px solid rgb(204, 202, 202);
-    background-color: white !important;
+    background-color: #95BDD2 !important;
+    border-bottom: none !important;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
     z-index: 3000;
 }
-
-
 
 .navbar .container-fluid {
     font-family: var(--main-ar-font-family);
@@ -29,15 +31,16 @@
     align-items: center;
 }
 
-
-
 .navbar-collapse {
     flex-grow: 0;
     z-index: 3000;
+    background-color: #95BDD2 !important;
 }
-/* navbar */
 
-/* navbar-brand & logo */
+/* =====================================
+   NAVBAR BRAND & LOGO
+===================================== */
+
 .navbar-brand {
     display: flex;
     align-items: center;
@@ -48,36 +51,58 @@
 .navbar-brand-name {
     font-family: "Patung", sans-serif;
     font-size: 37px;
+    color: #FFFFFF !important;
 }
 
 .navbar-logo {
     width: 58px;
     height: 58px;
 }
-/* navbar-brand & logo */
 
-/* navbar-links */
+/* =====================================
+   NAVBAR LINKS
+===================================== */
+
 .nav-link {
     white-space: nowrap;
-    color: black;
+    color: #FFFFFF !important;
 }
-/* navbar-links */
 
-/* navbar-language-buttons */
+.nav-link.active {
+    color: #174964 !important;
+}
+
+/* =====================================
+   LANGUAGE BUTTONS
+===================================== */
+
 .navbar-language {
     display: flex;
     gap: 13px;
     margin-left: 25px;
 }
 
-
 button {
     border: none;
     background: none;
 }
-/* navbar-language-buttons */
 
-/* navbar-theme-buttons */
+.language-btn {
+    color: #FFFFFF;
+}
+
+.language-btn:disabled {
+    color: #174964 !important;
+}
+
+.divider {
+    color: #FFFFFF;
+}
+
+/* =====================================
+   THEME BUTTONS
+===================================== */
+
 .theme-btn img {
     width: 37px;
     height: 44px;
@@ -88,18 +113,46 @@ button {
     gap: 10px;
 }
 
-
-.theme-btn:last-child {
-    filter: brightness(0) saturate(100%) invert(66%);
+/* Moon always white */
+.navbar-theme-change .theme-btn:last-child {
+    filter: none !important;
 }
-/* navbar-theme-buttons */
+
+.navbar-theme-change .theme-btn:last-child img {
+    filter: brightness(0) invert(1) !important;
+}
+
+/* =====================================
+   NAVBAR SETTINGS
+===================================== */
 
 .navbar-settings {
     display: flex;
     align-items: center;
 }
 
-/* navbar-mediaQuery */
+/* =====================================
+   NAVBAR CLOCK
+===================================== */
+
+#timezone {
+    position: absolute;
+    top: 100%;
+    left: 15%;
+    font-size: 24px;
+    font-weight: bold;
+    color: #366680 !important;
+    background-color: transparent !important;
+    border: 1px solid #56839B;
+    border-top: none;
+    padding: 15px;
+    z-index: 1000;
+}
+
+/* =====================================
+   NAVBAR MEDIA QUERIES
+===================================== */
+
 #navbar-btn-close {
     display: none;
 }
@@ -108,9 +161,12 @@ button {
     .navbar-logo {
         margin-left: 10px;
     }
+
     .navbar-nav {
-        gap: 15px;
+        gap: 10px;
+    margin-left: 15px;
     }
+
     .navbar-language {
         margin-left: 15px;
     }
@@ -123,12 +179,14 @@ button {
         flex-direction: column;
         gap: 25px;
     }
+
     .navbar-nav {
         display: flex;
         align-items: flex-start;
         gap: 15px;
         padding: 10px 20px;
     }
+
     .navbar-collapse {
         position: absolute;
         top: 100%;
@@ -138,6 +196,7 @@ button {
         min-width: 200px;
         z-index: 1050;
     }
+
     #navbar-btn-close {
         display: flex;
         justify-self: flex-end;
@@ -148,20 +207,27 @@ button {
 
 @media (min-width: 768px) {
     .navbar-collapse {
-        background-color: white !important;
+        background-color: #95BDD2 !important;
     }
 }
-/* navbar-mediaQuery */
 
-/* navbar-clock */
-#timezone {
-   position: absolute;
-   top: 100%;
-   left: 15%;
-    font-size: 24px;
-    font-weight: bold;
-    border: 1px solid #B4DAEE;
-    padding: 15px;
-    z-index: 1000;
+
+/* @media (min-width: 992px) and (max-width: 1100px) {
+    .navbar-brand {
+        width: 204px !important;
+    }
+} */
+
+@media (min-width: 992px) and (max-width: 1007px) {
+    .navbar-toggler {
+        display: block !important;
+    }
+
+    .navbar-collapse {
+        display: none;
+    }
+
+    .navbar-collapse.show {
+        display: flex;
+    }
 }
-/* navbar-clock */

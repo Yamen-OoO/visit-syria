@@ -31,7 +31,6 @@
   <link rel="stylesheet" href="./css/citiesSlider.css">
   <link rel="stylesheet" href="./css/loading.css">
 
-
   <title>Visit Syria</title>
 </head>
 
@@ -98,10 +97,11 @@
 
                 <!-- navbar-theme-change -->
                 <div class="navbar-theme-change">
-                  <button type="button" class="theme-btn">
-                    <img src="./images/icons/Sunlight.png" alt="" />
+                  <button type="button" class="theme-btn" data-theme="light" aria-label="Light mode">
+                   <img src="./images/icons/Sunlight.png" alt="" />
                   </button>
-                  <button type="button" class="theme-btn">
+
+                  <button type="button" class="theme-btn" data-theme="dark" aria-label="Dark mode">
                     <img src="./images/icons/Moon_alt.png" alt="" />
                   </button>
                 </div>
@@ -145,16 +145,22 @@
             <figure class="imgHome">
               <img id="heroImage" class="flip-x" src="./images/others/backgroundHome.png"
                 alt="نواعير حماة والقناطر الحجرية القديمة على نهر العاصي" fetchpriority="high" />
+                
             </figure>
           </div>
         </div>
       </div>
     </section>
-
+<!-- statsSection -->
     <section class="statsSection" aria-labelledby="statsTitle">
       <div class="statsDecoration statsDecorationTop"></div>
       <div class="statsDecoration statsDecorationBottom"></div>
       <div class="statsContainer">
+        <h2 id="statsTitle" class="statsTitle"
+      ar-content="التأثير والوصول"
+      en-content="Impact & Reach">
+      التأثير والوصول
+    </h2>
         <p id="statsTitle" class="statsDescription"
           ar-content="نريد أن نصل إلى العالم كله ونعرفه بسوريا الحقيقية، وأن نترك أثراً جميلاً في قلب كل زائر. نطمح إلى تغيير الصورة النمطية، وإلهام الناس، ودعم المجتمعات المحلية، وجعل سوريا حاضراً على خريطة السياحة العالمية."
           en-content="We want to reach the whole world and introduce it to the real Syria, and leave a beautiful impact in every visitor's heart. We aspire to change stereotypes, inspire people, support local communities, and put Syria on the global tourism map.">
@@ -202,14 +208,20 @@
     </section>
     <!-- whous -->
     <section class="whoussection" id="about" aria-labelledby="whous">
+       <h2 id="whous" class="whoTitle">
+    <span class="whous secondary-4"
+      ar-content="من نحن ؟؟"
+      en-content="Who Are We?">
+      من نحن ؟؟
+    </span>
+  </h2>
       <div class="container-fluid px-0">
         <div class="row g-0 align-items-start">
           <div class="col-12 col-lg-7 whoContent">
-            <h2 id="whous" class="whoTitle">
-              <span class="whous secondary-4" ar-content="من نحن ؟؟" en-content="Who Are We?">من نحن ؟؟</span>
-              <span class="whousDes ar-font ar-h2 primary-8" ar-content="التأثير والوصول"
-                en-content="Impact & Reach">التأثير والوصول</span>
-            </h2>
+            <!-- <h2 id="whous" class="whoTitle">
+              <span class="whous  secondary-4" ar-content="من نحن ؟؟" en-content="Who Are We?">من نحن ؟؟</span>
+              
+            </h2> -->
             <h3 class="whocontentTitle" ar-content="نقوم من خلال تجارب ذات معنى واكتشاف ثقافي وتواصل إنساني. ونسعى إلى:"
               en-content="Through meaningful experiences, cultural discovery and human connection. We strive to:">
               نقوم من خلال تجارب ذات معنى واكتشاف ثقافي وتواصل إنساني. ونسعى إلى:
@@ -408,7 +420,7 @@
                 <span class="whyus-number" aria-hidden="true">02</span>
                 <div class="whyus-badge">
                   <img class="whyus-img whyus-img--person " src="./images/others/person06.png" alt="مرشد سياحي مبتسم"
-                    width="108" height="137" loading="lazy">
+                    width="128" height="157" loading="lazy">
                 </div>
               </header>
               <h3 class="whyus-card-title" ar-content="برامج و دليل السياحي" en-content="Programs & Tourist Guide">برامج
@@ -1686,7 +1698,7 @@
                       <span class="route-num" aria-hidden="true">1</span>
                     </li>
                     <li class="route-photo route-photo-2">
-                      <img src="./images/governorates/Damascus/Hotel/hotel_07.jpg" alt="غرفة فندق بجدار حجري" width="99"
+                      <img src=".\images\governorates\Damascus\Hotel\royalsemiramis\2.jpg" alt="غرفة فندق بجدار حجري" width="99"
                         height="99" loading="lazy">
                       <span class="route-num" aria-hidden="true">2</span>
                     </li>
@@ -1703,12 +1715,7 @@
                       <img src="./images/studio/landmarks_19.jpg" alt="صالة جلوس بمقاعد زرقاء" width="99" height="99"
                         loading="lazy">
                       <span class="route-num" aria-hidden="true">5</span>
-                      <h4 class="ar-font" ar-content="بحث أسرع" en-content="Faster Search">بحث أسرع</h4>
-                      <p class="ar-font "
-                        ar-content="تجربة أسرع وأفضل عبر مشاهدة جميع الأماكن المميزة في سوريا وإضافتها إلى قائمتك السياحية."
-                        en-content="A faster and better experience by viewing all the distinctive places in Syria and adding them to your tourism list.">
-                        تجربة أسرع وأفضل عبر مشاهدة جميع الأماكن المميزة في سوريا وإضافتها إلى قائمتك السياحية.</p>
-
+                     
                     </li>
                   </ol>
 
@@ -1749,16 +1756,47 @@
                 </div>
 
                 <div id="guide-panel" role="tabpanel" aria-labelledby="tab-landmarks">
-                  <ul class="service3-Row3-images list-unstyled">
-                    <li><img src="./images/governorates/Damascus/landmarks/landmarks_02.jpg"
-                        alt="قطار بخاري أخضر أمام محطة الحجاز" width="176" height="151" loading="lazy" decoding="async">
-                    </li>
-                    <li><img src="./images/governorates/Damascus/landmarks/landmarks_03.jpg"
-                        alt="قاعة بسقف خشبي وثريا معلّقة" width="176" height="151" loading="lazy" decoding="async"></li>
-                    <li><img src="./images/governorates/Damascus/landmarks/landmarks_04.jpg"
-                        alt="مبنى حجري تاريخي بساعة" width="176" height="151" loading="lazy" decoding="async"></li>
-                  </ul>
-                </div>
+
+  <!-- المعالم السياحية -->
+ <ul class="service3-Row3-images list-unstyled" data-content="landmarks">
+  <li>
+    <img src="./images/governorates/Damascus/landmarks/hijaz/1.jpg" alt="محطة الحجاز">
+  </li>
+  <li>
+    <img src="./images/governorates/Damascus/landmarks/hijaz/2.jpg" alt="داخل محطة الحجاز">
+  </li>
+  <li>
+    <img src="./images/governorates/Damascus/landmarks/hijaz/3.jpg" alt="قطار محطة الحجاز">
+  </li>
+</ul>
+
+  <!-- المطاعم -->
+  <ul class="service3-Row3-images list-unstyled" data-content="restaurants" hidden>
+  <li>
+    <img src="./images/governorates/Damascus/Restaurants/cali/1.jpg" alt="مطعم كالي">
+  </li>
+  <li>
+    <img src="./images/governorates/Damascus/Restaurants/cali/2.jpg" alt="مطعم كالي">
+  </li>
+  <li>
+    <img src="./images/governorates/Damascus/Restaurants/cali/3.jpg" alt="مطعم كالي">
+  </li>
+</ul>
+
+  <!-- الفنادق -->
+ <ul class="service3-Row3-images list-unstyled" data-content="hotels" hidden>
+  <li>
+    <img src="./images/governorates/Damascus/Hotel/goldenmazzeh/1.jpg" alt="فندق غولدن المزة">
+  </li>
+  <li>
+    <img src="./images/governorates/Damascus/Hotel/goldenmazzeh/2.jpg" alt="فندق غولدن المزة">
+  </li>
+  <li>
+    <img src="./images/governorates/Damascus/Hotel/goldenmazzeh/3.jpg" alt="فندق غولدن المزة">
+  </li>
+</ul>
+
+</div>
 
                 <p class="service3-note ar-font"
                   ar-content="احصل على نظرة عامة وشاملة لكل الأماكن في المحافظة التي تختارها، وتعرّف على أبرز المعالم والمطاعم والأماكن الترفيهية، مع تفاصيل تساعدك على التخطيط لرحلتك بكل سهولة."
@@ -2131,7 +2169,8 @@
   <script src="./js/citiesSlider.js"></script>
   <script src="./js/loading.js"></script>
   <script src="./js/language.js"></script>
-
+  <script src="./js/theme.js"></script>
+  <script src="/js/includeFooter.js"></script>
 </body>
 
 </html>

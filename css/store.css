@@ -116,7 +116,7 @@ header a:hover {
 
 .product-section {
     position: relative;
-    margin-bottom: 500px;
+    /* margin-bottom: 500px; */
     z-index: 1;
 }
 
@@ -459,4 +459,48 @@ html[dir="rtl"] {
         width: 192px;
         height: 145px;
     }
+}
+
+
+/* =====================================
+   DARK MODE - STORE
+===================================== */
+
+html[data-theme="dark"] .main-section {
+    background-image: linear-gradient(
+        to bottom,
+        #58BDF2 0%,
+        #1E1F38 50%,
+        #1E1F38 100%
+    );
+}
+
+html[data-theme="dark"] .memories-section {
+    background-color: #1E1F38;
+    color: #FFFFFF;
+}
+
+html[data-theme="dark"] .product-section {
+    background-color: #1E1F38;
+    color: #FFFFFF;
+}
+
+html[data-theme="dark"] .mobileApp-section {
+    background-color: #1E1F38;
+    border-color: #56839B;
+}
+
+html[data-theme="dark"] .image-slider-section {
+    background-color: #1E1F38;
+}
+
+/* DARK MODE - STORE HERO TEXT */
+html[data-theme="dark"] .main-section h1,
+html[data-theme="dark"] .main-section p,
+html[data-theme="dark"] .main-section p a,
+html[data-theme="dark"] .main-section p span {
+    color: #FFFFFF !important;
+}
+ html[data-theme="dark"] .market-location{
+    color: #56839B !important;
 }

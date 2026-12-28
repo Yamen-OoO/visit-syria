@@ -50,16 +50,16 @@ function initCitiesSwiper() {
             prevEl: "#slide-container .my-prev",
         },
         breakpoints: {
-            0: {
-                slidesPerView: 1,
-            },
-            520: {
-                slidesPerView: 2,
-            },
-            950: {
-                slidesPerView: 3,
-            },
-        },
+    0: {
+        slidesPerView: 1,
+    },
+    769: {
+        slidesPerView: 2,
+    },
+    950: {
+        slidesPerView: 3,
+    },
+},
     });
 }
 
