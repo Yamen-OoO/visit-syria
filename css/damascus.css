@@ -14,7 +14,13 @@ body {
   font-family: var(--main-ar-font-family);
   overflow-x: clip;
 }
-
+body {
+  max-width: 100%;
+  font-family: var(--main-ar-font-family);
+  overflow-x: clip;
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+}
 @font-face {
   font-family: "pHalls Khodkar";
   src: url("./pHalls\ Khodkar\ Regular.ttf");
@@ -1040,4 +1046,24 @@ html[data-theme="dark"] .btn-close {
 html[data-theme="dark"] .modal-location-button,
 html[data-theme="dark"] .modal-show-location-button {
     color: #95BDD2;
+}
+html[data-theme="dark"] .city-image {
+  
+  background: linear-gradient(to bottom, #1E1F38 0%, #58BDF2 40%);
+
+}
+html[data-theme="dark"] .card-logo {
+ 
+  background-color: #232440;
+  
+}
+html[data-theme="dark"] .guide-epilogue {
+ 
+  transform: translateY(0);
+  
+}
+
+html[data-theme="dark"] body {
+  background-color: #1E1F38 !important;
+  color: #FFFFFF;
 }

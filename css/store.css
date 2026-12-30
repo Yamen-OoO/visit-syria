@@ -504,3 +504,35 @@ html[data-theme="dark"] .main-section p span {
  html[data-theme="dark"] .market-location{
     color: #56839B !important;
 }
+ html[data-theme="dark"] .btn-filter{
+    background-color: #232440 !important;
+    color: #fff;
+}
+ html[data-theme="dark"] .btn-filter.active,
+   html[data-theme="dark"]  .btn-filter:hover{
+    background-color: #232440 !important;
+    color: #C9477B;
+}
+ html[data-theme="dark"] .product-card {
+    background: #232440;
+    /* border: 1px solid #EBEBEB;
+    border-radius: 4px;
+    padding: 20px;
+    text-align: center;
+    height: 100%; */
+    transition: box-shadow 0.3s;
+}
+  
+
+/* .btn-filter {
+    border: 1px solid;
+    background-color: #fff;
+    padding: 15px 30px;
+    transition: all 0.3s;
+}
+
+.btn-filter.active,
+.btn-filter:hover {
+    background-color: #C9477B;
+    color: #fff;
+} */
